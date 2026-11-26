@@ -2,6 +2,11 @@
 import colors from "tailwindcss/colors";
 import Color from "color";
 
+const colorUtilities =
+  /(bg|text|border|ring|from|to|stroke|via)-(primary|digital|social|finance|health|pink|purple|cyan|yellow|green|red|black|white|midnight|metal|bubble-gum|gray)/
+// Keep the shade and opacity pairs assembled at runtime. Tailwind scans literal classes in source.
+const runtimeColorCandidates = /^(?=[\w-]+$|[\w-]+-(?:50\/80|200\/20|500\/10|500\/15|700\/20|900\/90)$)/
+
 function generateShades(color, steps) {
   const baseColor = Color(color);
   const shades = {};
@@ -69,10 +74,8 @@ export default {
   variants: {
     extend: {},
   },
-  safelist: [{
-    pattern: /(hover\:|)(bg|text|border|ring|from|to|stroke|via)-(primary|digital|social|finance|health|pink|purple|cyan|yellow|green|red|black|white|midnight|metal|bubble-gum|gray)/
-  }
-
+  safelist: [
+    { pattern: new RegExp(`${runtimeColorCandidates.source}.*${colorUtilities.source}`) },
   ],
   plugins: [],
 }

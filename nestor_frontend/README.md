@@ -23,6 +23,8 @@ Open `http://localhost:5173/`. Guest mode supports browsing and activities that 
 
 ## Build and verify
 
+Use normal PNG and JPEG imports or CSS `url()` references for images in `src/assets/`. The production build converts emitted images to WebP when the output is smaller. Put downloads and app icons that need stable URLs or specific formats in `public/`.
+
 | Command | Purpose |
 | --- | --- |
 | `npm run build` | Runs the TypeScript check and builds the static site into `dist/`. |

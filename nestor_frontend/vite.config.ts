@@ -3,6 +3,7 @@ import { fileURLToPath, URL } from 'node:url'
 import { defineConfig, normalizePath, type Plugin } from 'vite'
 import vue from '@vitejs/plugin-vue'
 import vueDevTools from 'vite-plugin-vue-devtools'
+import { optimizeImages } from './vite/optimizeImages'
 
 function externalVideos(): Plugin {
   const assetPrefix = normalizePath(fileURLToPath(new URL('./src/assets/', import.meta.url)))
@@ -35,7 +36,7 @@ function externalVideos(): Plugin {
 
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [vue(), vueDevTools(), externalVideos()],
+  plugins: [vue(), vueDevTools(), externalVideos(), optimizeImages()],
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url)),

@@ -1,4 +1,9 @@
 <script setup lang="ts">
+import bartlovaPhoto from '@/assets/nas-tym-foto/bartlova.jpg'
+import brabcovaPhoto from '@/assets/nas-tym-foto/brabcova.jpg'
+import hellerovaPhoto from '@/assets/nas-tym-foto/hellerova.jpg'
+import prochazkaPhoto from '@/assets/nas-tym-foto/prochazka.jpg'
+import viteckovaPhoto from '@/assets/nas-tym-foto/viteckova.jpg'
 import janaPhoto from '@/assets/yc/jana_yourchance.jpg'
 import jiriPhoto from '@/assets/yc/jirka_yourchance.jpg'
 import katerinaPhoto from '@/assets/yc/kacka_yourchance.jpg'
@@ -24,7 +29,7 @@ import Breadcrumbs from '@/components/Breadcrumbs.vue'
           <AboutPersonCard
             name="doc. PhDr. Sylva Bártlová, Ph.D."
             email="sbartlova@zsf.jcu.cz"
-            photo="/nas-tym-foto/bartlova.jpg"
+            :photo="bartlovaPhoto"
           >
             <p>
               Pracuje na Ústavu ošetřovatelství, porodní asistence a neodkladné péče Zdravotně
@@ -41,7 +46,7 @@ import Breadcrumbs from '@/components/Breadcrumbs.vue'
           <AboutPersonCard
             name="doc. Ing. Iva Brabcová, Ph.D."
             email="brabcova@zsf.jcu.cz"
-            photo="/nas-tym-foto/brabcova.jpg"
+            :photo="brabcovaPhoto"
           >
             <p>
               Působí na Ústavu ošetřovatelství, porodní asistence a neodkladné péče Zdravotně
@@ -60,7 +65,7 @@ import Breadcrumbs from '@/components/Breadcrumbs.vue'
           <AboutPersonCard
             name="Mgr. Věra Hellerová, Ph.D."
             email="hellerova@zsf.jcu.cz"
-            photo="/nas-tym-foto/hellerova.jpg"
+            :photo="hellerovaPhoto"
           >
             <p>
               Působí na Ústavu ošetřovatelství, porodní asistence a neodkladné péče Zdravotně
@@ -77,7 +82,7 @@ import Breadcrumbs from '@/components/Breadcrumbs.vue'
           <AboutPersonCard
             name="doc. PhDr. Miluše Vítečková, Ph.D., MBA"
             email="mviteckova@pf.jcu.cz"
-            photo="/nas-tym-foto/viteckova.jpg"
+            :photo="viteckovaPhoto"
           >
             <p>
               Působí na Pedagogické fakultě Jihočeské univerzity v Českých Budějovicích, kde se
@@ -96,7 +101,7 @@ import Breadcrumbs from '@/components/Breadcrumbs.vue'
           <AboutPersonCard
             name="PhDr. Miroslav Procházka, Ph.D., MBA"
             email="mproch@pf.jcu.cz"
-            photo="/nas-tym-foto/prochazka.jpg"
+            :photo="prochazkaPhoto"
           >
             <p>
               Působí na Pedagogické fakultě Jihočeské univerzity v Českých Budějovicích. Odborně se
