@@ -1,0 +1,13 @@
+**/bin
+**/obj
+**/.git
+**/.vs
+**/.vscode
+*.user
+*.suo
+Dockerfile
+.dockerignore
+appsettings.Local.json
+/pgdata
+/logs
+/htpasswd

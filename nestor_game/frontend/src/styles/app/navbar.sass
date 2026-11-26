@@ -1,0 +1,97 @@
+#game-navbar
+  -webkit-box-shadow: 0 4px 8px rgba(0,46,78,0.12)
+  box-shadow: 0 4px 8px rgba(0,46,78,0.12)
+  background: #fff
+  z-index: 1000
+  min-height: 56px
+
+  > .container-fluid
+    display: grid
+    grid-template-columns: minmax(0, 1fr) auto
+    grid-template-areas: 'brand action'
+    column-gap: .75rem
+    min-height: 56px
+    padding: 0
+
+  a.navbar-brand
+    grid-area: brand
+    justify-self: start
+    max-width: 100%
+    margin: 0
+    padding: 0
+
+    img
+      max-width: 100%
+      object-fit: contain
+
+  .new-game-button
+    grid-area: action
+    justify-self: end
+    min-height: 44px
+    color: $body-color
+    font-weight: 500
+    text-transform: none
+    white-space: nowrap
+
+    &:hover
+      color: $primary
+
+    &:focus-visible
+      outline: 2px solid $primary
+      outline-offset: -2px
+
+  .nav-month
+    grid-area: month
+
+  .nav-resources
+    grid-area: resources
+    display: grid
+    grid-template-columns: repeat(3, minmax(0, 1fr))
+    gap: .5rem
+    margin: 0
+    padding: 0
+    list-style: none
+
+  .nav-stat
+    display: flex
+    align-items: center
+    gap: .5rem
+
+    img
+      width: 40px
+      height: 40px
+      flex: none
+
+  &.with-resources
+    @include media-breakpoint-up(lg)
+      > .container-fluid
+        grid-template-columns: minmax(0, 1fr) auto auto minmax(0, 1fr)
+        grid-template-areas: 'brand month resources action'
+        column-gap: 1.5rem
+
+      .nav-resources
+        grid-template-columns: repeat(3, minmax(7rem, 1fr))
+        gap: 1.5rem
+
+    @include media-breakpoint-down(md)
+      > .container-fluid
+        grid-template-areas: 'month action' 'resources resources'
+        grid-template-rows: minmax(48px, auto) auto
+
+      .navbar-brand
+        display: none
+
+      .nav-resources
+        padding: .5rem 0
+        border-top: 1px solid $border-color
+
+      .nav-stat
+        gap: .25rem
+        font-size: .75rem
+
+        .small
+          font-size: .625rem
+
+        img
+          width: 24px
+          height: 24px

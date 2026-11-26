@@ -1,0 +1,42 @@
+// Přehled skutečných komunikačních vazeb hlavní aplikace a hry.
+// Vykreslení z kořene projektu:
+// dot -Tsvg docs/assets/diagrams/system-communication.dot -o docs/assets/diagrams/system-communication.svg
+digraph komunikace {
+  graph [rankdir=TB, bgcolor="transparent", fontname="Arial", fontsize=18,
+    nodesep=0.65, ranksep=0.65, pad=0.12, compound=true, newrank=true];
+  node [shape=box, style="rounded,filled", fillcolor="#f1f5f9",
+    color="#526479", fontcolor="#1e3550", fontname="Arial", fontsize=16,
+    margin="0.18,0.14", width=2.5];
+  edge [dir=both, color="#526479", fontcolor="#1e3550",
+    fontname="Arial", fontsize=14, arrowsize=0.7];
+
+  subgraph cluster_main {
+    label="Hlavní aplikace";
+    fontcolor="#1e3550";
+    color="#cbd5e1";
+    style=rounded;
+    margin=18;
+    main_fe [label="Frontend\nVue · prohlížeč"];
+    main_be [label="Backend\nASP.NET Core"];
+    main_db [label="Aplikační data\nPostgreSQL", shape=cylinder];
+    main_fe -> main_be [label="HTTP · JSON\nbearer token"];
+    main_be -> main_db [label="EF Core"];
+  }
+
+  subgraph cluster_game {
+    label="Hra (nestor_game)";
+    fontcolor="#1e3550";
+    color="#cbd5e1";
+    style=rounded;
+    margin=18;
+    game_fe [label="Herní frontend\nReact · prohlížeč"];
+    game_api [label="Herní API a engine\nASP.NET Core"];
+    game_db [label="Herní data\nPostgreSQL", shape=cylinder];
+    game_fe -> game_api [label="HTTP · JSON\nsession cookie"];
+    game_api -> game_db [label="EF Core"];
+  }
+
+  { rank=same; main_fe; game_fe; }
+  { rank=same; main_be; game_api; }
+  { rank=same; main_db; game_db; }
+}

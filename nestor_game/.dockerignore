@@ -1,0 +1,16 @@
+# build artefakty .NET
+**/bin/
+**/obj/
+# frontend
+frontend/node_modules/
+frontend/dist/
+# frontend build se generuje v Dockeru – nekopírovat lokální stav
+Yourchance.Game.API/wwwroot/
+# IDE / VCS / ostatní
+.vs/
+.git/
+.gitignore
+**/*.user
+# tyto soubory build nepotřebuje
+*.md
+generate_seed.ps1

@@ -1,0 +1,48 @@
+NESTOR+ — vzdělávací platforma pro podporu finanční, digitální, sociální
+a zdravotní gramotnosti populace 65+
+
+Copyright 2026 yourchance o. p. s.
+
+Tento produkt byl vytvořen se státní podporou Technologické agentury ČR
+v rámci projektu reg. č. TQ01000591 Programu SIGMA — Podpora a rozvoj
+finanční, digitální, sociální a zdravotní gramotnosti u populace 65+.
+
+Autoři softwaru:
+  Mgr. Ing. Jiří Sissak, Ph.D. — koncepce, algoritmická a výpočetní část
+  Michal Manda — vývoj
+
+----------------------------------------------------------------------
+ROZSAH LICENCE
+----------------------------------------------------------------------
+
+Software zveřejněný v tomto repozitáři je licencován pod licencí
+Apache License 2.0 (viz soubor LICENSE) s následujícími výjimkami:
+
+1. VÝPOČETNÍ JÁDRO
+   Výpočetní jádro aplikace — zejména systém PGN a hodnoticí matice CLWM
+   — je proprietární, tvoří obchodní tajemství yourchance o. p. s.
+   a NENÍ součástí tohoto zveřejnění. Není kryto licencí Apache 2.0 ani
+   žádnou jinou veřejnou licencí. Jeho užití, rozmnožování ani vytváření
+   odvozenin není bez předchozího písemného svolení yourchance o. p. s.
+   dovoleno. Jádro lze zpřístupnit poskytovateli podpory k ověření
+   výsledku na základě vyžádání, jako důvěrnou přílohu.
+
+2. OCHRANNÉ ZNÁMKY
+   Označení NESTOR+ a NESTORPLUS, jakož i logo a vizuální identita
+   aplikace, jsou chráněny jako ochranné známky. Licence Apache 2.0
+   neuděluje právo tato označení užívat (viz čl. 6 licence). Provoz
+   aplikace nebo jejího napodobení pod označením NESTOR+ nebo NESTORPLUS
+   bez samostatné licence yourchance o. p. s. není dovolen.
+
+3. OBSAH
+   Netextové a obsahové součásti platformy (texty, grafika, audiovizuální
+   materiály, vzdělávací obsah) nejsou softwarem a jsou šířeny samostatně
+   pod licencí Creative Commons BY-NC-ND 4.0. Část obsahu v oblasti
+   zdravotní a sociální gramotnosti je dílem Jihočeské univerzity
+   v Českých Budějovicích. Tato licence Apache 2.0 se na obsah nevztahuje.
+
+----------------------------------------------------------------------
+
+Rozdělení práv k výsledkům projektu TQ01000591 mezi příjemce je
+předmětem samostatné písemné dohody a tímto zveřejněním není dotčeno
+ani předjímáno.

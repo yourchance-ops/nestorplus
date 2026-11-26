@@ -1,0 +1,342 @@
+{
+ "id": "m3",
+ "poradi": "3",
+ "nazev": "Jak vytvářet fotky a texty",
+ "podnazev": "Můžete vytvořit krásné fotoalbum pro rodinu, napsat dopis nebo upravit fotku",
+ "rada": "NESTOR+ Digitální jistota",
+ "digcomp": "DigComp 3.0 · oblast 3 · kompetence 3.1, 3.2, 3.3, 3.4",
+ "web": "https://nestorplus.cz",
+ "uvod": [
+  "Diderot a jeho přátelé nejen četli, ale sami psali Encyklopedii – a podělili se o své vědění s celým světem. Dnes může tvořit každý z nás: vyfotit vnoučata na zahradě, sepsat rodinné recepty nebo napsat dopis kamarádce z mládí.",
+  "Telefon nebo počítač je přitom fotoaparát, psací stroj i fotolaboratoř v jednom. V tomto kurzu si ukážeme, jak s nimi tvořit – a jak se o své dílo podělit s rodinou tak, aby to bylo bezpečné a slušné."
+ ],
+ "citat": {
+  "text": "Jednou vidět je lepší než stokrát slyšet.",
+  "autor": "lidové přísloví"
+ },
+ "cile": [
+  "pořídím pěknou fotku telefonem",
+  "fotku oříznu a zesvětlím",
+  "napíšu dopis na počítači nebo hlasem",
+  "vytvořím album a pošlu ho rodině",
+  "vím, co smím a nesmím sdílet"
+ ],
+ "lekce": [
+  {
+   "id": "l1",
+   "nazev": "Pěkná fotka telefonem",
+   "ikona": "📷",
+   "text": [
+    "Fotoaparát v telefonu otevřete ikonou fotoaparátu. Fotku pořídíte velkým kulatým tlačítkem dole na obrazovce.",
+    "Tři rady pro hezčí fotky: Světlo mějte za sebou, ne za tím, koho fotíte – jinak bude tvář tmavá. Telefon držte pevně oběma rukama a před vyfocením klepněte prstem na obličej na displeji, aby byl ostrý. A přibližte se: zblízka vypadá fotka živěji.",
+    "Pokud je na fotce šmouha, otřete čočku fotoaparátu na zadní straně telefonu měkkým hadříkem."
+   ],
+   "tip": "Nebojte se vyfotit stejnou věc víckrát. Fotky nic nestojí a pak si vyberete tu nejhezčí.",
+   "cviceni": {
+    "typ": "volba",
+    "zadani": "Fotíte vnučku u okna, za ní svítí slunce. Na fotce je jen tmavá silueta. Co pomůže?",
+    "moznosti": [
+     {
+      "text": "Přejdu tak, aby okno bylo za mnou a světlo jí svítilo do tváře",
+      "spravne": true,
+      "vysvetleni": "Výborně. Světlo má svítit na toho, koho fotíte."
+     },
+     {
+      "text": "Vyfotím to znovu stejně, třeba to vyjde",
+      "spravne": false,
+      "vysvetleni": "Při stejném světle vznikne stejná silueta. Změňte místo."
+     },
+     {
+      "text": "Zakryji si čočku prstem, aby nesvítilo slunce",
+      "spravne": false,
+      "vysvetleni": "Pak by fotka byla úplně černá. Pomůže otočit se tak, aby světlo bylo za vámi."
+     }
+    ]
+   }
+  },
+  {
+   "id": "l2",
+   "nazev": "Úprava fotky",
+   "ikona": "✂️",
+   "text": [
+    "Fotku nemusíte nechat, jak je. Otevřete ji v Galerii nebo ve Fotkách a klepněte na „Upravit“ – bývá to ikona tužky nebo posuvníků.",
+    "Oříznutí: odstraní, co na fotce nechcete, třeba kus cizího auta na kraji. Táhněte prstem za rohy rámečku. Jas: fotku zesvětlí nebo ztmaví. Otočení: když je fotka nakřivo nebo vzhůru nohama.",
+    "Až budete spokojení, klepněte na „Uložit“ nebo „Hotovo“. Většina telefonů si původní fotku pamatuje, takže úpravu můžete později vrátit."
+   ],
+   "tip": "Méně je více. Jemné zesvětlení a oříznutí obvykle stačí. Fotka s příliš silnými filtry vypadá nepřirozeně.",
+   "cviceni": {
+    "typ": "karty",
+    "zadani": "Klepněte na každou úpravu a zjistěte, k čemu slouží.",
+    "nadpis": "✂️ Úpravy fotky",
+    "ikona": "✂️",
+    "dalsi": "Další úprava →",
+    "zpet": "← Zpět na úpravy",
+    "konec": "Znám je, další lekce →",
+    "tisk_pokyn": "Přečtěte si každou úpravu. Pak si ji vyzkoušejte na jedné své fotce.",
+    "tisk_ukol": "Kterou úpravu jsem vyzkoušel/a a jak dopadla?",
+    "karty": [
+     {
+      "predni": "Oříznout",
+      "zadni": "Odstraní rušivé okraje. Tvář nebo hlavní věc dostanete doprostřed."
+     },
+     {
+      "predni": "Jas",
+      "zadni": "Zesvětlí tmavou fotku z pokoje nebo ztmaví přesvětlenou fotku ze slunce."
+     },
+     {
+      "predni": "Otočit",
+      "zadni": "Srovná fotku, která je nakřivo, bokem nebo vzhůru nohama."
+     },
+     {
+      "predni": "Vrátit úpravy",
+      "zadni": "Když se úprava nepovede, vrátíte fotku do původní podoby."
+     }
+    ]
+   }
+  },
+  {
+   "id": "l3",
+   "nazev": "Dopis na počítači i hlasem",
+   "ikona": "📝",
+   "text": [
+    "Na počítači píšete dopisy v textovém editoru, například ve Wordu nebo v Google Dokumentech. Na telefonu stačí poznámky nebo rovnou e-mail či zpráva.",
+    "Velké písmeno napíšete klávesou Shift (šipka nahoru), novou řádku klávesou Enter. Překlep smažete klávesou Backspace (šipka doleva nad Enterem). Pokud se vám něco nepovede, kombinace Ctrl + Z krok vrátí zpět.",
+    "Psát můžete i hlasem. Na klávesnici telefonu klepněte na ikonu mikrofonu a mluvte. Telefon vaše slova přepíše. Čárky a tečky vyslovte: „čárka“, „tečka“."
+   ],
+   "tip": "Před odesláním si dopis jednou přečtěte. Při diktování telefon občas zamění slovo, které zní podobně.",
+   "cviceni": {
+    "typ": "volba",
+    "zadani": "Bolí vás prsty a nechce se vám psát na malé klávesnici. Jak napíšete dlouhou zprávu kamarádce?",
+    "moznosti": [
+     {
+      "text": "Klepnu na mikrofon na klávesnici a zprávu nadiktuji",
+      "spravne": true,
+      "vysvetleni": "Výborně. Diktování šetří prsty i čas. Na konci zprávu jen zkontrolujte."
+     },
+     {
+      "text": "Zprávu raději nenapíšu",
+      "spravne": false,
+      "vysvetleni": "Škoda, kamarádka by se potěšila. Zkuste mikrofon na klávesnici."
+     },
+     {
+      "text": "Napíšu jen „ahoj“",
+      "spravne": false,
+      "vysvetleni": "I to potěší, ale chtěla jste napsat víc. S diktováním to zvládnete bez námahy."
+     }
+    ]
+   }
+  },
+  {
+   "id": "l4",
+   "nazev": "Rodinné album",
+   "ikona": "📚",
+   "text": [
+    "Fotky z oslavy nebo dovolené nemusíte posílat po jedné. Můžete vytvořit sdílené album – jednu „složku“, do které se může dívat celá rodina, a třeba i přidávat své fotky.",
+    "Na Androidu se používají Fotky Google, na iPhonu aplikace Fotky. Vyberete fotky, zvolíte „Přidat do alba“ nebo „Sdílet“ a pozvete členy rodiny.",
+    "Chcete album v ruce? Fotky můžete nechat vytisknout nebo z nich nechat vyrobit fotoknihu. Objednává se přes internet a domů přijde hotová kniha."
+   ],
+   "tip": "Album pojmenujte tak, abyste ho za rok našli: „Babiččiny 80. narozeniny 2026“ místo „Album 1“.",
+   "cviceni": {
+    "typ": "volba",
+    "zadani": "Máte 40 fotek z oslavy a chcete, aby je viděla celá rodina. Co je nejjednodušší?",
+    "moznosti": [
+     {
+      "text": "Vytvořím sdílené album a pozvu do něj rodinu",
+      "spravne": true,
+      "vysvetleni": "Správně. Všichni uvidí všechny fotky na jednom místě a mohou přidat své."
+     },
+     {
+      "text": "Pošlu každému čtyřicet zpráv s jednou fotkou",
+      "spravne": false,
+      "vysvetleni": "Šlo by to, ale zabere to hodně času a rodině to zahltí telefony."
+     },
+     {
+      "text": "Vyfotím každou fotku znovu z obrazovky",
+      "spravne": false,
+      "vysvetleni": "Fotky by ztratily kvalitu. Sdílené album je rychlejší a fotky zůstanou ostré."
+     }
+    ]
+   }
+  },
+  {
+   "id": "l5",
+   "nazev": "Co smím sdílet",
+   "ikona": "🤝",
+   "text": [
+    "Fotka zachycuje člověka – a ten má právo rozhodnout, kdo ji uvidí. Než zveřejníte fotku někoho jiného, zeptejte se ho. U vnoučat se zeptejte rodičů.",
+    "Rozdíl je v tom, KOMU fotku pošlete. Do rodinného alba nebo soukromé zprávy je to v pořádku. Na veřejný Facebook ji ale uvidí i cizí lidé – a fotka z internetu se už nikdy úplně nesmaže.",
+    "Pozor také na to, co je na fotce v pozadí: adresa domu, číslo dveří, jízdenka nebo doklad. Podvodníci umějí takové drobnosti zneužít."
+   ],
+   "tip": "Dobré pravidlo: zveřejňujte jen to, co byste klidně ukázali i cizímu člověku na ulici.",
+   "cviceni": {
+    "typ": "trideni",
+    "zadani": "U každé situace rozhodněte: je to v pořádku, nebo se mám nejdřív zeptat?",
+    "nadpis": "🤝 V pořádku, nebo se zeptat?",
+    "ikony": [
+     "✅",
+     "❓"
+    ],
+    "volby": [
+     "V pořádku",
+     "Nejdřív se zeptám"
+    ],
+    "spatne": "Zamyslete se, kdo fotku uvidí a jestli by s tím člověk na fotce souhlasil.",
+    "polozky": [
+     {
+      "text": "Pošlu fotku z oslavy do sdíleného rodinného alba.",
+      "spravne": 0,
+      "vysvetleni": "Album vidí jen rodina, kterou jste pozvali. To je v pořádku."
+     },
+     {
+      "text": "Dám fotku vnučky z koupaliště na veřejný Facebook.",
+      "spravne": 1,
+      "vysvetleni": "Veřejnou fotku uvidí i cizí lidé. U dětí se vždy zeptejte rodičů."
+     },
+     {
+      "text": "Zveřejním fotku sousedky, jak spí na lavičce.",
+      "spravne": 1,
+      "vysvetleni": "Sousedka by s tím nejspíš nesouhlasila. Bez svolení ji nezveřejňujte."
+     }
+    ]
+   }
+  },
+  {
+   "id": "l6",
+   "nazev": "Cizí fotky a texty",
+   "ikona": "©️",
+   "text": [
+    "Obrázky a texty na internetu mají své autory. To, že něco najdete na internetu, neznamená, že to můžete volně používat. Autor má na své dílo práva.",
+    "Pro soukromé účely – třeba přání pro rodinu – si obrázek z internetu použít můžete. Kdybyste ho ale chtěli zveřejnit nebo vytisknout na plakát spolku, hledejte volná díla.",
+    "Volné obrázky nabízí například Wikimedia Commons (commons.wikimedia.org) nebo Pixabay (pixabay.com). U každého obrázku je napsáno, jak ho smíte použít. Když citujete cizí text, uveďte, odkud je."
+   ],
+   "tip": "Nejjistější je použít vlastní fotku. Ta je jen vaše a můžete s ní dělat, co chcete.",
+   "cviceni": {
+    "typ": "volba",
+    "zadani": "Chystáte plakát na výstavu zahrádkářů. Jaký obrázek použijete?",
+    "moznosti": [
+     {
+      "text": "Vlastní fotku nebo obrázek z Wikimedia Commons s povoleným použitím",
+      "spravne": true,
+      "vysvetleni": "Správně. Vlastní fotka nebo volné dílo – s tím budete mít klid."
+     },
+     {
+      "text": "První hezký obrázek z vyhledávače",
+      "spravne": false,
+      "vysvetleni": "Ten může mít autora, který s použitím nesouhlasí. Na veřejný plakát hledejte volná díla."
+     },
+     {
+      "text": "Fotku z kalendáře od kamaráda",
+      "spravne": false,
+      "vysvetleni": "Fotky v kalendáři mají svého autora. Na plakát potřebujete jeho souhlas."
+     }
+    ]
+   }
+  }
+ ],
+ "kviz": [
+  {
+   "otazka": "Kde má být světlo, když někoho fotíte?",
+   "moznosti": [
+    "Za tím, koho fotím",
+    "Za mnou, aby svítilo na fotografovaného",
+    "Na tom nezáleží"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Světlo za vámi osvítí tvář fotografovaného."
+  },
+  {
+   "otazka": "Jak odstraníte z fotky rušivý okraj?",
+   "moznosti": [
+    "Oříznutím",
+    "Zvýšením jasu",
+    "Fotku musím smazat"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Oříznutí odstraní, co na fotce nechcete."
+  },
+  {
+   "otazka": "Jak napíšete zprávu hlasem?",
+   "moznosti": [
+    "Klepnu na mikrofon na klávesnici",
+    "Budu mluvit na displej",
+    "Zavolám kamarádce"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Mikrofon na klávesnici přepíše vaše slova do textu."
+  },
+  {
+   "otazka": "Jak nejlépe ukážete rodině mnoho fotek najednou?",
+   "moznosti": [
+    "Sdíleným albem",
+    "Každou fotkou zvlášť",
+    "Nijak, fotky se sdílet nedají"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Sdílené album je jedno místo pro všechny fotky."
+  },
+  {
+   "otazka": "Chcete zveřejnit fotku vnuka na Facebooku. Co uděláte nejdřív?",
+   "moznosti": [
+    "Nic, je to můj vnuk",
+    "Zeptám se jeho rodičů",
+    "Fotku upravím filtrem"
+   ],
+   "spravne": 1,
+   "vysvetleni": "U dětí rozhodují rodiče, kdo jejich fotku uvidí."
+  },
+  {
+   "otazka": "Kde najdete obrázky, které smíte volně použít?",
+   "moznosti": [
+    "Kdekoli na internetu",
+    "Například na Wikimedia Commons",
+    "Jen v knihovně"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Wikimedia Commons a Pixabay nabízejí volná díla s popsanými podmínkami."
+  }
+ ],
+ "sebehodnoceni": [
+  "Vyfotím pěknou fotku telefonem.",
+  "Fotku umím oříznout a zesvětlit.",
+  "Napíšu dopis nebo zprávu – i hlasem.",
+  "Vytvořím album a pošlu ho rodině.",
+  "Vím, co smím zveřejnit."
+ ],
+ "seb_lekce": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "urovne": [
+  "Začínám",
+  "S pomocí zvládnu",
+  "Zvládnu sám/sama",
+  "Pomáhám ostatním"
+ ],
+ "tahak": [
+  "Fotka: světlo za mnou, klepnout na tvář, přiblížit se.",
+  "Úprava: Galerie / Fotky → Upravit → oříznout, jas, uložit.",
+  "Psaní hlasem: mikrofon na klávesnici, „čárka“, „tečka“.",
+  "Ctrl + Z vrátí poslední krok.",
+  "Hodně fotek = sdílené album.",
+  "Cizí fotku zveřejním jen se souhlasem.",
+  "Volné obrázky: commons.wikimedia.org, pixabay.com.",
+  "V nouzi volám 112 – tísňové volání."
+ ],
+ "kontakty": [
+  {
+   "nazev": "Tísňové volání (IZS)",
+   "hodnota": "112"
+  },
+  {
+   "nazev": "Linka NESTOR+",
+   "hodnota": "607 209 505"
+  }
+ ],
+ "dalsi": {
+  "nazev": "Jak se chránit před podvodníky",
+  "popis": "Podvodníci se často zaměřují na seniory. Naučíte se, jak je poznat a jak ochránit své peníze."
+ }
+}

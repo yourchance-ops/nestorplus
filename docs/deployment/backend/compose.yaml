@@ -1,0 +1,48 @@
+name: nestor-backend
+
+services:
+  db:
+    image: postgres:15
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: nestor
+      POSTGRES_USER: nestor
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Doplnte DB_PASSWORD v souboru .env}
+      JOBS_DB_PASSWORD: ${JOBS_DB_PASSWORD:?Doplnte JOBS_DB_PASSWORD v souboru .env}
+    volumes:
+      - appdata:/var/lib/postgresql/data
+      - ./init-hangfire.sh:/docker-entrypoint-initdb.d/init-hangfire.sh:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U nestor -d nestor"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  app:
+    build:
+      context: ../../../nestor_backend
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ASPNETCORE_URLS: http://+:8080
+      # The host nginx replaces forwarded headers and reaches the loopback-only published port.
+      ForwardedHeaders__TrustImmediateProxy: "true"
+      ConnectionStrings__DefaultConnection: "Host=db;Database=nestor;Username=nestor;Password=${DB_PASSWORD}"
+      ConnectionStrings__HangfireConnection: "Host=db;Database=hangfire;Username=hangfire;Password=${JOBS_DB_PASSWORD}"
+      JWT__Secret: ${JWT_SECRET:?Doplnte JWT_SECRET v souboru .env}
+      Cors__AllowedOrigins__0: ${FRONTEND_ORIGIN:?Doplnte FRONTEND_ORIGIN v souboru .env}
+      PasswordRecovery__ResetUrl: ${RESET_URL:?Doplnte RESET_URL v souboru .env}
+      Smtp__Host: ${SMTP_HOST:-}
+      Smtp__Port: ${SMTP_PORT:-587}
+      Smtp__Username: ${SMTP_USERNAME:-}
+      Smtp__Password: ${SMTP_PASSWORD:-}
+      Smtp__From: ${SMTP_FROM:-}
+      Smtp__UseSsl: ${SMTP_USE_SSL:-true}
+    ports:
+      - "127.0.0.1:18081:8080"
+
+volumes:
+  appdata:

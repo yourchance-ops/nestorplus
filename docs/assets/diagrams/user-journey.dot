@@ -1,0 +1,31 @@
+// Typický průchod hlavní aplikací; pořadí vzdělávacích aktivit je volitelné.
+// Vykreslení SVG a PNG (150 DPI) z kořene projektu:
+// dot -Tsvg docs/assets/diagrams/user-journey.dot -o docs/assets/diagrams/user-journey.svg
+// dot -Tpng -Gdpi=150 docs/assets/diagrams/user-journey.dot -o docs/assets/diagrams/user-journey.png
+
+digraph pruchod_uzivatele {
+  graph [rankdir=TB, bgcolor="transparent", nodesep=0.4, ranksep=0.36, pad=0.12];
+  node [shape=box, style="rounded,filled", fillcolor="#f1f5f9",
+    color="#526479", fontcolor="#1e3550", fontname="Arial", fontsize=16,
+    margin="0.16,0.12", width=2.9];
+  edge [color="#526479", fontcolor="#1e3550", fontname="Arial", fontsize=13,
+    arrowsize=0.7];
+
+  vstup [label="Vstup do Nestor+", shape=oval, width=2.5];
+  host [label="Režim hosta\nobsah a procvičování\nbez ukládání výsledků a PGN", fillcolor="#ffffff"];
+  ucet [label="Registrace / přihlášení\nnový účet: registrační dotazník"];
+  sebereflexe [label="Sebereflektivní test\nsebehodnocení čtyř gramotností\nuložení dílčích skóre pro výpočet PGN", fillcolor="#e6eef6"];
+  obsah [label="Studium a procvičování\nvýběr obsahu podle zájmu"];
+  simulatory [label="Řešení simulátorů\nuložení výsledku ovlivňuje PGN", fillcolor="#e6eef6"];
+  prehled [label="Sledování vlastního PGN\nMůj pas PGN"];
+
+  { rank=same; host; ucet; }
+  vstup -> host [label="anonymně"];
+  vstup -> ucet [label="s účtem"];
+  ucet -> sebereflexe [label="test dosud neuložen"];
+  sebereflexe -> obsah;
+  ucet -> obsah [label="test již uložen", style=dashed];
+  obsah -> simulatory;
+  simulatory -> prehled;
+  prehled:e -> obsah:e [label="další\nvzdělávání", constraint=false];
+}

@@ -1,0 +1,53 @@
+project_id = "your-project-id"
+
+cloud_run = {
+  backend = {
+    image = "europe-west3-docker.pkg.dev/your-project-id/nestor/backend:1.0.0"
+    secret_env = {
+      ConnectionStrings__DefaultConnection  = { secret = "backend-db-connection", version = "1" }
+      ConnectionStrings__HangfireConnection = { secret = "hangfire-db-connection", version = "1" }
+      JWT__Secret                           = { secret = "backend-jwt-secret", version = "1" }
+      # Smtp__ConfigJson                      = { secret = "backend-smtp-config", version = "1" }
+    }
+  }
+  game = {
+    image = "europe-west3-docker.pkg.dev/your-project-id/nestor/game:1.0.0"
+    secret_env = {
+      ConnectionStrings__DefaultConnection = { secret = "game-db-connection", version = "1" }
+    }
+  }
+  forum = {
+    image = "europe-west3-docker.pkg.dev/your-project-id/nestor/forum:1.0.0"
+    secret_env = {
+      DB_PASSWORD = { secret = "forum-db-password", version = "1" }
+    }
+  }
+}
+
+# Enable the production custom hostnames and managed HTTPS certificates.
+# firebase_custom_domain = "nestorplus.cz"
+# cloud_run_domains = {
+#   backend = "api.nestorplus.cz"
+#   game    = "minihra.nestorplus.cz"
+#   forum   = "forum.nestorplus.cz"
+# }
+
+# Configure these addresses in the local tfvars file for the expert question form.
+# expert_question_recipients = {
+#   financni  = "finance@example.org"
+#   digitalni = "digital@example.org"
+#   socialni  = "social@example.org"
+# }
+
+# The dedicated video bucket is public by default.
+# public_videos = false
+
+# Set this for cross-origin JavaScript fetches or video elements using crossorigin.
+# video_origins = ["https://www.example.org"]
+
+# PostgreSQL 18 is the default. Uncomment to set the version explicitly.
+# postgres_version = "POSTGRES_18"
+
+# Daily backups stay enabled if point-in-time recovery is disabled.
+# enable_pitr = false
+

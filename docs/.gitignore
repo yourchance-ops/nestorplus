@@ -1,0 +1,25 @@
+# Documentation build and schema export outputs.
+/build/
+/tools/**/bin/
+/tools/**/obj/
+
+# Local editor settings.
+.vs/
+.idea/
+
+# Local Docker Compose environment files containing credentials.
+/deployment/**/.env
+/deployment/**/.env.*
+!/deployment/**/.env.example
+
+# Operating system files.
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Generated schema exports and diagram previews.
+/assets/diagrams/backend-schema.dot
+/assets/diagrams/backend-schema.json
+/assets/diagrams/game-schema.dot
+/assets/diagrams/game-schema.json
+/assets/diagrams/*.png

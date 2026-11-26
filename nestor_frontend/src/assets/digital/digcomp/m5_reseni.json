@@ -1,0 +1,342 @@
+{
+ "id": "m5",
+ "poradi": "5",
+ "nazev": "Když něco nefunguje v digisvětě",
+ "podnazev": "Nebojte se, když něco přestane fungovat. Většina problémů se dá snadno vyřešit",
+ "rada": "NESTOR+ Digitální jistota",
+ "digcomp": "DigComp 3.0 · oblast 5 · kompetence 5.1, 5.2, 5.3",
+ "web": "https://nestorplus.cz",
+ "uvod": [
+  "Telefon zamrzne, internet nejde, heslo vypadlo z hlavy. Stává se to každému – i mladým lidem a odborníkům. Rozdíl je jen v tom, že vědí, kde začít.",
+  "Technika se nerozbije tím, že na ni sáhnete. Většinu potíží vyřeší několik jednoduchých kroků, které se v tomto kurzu naučíte. A když to nepůjde, budete vědět, koho a jak požádat o pomoc."
+ ],
+ "citat": {
+  "text": "Chybami se člověk učí.",
+  "autor": "přísloví"
+ },
+ "cile": [
+  "zachovám klid a vím, kde začít",
+  "umím zařízení restartovat",
+  "poradím si, když nejde internet",
+  "obnovím zapomenuté heslo",
+  "vím, jak si říct o pomoc"
+ ],
+ "lekce": [
+  {
+   "id": "l1",
+   "nazev": "Klid a první pomoc",
+   "ikona": "🧘",
+   "text": [
+    "Když se něco nečekaného objeví na obrazovce, nejdřív se nadechněte. Nic nemačkejte zbrkle a nic nevypínejte vytržením ze zásuvky.",
+    "Přečtěte si, co na obrazovce stojí. Často je tam přímo napsáno, co se stalo a co máte udělat – třeba „Není připojení k internetu“ nebo „Je k dispozici aktualizace“.",
+    "Vyfoťte si hlášku snímkem obrazovky nebo ji opište. Až budete volat o pomoc, budete přesně vědět, co říct."
+   ],
+   "tip": "Pozor: hláška, která vás straší („Váš počítač je napaden, volejte toto číslo!“), je téměř vždy podvod. Zavřete okno a nikam nevolejte.",
+   "cviceni": {
+    "typ": "volba",
+    "zadani": "Na obrazovce se objeví okno, kterému nerozumíte. Co uděláte nejdřív?",
+    "moznosti": [
+     {
+      "text": "V klidu si přečtu, co v okně stojí",
+      "spravne": true,
+      "vysvetleni": "Správně. Hláška často sama poradí, co dělat."
+     },
+     {
+      "text": "Hned vytáhnu počítač ze zásuvky",
+      "spravne": false,
+      "vysvetleni": "Náhlé odpojení může poškodit rozdělanou práci. Nejdřív si přečtěte, co se děje."
+     },
+     {
+      "text": "Rychle klepnu na všechna tlačítka",
+      "spravne": false,
+      "vysvetleni": "Tím můžete nechtěně něco potvrdit. Nejdřív číst, potom klepat."
+     }
+    ]
+   }
+  },
+  {
+   "id": "l2",
+   "nazev": "Vypnout a zapnout",
+   "ikona": "🔄",
+   "text": [
+    "Restart – vypnutí a znovu zapnutí – vyřeší překvapivě mnoho potíží. Zařízení si při něm „uklidí“ a začne znovu načisto.",
+    "Telefon: podržte tlačítko zapnutí na boku, dokud se neobjeví nabídka, a zvolte „Restartovat“. Na iPhonu podržte zároveň tlačítko zapnutí a hlasitosti a posuňte „Vypnout“; pak telefon znovu zapněte.",
+    "Počítač: klepněte na Start (logo Windows vlevo dole), pak na ikonu vypínače a zvolte „Restartovat“. Když zamrzne úplně, podržte vypínač na počítači asi deset vteřin."
+   ],
+   "tip": "Než zavoláte o pomoc, zkuste restart. Poradce se vás na něj stejně zeptá jako první.",
+   "cviceni": {
+    "typ": "volba",
+    "zadani": "Telefon je pomalý a aplikace se zasekávají. Co zkusíte jako první?",
+    "moznosti": [
+     {
+      "text": "Telefon restartuji",
+      "spravne": true,
+      "vysvetleni": "Výborně. Restart často vyřeší zpomalení a zaseknuté aplikace."
+     },
+     {
+      "text": "Koupím nový telefon",
+      "spravne": false,
+      "vysvetleni": "To je zbytečně drahé řešení. Nejdřív zkuste restart."
+     },
+     {
+      "text": "Smažu všechny fotky",
+      "spravne": false,
+      "vysvetleni": "O fotky byste přišli a pomoci to nemusí. Začněte restartem."
+     }
+    ]
+   }
+  },
+  {
+   "id": "l3",
+   "nazev": "Nejde internet",
+   "ikona": "📶",
+   "text": [
+    "Nejdřív zjistěte, jestli jste připojení. Nahoře na obrazovce telefonu nebo vpravo dole na počítači je ikona Wi-Fi (vějíř) nebo mobilního signálu (čárky).",
+    "Doma: zkontrolujte, jestli na routeru – krabičce s blikajícími světýlky – svítí kontrolky. Pokud ne, vytáhněte ho ze zásuvky, počkejte půl minuty a znovu zapojte. Pak chvíli vydržte, než naběhne.",
+    "Na telefonu zkuste zapnout a vypnout režim „Letadlo“. Telefon se tím znovu připojí k síti. Venku bez Wi-Fi musíte mít zapnutá mobilní data."
+   ],
+   "tip": "Když nejde internet nikomu v domácnosti, může být výpadek u poskytovatele. Číslo na jeho zákaznickou linku si zapište na router.",
+   "cviceni": {
+    "typ": "karty",
+    "zadani": "Klepněte na každou kartu. Postupujte v tomto pořadí, dokud internet nepůjde.",
+    "nadpis": "📶 Postup krok za krokem",
+    "ikona": "📶",
+    "dalsi": "Další krok →",
+    "zpet": "← Zpět na kroky",
+    "konec": "Znám postup, další lekce →",
+    "tisk_pokyn": "Postupujte v tomto pořadí. Odškrtávejte si, co jste už zkusili.",
+    "tisk_ukol": "Telefon na zákaznickou linku mého poskytovatele internetu:",
+    "karty": [
+     {
+      "predni": "Podívat se na ikonu",
+      "zadni": "Je vidět vějíř Wi-Fi nebo čárky signálu? Pokud ne, nejste připojeni."
+     },
+     {
+      "predni": "Režim Letadlo",
+      "zadni": "Na telefonu ho zapněte a po pár vteřinách vypněte. Telefon se znovu připojí."
+     },
+     {
+      "predni": "Restart routeru",
+      "zadni": "Vytáhnout ze zásuvky, počkat půl minuty, zapojit a chvíli počkat."
+     },
+     {
+      "predni": "Zavolat poskytovateli",
+      "zadni": "Když nic nepomůže, výpadek může být u něj. Zavolejte na zákaznickou linku."
+     }
+    ]
+   }
+  },
+  {
+   "id": "l4",
+   "nazev": "Zapomenuté heslo",
+   "ikona": "🔑",
+   "text": [
+    "Zapomenuté heslo není žádná katastrofa. Na přihlašovací stránce klepněte na odkaz „Zapomněli jste heslo?“ nebo „Obnovit heslo“.",
+    "Služba vám pošle odkaz nebo kód na váš e-mail či do SMS. Přes něj si nastavíte heslo nové. Proto je důležité mít v účtu uvedené správné telefonní číslo a e-mail.",
+    "U bankovnictví je postup jiný – obnovu hesla tam obvykle řešíte přes zákaznickou linku banky nebo na pobočce."
+   ],
+   "tip": "Obnovu hesla si vyžádejte jen vy sami. Když vám přijde kód k obnově, o který jste nežádali, nikomu ho neposílejte – někdo se možná snaží dostat do vašeho účtu.",
+   "cviceni": {
+    "typ": "volba",
+    "zadani": "Nemůžete si vzpomenout na heslo do e-mailu. Co uděláte?",
+    "moznosti": [
+     {
+      "text": "Klepnu na „Zapomněli jste heslo?“ a nastavím nové",
+      "spravne": true,
+      "vysvetleni": "Správně. Služba vám pošle kód a nové heslo si nastavíte během chvilky."
+     },
+     {
+      "text": "Založím si úplně nový e-mail",
+      "spravne": false,
+      "vysvetleni": "Přišli byste o staré zprávy a kontakty. Obnova hesla je jednodušší."
+     },
+     {
+      "text": "Budu zkoušet hesla, dokud se netrefím",
+      "spravne": false,
+      "vysvetleni": "Po několika pokusech se účet může dočasně zablokovat. Využijte obnovu hesla."
+     }
+    ]
+   }
+  },
+  {
+   "id": "l5",
+   "nazev": "Plná paměť a aktualizace",
+   "ikona": "💾",
+   "text": [
+    "Telefon hlásí „Málo místa v úložišti“? Paměť zabírají hlavně videa a fotky. Projděte Galerii a smažte rozmazané fotky a dlouhá videa, která nepotřebujete. Fotky si můžete předem zálohovat na internet (Fotky Google, iCloud).",
+    "Místo zabírají i aplikace, které nepoužíváte. Ty můžete odinstalovat – podržte na nich prst a zvolte „Odinstalovat“ nebo „Odstranit aplikaci“.",
+    "Aktualizace jsou opravy a vylepšení od výrobce. Často zalepují bezpečnostní díry, proto je dobré je instalovat. Nejlépe večer, když telefon nabíjíte."
+   ],
+   "tip": "Aktualizace stahujte jen přes Nastavení telefonu nebo Obchod Play / App Store. Nikdy přes odkaz v e-mailu nebo vyskakovacím okně.",
+   "cviceni": {
+    "typ": "trideni",
+    "zadani": "U každé situace rozhodněte: udělat, nebo raději ne?",
+    "nadpis": "💾 Udělat, nebo raději ne?",
+    "ikony": [
+     "✅",
+     "✋"
+    ],
+    "volby": [
+     "Udělat",
+     "Raději ne"
+    ],
+    "spatne": "Zamyslete se, odkud nabídka přichází a jestli o něco nepřijdete.",
+    "polozky": [
+     {
+      "text": "V Nastavení telefonu je dostupná aktualizace systému.",
+      "spravne": 0,
+      "vysvetleni": "Aktualizace z Nastavení je od výrobce a chrání telefon. Nainstalujte ji při nabíjení."
+     },
+     {
+      "text": "Vyskočí okno: „Váš telefon je pomalý! Stáhněte tento čistič zdarma.“",
+      "spravne": 1,
+      "vysvetleni": "Vyskakovací „čističe“ bývají reklama nebo škodlivý program. Zavřete okno."
+     },
+     {
+      "text": "Smažu dvacet rozmazaných fotek stejného západu slunce.",
+      "spravne": 0,
+      "vysvetleni": "Uvolníte místo a nejhezčí fotka vám zůstane."
+     }
+    ]
+   }
+  },
+  {
+   "id": "l6",
+   "nazev": "Jak si říct o pomoc",
+   "ikona": "🙋",
+   "text": [
+    "Říct si o pomoc není ostuda, ale chytrost. Abyste ji dostali rychle, popište problém přesně: CO nefunguje, CO jste dělali, když se to stalo, a CO na obrazovce stojí.",
+    "Pomoc najdete u rodiny a přátel, v místní knihovně (mnohé pořádají kurzy a poradny pro seniory), v klubech seniorů nebo na lince NESTOR+.",
+    "Na internetu najdete i návody s videem. Do vyhledávače napište, co se děje, a název zařízení – například „jak restartovat Samsung“ nebo „iPhone nejde zvuk“."
+   ],
+   "tip": "Nikdy nedávejte cizímu člověku, který vám sám zavolal „s pomocí“, přístup do svého počítače nebo telefonu. Opravdová technická podpora vám sama nevolá.",
+   "cviceni": {
+    "typ": "volba",
+    "zadani": "Voláte vnukovi, že něco nejde. Jak problém popíšete nejlépe?",
+    "moznosti": [
+     {
+      "text": "„Chtěla jsem poslat e-mail a objevilo se: Není připojení k internetu.“",
+      "spravne": true,
+      "vysvetleni": "Výborně. Vnuk hned ví, co jste dělala a co se stalo."
+     },
+     {
+      "text": "„Nic nefunguje.“",
+      "spravne": false,
+      "vysvetleni": "Vnuk neví, kde začít. Popište, co jste dělala a co vidíte."
+     },
+     {
+      "text": "„Asi jsem to rozbila.“",
+      "spravne": false,
+      "vysvetleni": "Nejspíš jste nic nerozbila. Řekněte, co přesně se stalo."
+     }
+    ]
+   }
+  }
+ ],
+ "kviz": [
+  {
+   "otazka": "Co uděláte nejdřív, když se objeví neznámé okno?",
+   "moznosti": [
+    "V klidu si ho přečtu",
+    "Vytáhnu zástrčku",
+    "Klepnu na všechno"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Hláška často sama poradí."
+  },
+  {
+   "otazka": "Co vyřeší mnoho potíží s telefonem i počítačem?",
+   "moznosti": [
+    "Restart",
+    "Nový obal",
+    "Hlasitější zvuk"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Vypnutí a zapnutí zařízení uklidí."
+  },
+  {
+   "otazka": "Doma nejde internet. Co zkusíte?",
+   "moznosti": [
+    "Restart routeru",
+    "Vyměním telefon",
+    "Smažu aplikace"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Vytáhnout ze zásuvky, počkat, zapojit."
+  },
+  {
+   "otazka": "Okno hlásí: „Počítač je napaden, volejte toto číslo!“ Co to je?",
+   "moznosti": [
+    "Varování od výrobce",
+    "Podvod – zavřu okno a nevolám",
+    "Aktualizace"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Strašící okna s telefonním číslem jsou podvod."
+  },
+  {
+   "otazka": "Zapomněli jste heslo. Kde začnete?",
+   "moznosti": [
+    "„Zapomněli jste heslo?“ na přihlašovací stránce",
+    "Založím nový účet",
+    "Zkouším hesla dokola"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Obnova hesla je rychlá a bezpečná."
+  },
+  {
+   "otazka": "Odkud stahovat aktualizace?",
+   "moznosti": [
+    "Z odkazu v e-mailu",
+    "Z Nastavení telefonu nebo z obchodu s aplikacemi",
+    "Z vyskakovacího okna"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Jen oficiální cestou od výrobce."
+  }
+ ],
+ "sebehodnoceni": [
+  "Zachovám klid a přečtu si hlášku.",
+  "Umím telefon i počítač restartovat.",
+  "Poradím si, když nejde internet.",
+  "Obnovím zapomenuté heslo.",
+  "Umím popsat problém a požádat o pomoc."
+ ],
+ "seb_lekce": [
+  0,
+  1,
+  2,
+  3,
+  5
+ ],
+ "urovne": [
+  "Začínám",
+  "S pomocí zvládnu",
+  "Zvládnu sám/sama",
+  "Pomáhám ostatním"
+ ],
+ "tahak": [
+  "Nadechnout se, přečíst hlášku, vyfotit ji.",
+  "Restart: podržet tlačítko zapnutí → Restartovat.",
+  "Internet: ikona → Letadlo zap/vyp → restart routeru → poskytovatel.",
+  "Heslo: „Zapomněli jste heslo?“",
+  "Aktualizace jen z Nastavení nebo obchodu s aplikacemi.",
+  "Strašící okno s číslem = podvod, zavřít.",
+  "O pomoc: CO nefunguje, CO jsem dělal/a, CO vidím.",
+  "V nouzi volám 112 – tísňové volání."
+ ],
+ "kontakty": [
+  {
+   "nazev": "Tísňové volání (IZS)",
+   "hodnota": "112"
+  },
+  {
+   "nazev": "Linka NESTOR+",
+   "hodnota": "607 209 505"
+  }
+ ],
+ "dalsi": {
+  "nazev": "Umělá inteligence – váš pomocník",
+  "popis": "Umělá inteligence (zkráceně AI) je jako chytrý pomocník v počítači nebo telefonu."
+ }
+}

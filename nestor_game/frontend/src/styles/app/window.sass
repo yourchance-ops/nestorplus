@@ -1,0 +1,110 @@
+.window
+  border-radius: $default-radius
+  background: #fff
+  margin-bottom: 20px
+
+  .header
+    height: 144px
+    @include border-top-radius($default-radius)
+
+    img.icon
+      height: 160px
+      position: relative
+      bottom: -40px
+
+  .footer
+    padding: 0 15px 40px
+
+  > hr
+    margin-top: 40px
+    margin-bottom: 40px
+
+  h1
+    margin-top: 52px
+    margin-bottom: 11px
+    color: $body-color
+    
+  .subtitle
+    margin: 5px 15px 42px
+
+.window-debrief
+  .header
+    @include border-top-radius($default-radius)
+    background-color: #edf5fa
+    text-align: center
+
+  .debrief-stats
+    padding-bottom: 58px
+    .icon
+      width: 56px
+
+.month-result-window
+  .answers
+    margin: 0 15px 0
+    font-size: 0.75rem
+
+    > div
+      display: inline-block
+      margin: 4px
+      border: 2px solid #e0e6ea
+      border-radius: $default-radius
+      padding: 19px 16px
+
+    @include media-breakpoint-down(md)
+      > div
+        display: block
+        padding: 6px 6px
+
+
+    > .positive
+      border-color: $success
+
+    > .negative
+      border-color: $danger
+
+  .result-body
+    padding-bottom: 30px
+
+.window-failed
+  text-align: center
+
+  .header
+    background: #f5f8fa
+
+
+
+.month-no-1
+  background-color: #b39ddb
+
+.month-no-2
+  background-color: #90caf9
+
+.month-no-3
+  background-color: #80deea
+
+.month-no-4
+  background-color: #80cbc4
+
+.month-no-5
+  background-color: #a5d6a7
+
+.month-no-6
+  background-color: #c5e1a5
+
+.month-no-7
+  background-color: #e6ee9c
+
+.month-no-8
+  background-color: #fff59d
+
+.month-no-9
+  background-color: #ffe082
+
+.month-no-10
+  background-color: #ffcc80
+
+.month-no-11
+  background-color: #ef9a9a
+
+.month-no-12
+  background-color: #ce93d8

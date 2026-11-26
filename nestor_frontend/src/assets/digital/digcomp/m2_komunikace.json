@@ -1,0 +1,346 @@
+{
+ "id": "m2",
+ "poradi": "2",
+ "nazev": "Jak komunikovat a nakupovat",
+ "podnazev": "Díky internetu můžete zůstat v kontaktu s rodinou a přáteli, vyřizovat věci na úřadech, v bance a nakupovat – vše z pohodlí domova",
+ "rada": "NESTOR+ Digitální jistota",
+ "digcomp": "DigComp 3.0 · oblast 2 · kompetence 2.1, 2.2, 2.3, 2.4",
+ "web": "https://nestorplus.cz",
+ "uvod": [
+  "V osvícenských salónech se lidé scházeli, aby si vyměnili myšlenky a novinky. Psali si dlouhé dopisy, které putovaly týdny. Dnes vám vnučka pošle fotku z výletu za pár vteřin a babičku z Brna uvidíte na obrazovce, jako by seděla naproti.",
+  "Internet ale neslouží jen k povídání. Můžete si přes něj objednat nákup, zaplatit složenku nebo vyřídit žádost na úřadě, aniž byste stáli ve frontě. V tomto kurzu se naučíte, jak to dělat pohodlně a bezpečně."
+ ],
+ "citat": {
+  "text": "Omnes omnia omnino – všechny učit všemu všestranně.",
+  "autor": "Jan Amos Komenský"
+ },
+ "cile": [
+  "napíšu a pošlu e-mail i s přílohou",
+  "zavolám rodině přes videohovor",
+  "vím, co je bankovní identita a k čemu slouží",
+  "poznám, že je e-shop poctivý",
+  "vím, jaká mám práva, když nakupuji přes internet"
+ ],
+ "lekce": [
+  {
+   "id": "l1",
+   "nazev": "E-mail – dopis, který dojde hned",
+   "ikona": "✉️",
+   "text": [
+    "E-mail je elektronický dopis. Místo poštovní adresy má každý e-mailovou adresu, například jana.novakova@seznam.cz. Znak @ se čte „zavináč“.",
+    "Nový e-mail napíšete tlačítkem „Napsat“ nebo „Nová zpráva“. Vyplníte tři věci: KOMU (adresa), PŘEDMĚT (o čem píšete, třeba „Fotky z Vánoc“) a samotný text. Pak stisknete „Odeslat“.",
+    "K e-mailu můžete připojit fotku nebo dokument. Hledejte ikonu kancelářské sponky – to je „příloha“."
+   ],
+   "tip": "Předmět pište vždy. Adresát hned ví, o co jde, a e-mail mu nespadne mezi nevyžádanou poštu.",
+   "cviceni": {
+    "typ": "volba",
+    "zadani": "Chcete poslat vnukovi fotku z chalupy. Co ke zprávě připojíte?",
+    "moznosti": [
+     {
+      "text": "Fotku jako přílohu – přes ikonu sponky",
+      "spravne": true,
+      "vysvetleni": "Správně. Sponka otevře výběr souborů a fotku vložíte jedním klepnutím."
+     },
+     {
+      "text": "Do předmětu napíšu „posílám fotku“",
+      "spravne": false,
+      "vysvetleni": "Předmět je dobrý nápad, ale fotka tím ještě nepřijde. Musíte ji připojit sponkou."
+     },
+     {
+      "text": "Fotku popíšu slovy",
+      "spravne": false,
+      "vysvetleni": "Vnuk by si ji jen představoval. Přes sponku mu pošlete skutečnou fotku."
+     }
+    ]
+   }
+  },
+  {
+   "id": "l2",
+   "nazev": "Videohovor – vidět své blízké",
+   "ikona": "📹",
+   "text": [
+    "Videohovor je telefonát, při kterém se navzájem vidíte. Stačí telefon, tablet nebo počítač s kamerou a připojení k internetu. Hovor po internetu většinou nic nestojí.",
+    "Nejčastěji se používá WhatsApp, Messenger nebo na iPhonu FaceTime. Důležité je, abyste měli stejnou aplikaci jako ten, komu voláte.",
+    "V aplikaci otevřete kontakt a klepnete na ikonu kamery. Když se vám někdo dovolá, klepnete na zelené sluchátko nebo kameru. Hovor ukončíte červeným tlačítkem."
+   ],
+   "tip": "Telefon si opřete, aby se netřásl, a sedněte si čelem k oknu. Světlo na tváři pomůže, aby vás bylo dobře vidět.",
+   "cviceni": {
+    "typ": "volba",
+    "zadani": "Chcete se vidět s dcerou, která používá WhatsApp. Co uděláte?",
+    "moznosti": [
+     {
+      "text": "Otevřu WhatsApp, najdu dceru a klepnu na ikonu kamery",
+      "spravne": true,
+      "vysvetleni": "Přesně tak. Obě máte stejnou aplikaci, takže se hned uvidíte."
+     },
+     {
+      "text": "Zavolám jí obyčejně a požádám ji, ať mě vidí",
+      "spravne": false,
+      "vysvetleni": "Obyčejný telefonát přenáší jen hlas. Pro obraz potřebujete videohovor v aplikaci."
+     },
+     {
+      "text": "Pošlu jí e-mail s prosbou o videohovor",
+      "spravne": false,
+      "vysvetleni": "Můžete, ale jde to jednodušeji. Zavolejte jí rovnou přes WhatsApp – ikonou kamery."
+     }
+    ]
+   }
+  },
+  {
+   "id": "l3",
+   "nazev": "Úřady a banka z domova",
+   "ikona": "🏛️",
+   "text": [
+    "Mnoho věcí na úřadě dnes vyřídíte přes internet. Vstupní branou je Portál občana (obcan.portal.gov.cz). Tam například zjistíte, jaké údaje o vás stát vede, nebo podáte žádost.",
+    "Abyste se na portál přihlásili, musíte prokázat, že jste to opravdu vy. Nejjednodušší je bankovní identita: přihlásíte se stejným jménem a heslem jako do svého internetového bankovnictví. Druhou možností je mobilní aplikace eObčanka.",
+    "Internetové bankovnictví vám ukáže, kolik máte na účtu, a umožní zaplatit platbu bez cesty na poštu. Banka vám vždy pošle potvrzení – SMS nebo oznámení v aplikaci."
+   ],
+   "tip": "Přihlašovací údaje do banky nikomu nesdělujte – ani „pracovníkovi banky“ do telefonu. Opravdová banka po vás heslo ani PIN nikdy nechce.",
+   "cviceni": {
+    "typ": "karty",
+    "zadani": "Klepněte na každou kartu a zjistěte, co se dá vyřídit z domova.",
+    "nadpis": "🏠 Z pohodlí domova",
+    "ikona": "🏠",
+    "dalsi": "Další karta →",
+    "zpet": "← Zpět na karty",
+    "konec": "Mám přehled, další lekce →",
+    "tisk_pokyn": "Přečtěte si každou kartu. Zaškrtněte si, co byste chtěli vyzkoušet.",
+    "tisk_ukol": "Co z toho chci vyřídit přes internet jako první?",
+    "karty": [
+     {
+      "predni": "Portál občana",
+      "zadni": "Výpis z rejstříku trestů, přehled vašich údajů, elektronické žádosti na úřady."
+     },
+     {
+      "predni": "Internetové bankovnictví",
+      "zadni": "Zůstatek na účtu, platby, trvalé příkazy – bez cesty na poštu nebo do banky."
+     },
+     {
+      "predni": "ePortál ČSSZ",
+      "zadni": "Informace o důchodovém pojištění a vyřízení některých žádostí u sociálního zabezpečení."
+     },
+     {
+      "predni": "eRecept",
+      "zadni": "Lékař vám pošle recept jako kód do SMS nebo e-mailu. V lékárně ho jen ukážete."
+     }
+    ]
+   }
+  },
+  {
+   "id": "l4",
+   "nazev": "Poctivý e-shop poznáte",
+   "ikona": "🛒",
+   "text": [
+    "Internetový obchod (e-shop) je jako obchod na náměstí, jen mu nevidíte do výlohy. Proto je dobré se ho před nákupem trochu „vyptat“.",
+    "Poctivý obchod má na stránce kontakt: adresu, telefon a IČO (identifikační číslo firmy). Má obchodní podmínky a informace o reklamaci. Ceny jsou rozumné – když je zboží o polovinu levnější než všude jinde, buďte ve střehu.",
+    "Pomohou i recenze ostatních zákazníků, například na srovnávači Heureka. Pokud obchod nikdo nezná a nemá žádné recenze, nakupte raději jinde."
+   ],
+   "tip": "Platit můžete i na dobírku – zaplatíte až při převzetí balíku. Je to dražší, ale na první nákup v neznámém obchodě klidnější.",
+   "cviceni": {
+    "typ": "trideni",
+    "zadani": "U každého obchodu rozhodněte: nakoupím, nebo raději ne?",
+    "nadpis": "🛒 Nakoupit, nebo raději ne?",
+    "ikony": [
+     "✅",
+     "✋"
+    ],
+    "volby": [
+     "Nakoupím",
+     "Raději ne"
+    ],
+    "spatne": "Podívejte se znovu: má obchod kontakt a rozumnou cenu? Nenaléhá na vás?",
+    "polozky": [
+     {
+      "text": "Obchod s kuchyňskými potřebami, uvádí adresu v Olomouci, telefon, IČO a obchodní podmínky. Na Heurece má stovky hodnocení.",
+      "spravne": 0,
+      "vysvetleni": "Má kontakt, podmínky i ověřené recenze. Takovému obchodu můžete důvěřovat."
+     },
+     {
+      "text": "Značkové boty za 290 Kč místo 2 900 Kč! Jen dnes! Platba pouze převodem předem, kontakt jen formulář.",
+      "spravne": 1,
+      "vysvetleni": "Nereálná sleva, nátlak „jen dnes“, žádný kontakt a platba předem. To jsou znaky podvodného obchodu."
+     },
+     {
+      "text": "Známý obchodní řetězec, který znáte z vašeho města, prodává i přes internet.",
+      "spravne": 0,
+      "vysvetleni": "Obchod znáte i osobně a v případě potíží se můžete obrátit na prodejnu. Bezpečná volba."
+     }
+    ]
+   }
+  },
+  {
+   "id": "l5",
+   "nazev": "Jak bezpečně zaplatit",
+   "ikona": "💳",
+   "text": [
+    "Při nákupu přes internet máte obvykle tři možnosti: platbu kartou, bankovní převod nebo dobírku.",
+    "Platíte-li kartou, zadáváte číslo karty jen na stránce obchodu nebo platební brány. Adresa stránky musí začínat https a v prohlížeči vedle ní vidíte ikonku zámku. Banka vás pak požádá o potvrzení platby v mobilní aplikaci nebo kódem z SMS.",
+    "Než platbu potvrdíte, přečtěte si v SMS nebo v aplikaci, komu a kolik platíte. Pokud částka nesedí, platbu nepotvrzujte."
+   ],
+   "tip": "Na internetové nákupy si můžete v bance nastavit nižší limit karty. Kdyby se něco stalo, ztráta bude malá.",
+   "cviceni": {
+    "typ": "volba",
+    "zadani": "Kupujete knihu za 349 Kč. V SMS od banky ale stojí, že potvrzujete platbu 3 490 Kč. Co uděláte?",
+    "moznosti": [
+     {
+      "text": "Platbu nepotvrdím a zavolám do banky",
+      "spravne": true,
+      "vysvetleni": "Správně. Nesouhlasí-li částka nebo příjemce, nikdy nepotvrzujte. Číslo na banku najdete na zadní straně karty."
+     },
+     {
+      "text": "Potvrdím, asi je to jen chyba v SMS",
+      "spravne": false,
+      "vysvetleni": "Potvrzením byste zaplatili deset tisíc navíc. SMS ukazuje přesně to, co platíte – věřte jí."
+     },
+     {
+      "text": "Potvrdím a pak napíšu obchodu",
+      "spravne": false,
+      "vysvetleni": "Vrátit peníze je mnohem těžší než platbu nepotvrdit. Nejdřív zastavte, pak řešte."
+     }
+    ]
+   }
+  },
+  {
+   "id": "l6",
+   "nazev": "Vaše práva při nákupu",
+   "ikona": "⚖️",
+   "text": [
+    "Nakupování přes internet má jednu velkou výhodu: u většiny zboží můžete od smlouvy odstoupit do 14 dnů od převzetí, a to bez udání důvodu. Zboží vrátíte a obchod vám musí vrátit peníze.",
+    "Výjimky jsou například potraviny, zboží na míru nebo rozbalená hygienická péče. Přesná pravidla najdete v obchodních podmínkách.",
+    "Když je zboží vadné, máte právo na reklamaci. Pokud se s obchodem nedohodnete, můžete se obrátit na Českou obchodní inspekci (www.coi.cz)."
+   ],
+   "tip": "Uschovejte si potvrzení objednávky z e-mailu a fakturu. Při vracení nebo reklamaci se vám budou hodit.",
+   "cviceni": {
+    "typ": "volba",
+    "zadani": "Objednala jste si přes internet kabát. Přišel v pořádku, ale nesedí vám. Co můžete udělat?",
+    "moznosti": [
+     {
+      "text": "Do 14 dnů ho vrátit a dostat zpět peníze",
+      "spravne": true,
+      "vysvetleni": "Ano. U nákupu přes internet můžete odstoupit od smlouvy bez udání důvodu."
+     },
+     {
+      "text": "Nic, koupený kabát už vrátit nejde",
+      "spravne": false,
+      "vysvetleni": "U nákupu přes internet vás chrání zákon – máte 14 dní na vrácení."
+     },
+     {
+      "text": "Musím obchodu dokázat, že je kabát vadný",
+      "spravne": false,
+      "vysvetleni": "To platí u reklamace. Když zboží jen nesedí, důvod uvádět nemusíte."
+     }
+    ]
+   }
+  }
+ ],
+ "kviz": [
+  {
+   "otazka": "Jak se jmenuje znak @ v e-mailové adrese?",
+   "moznosti": [
+    "hvězdička",
+    "zavináč",
+    "mřížka"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Znak @ čteme „zavináč“."
+  },
+  {
+   "otazka": "Jak k e-mailu připojíte fotku?",
+   "moznosti": [
+    "Ikonou kancelářské sponky",
+    "Napíšu ji do předmětu",
+    "Fotky e-mailem poslat nejde"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Sponka znamená přílohu."
+  },
+  {
+   "otazka": "Co potřebujete, abyste se viděli s vnoučaty přes videohovor?",
+   "moznosti": [
+    "Stejnou aplikaci jako oni a internet",
+    "Pevnou linku",
+    "Speciální kameru za tisíce korun"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Stačí běžný telefon nebo tablet a stejná aplikace, třeba WhatsApp."
+  },
+  {
+   "otazka": "Volá vám „pracovník banky“ a chce vaše heslo do bankovnictví. Co uděláte?",
+   "moznosti": [
+    "Heslo mu nadiktuji",
+    "Hovor ukončím, banka heslo nikdy nechce",
+    "Pošlu mu ho raději SMS"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Skutečná banka heslo ani PIN nikdy nežádá."
+  },
+  {
+   "otazka": "Co prozradí poctivý e-shop?",
+   "moznosti": [
+    "Kontakt, IČO a obchodní podmínky",
+    "Slevy 90 % a odpočet času",
+    "Platba pouze předem převodem"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Poctivý obchod se neschovává a dá se dohledat."
+  },
+  {
+   "otazka": "Do kolika dnů můžete zboží koupené přes internet obvykle vrátit bez udání důvodu?",
+   "moznosti": [
+    "3 dny",
+    "14 dnů",
+    "Vrátit nejde"
+   ],
+   "spravne": 1,
+   "vysvetleni": "U většiny zboží je to 14 dnů od převzetí."
+  }
+ ],
+ "sebehodnoceni": [
+  "Napíšu a pošlu e-mail s přílohou.",
+  "Zavolám blízkým přes videohovor.",
+  "Vím, jak se přihlásit na Portál občana.",
+  "Poznám poctivý e-shop.",
+  "Znám svá práva při nákupu přes internet."
+ ],
+ "seb_lekce": [
+  0,
+  1,
+  2,
+  3,
+  5
+ ],
+ "urovne": [
+  "Začínám",
+  "S pomocí zvládnu",
+  "Zvládnu sám/sama",
+  "Pomáhám ostatním"
+ ],
+ "tahak": [
+  "E-mail: KOMU + PŘEDMĚT + text. Příloha = sponka.",
+  "Videohovor: stejná aplikace jako druhá strana, ikona kamery.",
+  "Úřady: obcan.portal.gov.cz – přihlášení přes bankovní identitu.",
+  "Heslo a PIN nikomu – ani „bance“ do telefonu.",
+  "Poctivý e-shop: kontakt, IČO, podmínky, recenze.",
+  "Před potvrzením platby čtu: komu a kolik.",
+  "Nákup přes internet: 14 dní na vrácení.",
+  "V nouzi volám 112 – tísňové volání."
+ ],
+ "kontakty": [
+  {
+   "nazev": "Tísňové volání (IZS)",
+   "hodnota": "112"
+  },
+  {
+   "nazev": "Linka NESTOR+",
+   "hodnota": "607 209 505"
+  },
+  {
+   "nazev": "Policie ČR – podvody",
+   "hodnota": "158"
+  }
+ ],
+ "dalsi": {
+  "nazev": "Jak vytvářet fotky a texty",
+  "popis": "Můžete vytvořit krásné fotoalbum pro rodinu, napsat dopis nebo upravit fotku."
+ }
+}

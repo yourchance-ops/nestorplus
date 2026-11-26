@@ -1,0 +1,257 @@
+@import 'base.css';
+
+a,
+.green {
+  text-decoration: none;
+  transition: 0.4s;
+  padding: 3px;
+  @apply cursor-pointer  hover:underline transition;
+}
+
+.button {
+  @apply flex p-2 gap-2 items-center rounded-lg font-semibold transition-colors text-white text-xl text-center justify-center align-middle shadow-md hover:brightness-95 border;
+}
+
+.button.health {
+  @apply bg-gradient-to-br from-health-300 via-health-400 to-health-500 border-health-500;
+}
+.button.digital {
+  @apply bg-gradient-to-br from-digital-300 via-digital-400 to-digital-500 border-digital-500;
+}
+.button.primary {
+  @apply bg-gradient-to-br from-primary-300 via-primary-400 to-primary-500 border-primary-500;
+}
+.button.finance {
+  @apply bg-gradient-to-br from-finance-300 via-finance-400 to-finance-500 border-finance-500;
+}
+.button.social {
+  @apply bg-gradient-to-br from-social-300 via-social-400 to-social-500 border-social-500;
+}
+
+.button:disabled {
+  @apply !from-gray-400 !via-gray-400 !to-gray-400 border-gray-300 hover:brightness-100 cursor-not-allowed;
+}
+
+.text-shadow {
+  text-shadow: 0 1px 7px rgba(0, 0, 0, 0.1);
+}
+
+.correct,
+button.correct,
+button.correct:disabled {
+  @apply bg-gradient-to-br !from-green-400 !via-green-600 !to-green-500 !border-green-600 !text-white;
+}
+
+.incorrect,
+button.incorrect,
+button.incorrect:disabled {
+  @apply bg-gradient-to-br !from-red-100 !via-red-300 !to-red-200 !border-red-300 !text-red-600;
+}
+
+/* Base Typography Styles */
+h1 {
+  @apply text-3xl md:text-3xl font-semibold mb-5 mt-10;
+}
+
+h2 {
+  @apply text-2xl md:text-2xl font-semibold mb-4 mt-8;
+}
+
+h3 {
+  @apply text-xl md:text-xl font-medium mb-4 mt-6;
+}
+
+h4 {
+  @apply text-xl md:text-2xl font-bold mb-3 mt-5;
+}
+
+h5 {
+  @apply text-lg md:text-xl font-bold mb-2 mt-4;
+}
+
+h6 {
+  @apply text-base md:text-lg font-medium mb-2 mt-2;
+}
+
+small {
+  @apply text-sm text-gray-600;
+}
+
+p {
+  @apply mb-4 leading-relaxed;
+}
+
+strong {
+  @apply font-bold;
+}
+
+em {
+  @apply italic;
+}
+
+li {
+  @apply text-base;
+}
+
+.term-grid {
+  @apply grid md:grid-cols-2 gap-3;
+
+  & > * {
+    @apply h-full rounded-lg border p-6 bg-white shadow-sm;
+
+    & > :nth-child(1) {
+      @apply text-xl font-semibold mb-2;
+    }
+  }
+
+  &.finance > * {
+    @apply border-finance-300 p-6 shadow-sm;
+
+    & > :nth-child(1) {
+      @apply text-finance-600;
+    }
+  }
+
+  &.digital > * {
+    @apply border-digital-300;
+
+    & > :nth-child(1) {
+      @apply text-digital-600;
+    }
+  }
+
+  &.health > * {
+    @apply border-health-300;
+
+    & > :nth-child(1) {
+      @apply text-health-600;
+    }
+  }
+
+  &.social > * {
+    @apply border-social-300;
+
+    & > :nth-child(1) {
+      @apply text-social-600;
+    }
+  }
+
+  &.digital > :first-child {
+    @apply max-md:!rounded-t-3xl;
+  }
+
+  & > :last-child {
+    @apply max-md:!rounded-b-3xl;
+  }
+
+  & > :first-child {
+    @apply md:!rounded-tl-3xl;
+  }
+
+  &:not(.three-cols) > :nth-child(2) {
+    @apply md:!rounded-tr-3xl;
+  }
+  &:not(.three-cols) > :nth-last-child(2):nth-child(even) {
+    @apply md:!rounded-br-3xl;
+  }
+  &:not(.three-cols) > :nth-last-child(2):nth-child(odd) {
+    @apply md:!rounded-bl-3xl;
+  }
+  &:not(.three-cols) > :nth-last-child(1):nth-child(even) {
+    @apply md:!rounded-br-3xl;
+  }
+  &:not(.three-cols) > :nth-last-child(1):nth-child(odd) {
+    @apply md:!rounded-b-3xl;
+  }
+
+  &.three-cols > :nth-child(3) {
+    @apply md:!rounded-tr-3xl;
+  }
+
+  &.three-cols > :nth-last-child(3):nth-child(odd) {
+    @apply md:!rounded-br-3xl;
+  }
+  &.three-cols > :nth-last-child(3):nth-child(even) {
+    @apply md:!rounded-bl-3xl;
+  }
+
+  &.three-cols > :nth-last-child(1):nth-child(even) {
+    @apply md:!rounded-br-3xl;
+  }
+  &.three-cols > :nth-last-child(1):nth-child(odd) {
+    @apply md:!rounded-bl-3xl;
+  }
+}
+
+.horizontal-list {
+  @apply grid gap-3 md:grid-cols-3;
+
+  & > li {
+    @apply h-full flex flex-col m-0;
+
+    & > img {
+      @apply border-none;
+      max-height: 50vh;
+    }
+  }
+
+  &.finance > * {
+    @apply h-full rounded-lg border border-finance-300 p-6 bg-white shadow-sm;
+
+    & > :nth-child(1) {
+      @apply text-xl font-semibold text-finance-600 mb-2;
+    }
+  }
+
+  &.digital > * {
+    @apply h-full rounded-lg border border-digital-300 p-6 bg-white shadow-sm;
+
+    & > :nth-child(1) {
+      @apply text-xl font-semibold text-digital-600 mb-2;
+    }
+  }
+
+  &.health > * {
+    @apply h-full rounded-lg border border-health-300 p-6 bg-white shadow-sm;
+
+    & > :nth-child(1) {
+      @apply text-xl font-semibold text-health-600 mb-2;
+    }
+  }
+
+  &.social > * {
+    @apply h-full rounded-lg border border-social-300 p-6 bg-white shadow-sm;
+
+    & > :nth-child(1) {
+      @apply text-xl font-semibold text-social-600 mb-2;
+    }
+  }
+
+  & > *:first-child {
+    @apply md:rounded-l-3xl;
+  }
+  & > *:last-child {
+    @apply md:rounded-r-3xl;
+  }
+}
+
+.box {
+  @apply font-semibold border rounded-3xl shadow-sm p-4 bg-white;
+  height: fit-content;
+
+  &.finance {
+    @apply border-finance-300;
+  }
+
+  &.digital {
+    @apply border-digital-300;
+  }
+
+  &.social {
+    @apply border-social-300;
+  }
+
+  &.health {
+    @apply border-health-300;
+  }
+}

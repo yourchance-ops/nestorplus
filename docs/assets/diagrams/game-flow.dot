@@ -1,0 +1,31 @@
+// Přehled průchodu dodávaným ročním scénářem.
+// Události mohou přerušit i další kroky mimo znázorněnou otázku.
+// Pevné pozice udržují návrat dalšího měsíce vně větve události.
+// dot -Kneato -n2 -Tsvg docs/assets/diagrams/game-flow.dot -o docs/assets/diagrams/game-flow.svg
+digraph prubeh_hry {
+  graph [bgcolor="transparent", pad=0.12];
+  node [shape=box, style="rounded,filled", fillcolor="#f1f5f9",
+    color="#526479", fontcolor="#1e3550", fontname="Arial", fontsize=16,
+    margin="0.16,0.12", width=2.8056, height=0.75, fixedsize=true];
+  edge [color="#526479", fontcolor="#1e3550", fontname="Arial", fontsize=13,
+    arrowsize=0.7];
+
+  zacatek [label="Založení hry\núvod a volba cíle", pos="120,346!"];
+  mesic [label="Začátek měsíce\npříjmy a výdaje", pos="120,265!"];
+  ulohy [label="Rozhodnutí a otázky\nvyhodnocení důsledků", pos="120,184!"];
+  udalost [label="Aktivní událost\nvyřízení hráčem", fillcolor="#e6eef6", pos="418,184!"];
+  souhrn [label="Měsíční souhrn", height=0.5, pos="120,112!"];
+  zaver [label="Výsledky hry\npři úspěchu anonymní žebříček", width=3.3333, pos="120,27!"];
+
+  zacatek -> mesic [pos="e,120,292 120,319 120,312 120,306 120,299"];
+  mesic -> ulohy [pos="e,120,211 120,238 120,232 120,225 120,218"];
+  ulohy -> souhrn [pos="e,120,130 120,157 120,150 120,144 120,137"];
+  souhrn -> mesic [label="další měsíc", lp="589,184",
+    pos="e,221,258 221,117 337,122 513,134 534,157 550,175 550,193 534,211 514,234 344,249 228,257"];
+  souhrn -> zaver [label="po 12. měsíci", lp="166,74",
+    pos="e,120,54 120,94 120,84 120,72 120,61"];
+  ulohy -> udalost [label="přerušení", lp="269,173", style=dashed,
+    pos="e,317,161 221,161 251,161 280,161 310,161"];
+  udalost -> ulohy [label="pokračování", lp="269,205", style=dashed,
+    pos="e,221,193 317,193 287,193 258,193 228,193"];
+}

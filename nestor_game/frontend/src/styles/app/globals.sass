@@ -1,0 +1,105 @@
+html
+  position: relative
+  min-height: 100%
+  text-rendering: optimizeLegibility
+  -moz-osx-font-smoothing: grayscale
+  font-smoothing: antialiased
+  -webkit-font-smoothing: antialiased
+
+.game-shell
+  display: flex
+  flex-direction: column
+  min-height: 100vh
+
+.game-content
+  display: flow-root
+  flex: 1
+  position: relative
+
+body.modal-open
+  padding-right: 0 !important
+
+body.dark
+  background-color: #362370
+  color: #fff
+
+.btn-green
+  @include button-variant($success, $success)
+  cursor: pointer
+
+$yourchance-gray: #e0e6ea
+
+.btn-gray
+  @include button-variant($yourchance-gray, $yourchance-gray)
+
+.fade-enter
+  opacity: 0.01
+
+.fade-enter.fade-enter-active
+  opacity: 1
+  transition: opacity 1000ms ease-in
+
+.fade-exit
+  opacity: 1
+
+.fade-exit.fade-exit-active
+  opacity: 0.01
+  transition: opacity 800ms ease-in
+
+.fade-appear
+    opacity: 0.01
+
+.fade-appear.fade-appear-active
+  opacity: 1
+  transition: opacity 200ms ease-in
+
+
+.btn
+  transition: opacity 200ms ease-in, background-color 100ms ease-in
+
+.cc-window
+  color: $body-color
+  -webkit-box-shadow: 0 -4px 8px rgba(0,46,78,0.12)
+  box-shadow: 0 -4px 8px rgba(0,46,78,0.12)
+  position: fixed
+  width: 100%
+  padding: 15px
+  background: #fff
+  left: 0px
+  z-index: 999
+  line-height: 30px
+  text-align: left
+  bottom: 0px
+  height: auto
+  transition: opacity 200ms ease-out
+
+  a.cc-dismiss
+    cursor: pointer
+    float: right
+    @extend .btn-sm
+    @include button-variant($yourchance-gray, $yourchance-gray)
+    text-decoration: none
+
+
+  &.cc-invisible
+    opacity: 0
+
+@keyframes flickerAnimation
+  0%
+    opacity: 1
+
+  50%
+    opacity: 0
+
+  100%
+    opacity: 1
+
+#loading
+  margin-top: 50px
+  margin-bottom: 50px
+  text-align: center
+
+  -webkit-animation: flickerAnimation 1s infinite
+  -moz-animation: flickerAnimation 1s infinite
+  -o-animation: flickerAnimation 1s infinite
+  animation: flickerAnimation 1s infinite

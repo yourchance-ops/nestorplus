@@ -1,0 +1,350 @@
+{
+ "id": "m4",
+ "poradi": "4",
+ "nazev": "Jak se chránit před podvodníky",
+ "podnazev": "Podvodníci se často zaměřují na seniory. Naučíte se, jak je poznat a jak ochránit své peníze",
+ "rada": "NESTOR+ Digitální jistota",
+ "digcomp": "DigComp 3.0 · oblast 4 · kompetence 4.1, 4.2",
+ "web": "https://nestorplus.cz",
+ "uvod": [
+  "Podvodníci tu byli vždycky – dřív zvonili u dveří jako „pracovníci plynárny“, dnes píší SMS a volají z čísel, která vypadají jako číslo banky. Jejich triky se ale v jádru nemění: spěch, strach a lákavý slib.",
+  "Kdo zná jejich triky, toho jen tak nenachytají. V tomto kurzu se naučíte nejčastější podvody poznat, chránit své heslo a vědět, co dělat, kdyby se přece jen něco stalo. Nemusíte se za to stydět – podvodníci jsou profesionálové a naletí jim lidé všech věků."
+ ],
+ "citat": {
+  "text": "Důvěřuj, ale prověřuj.",
+  "autor": "přísloví"
+ },
+ "cile": [
+  "poznám podvodnou SMS a e-mail",
+  "nenechám se zmást falešným bankéřem",
+  "prověřím zprávu „Ahoj mami, mám nové číslo“",
+  "mám bezpečné heslo",
+  "vím, co dělat, když se něco stane"
+ ],
+ "lekce": [
+  {
+   "id": "l1",
+   "nazev": "Falešné SMS a e-maily",
+   "ikona": "📩",
+   "text": [
+    "Přijde SMS: „Vaše zásilka čeká, doplaťte 39 Kč za doručení“ a odkaz. Nebo e-mail „z banky“: „Váš účet bude zablokován, ověřte své údaje.“ Odkaz vede na stránku, která vypadá jako skutečná, ale patří podvodníkům. Co tam zadáte, získají oni.",
+    "Takové zprávy prozradí: spěch („do 24 hodin“), strašení (zablokování, pokuta), odkaz na neznámou adresu a žádost o číslo karty, heslo nebo PIN.",
+    "Pravidlo je jednoduché: na odkaz ve zprávě neklepejte. Pokud si nejste jistí, otevřete si aplikaci banky nebo přepravce sami, nebo jim zavolejte na číslo z jejich oficiálních stránek."
+   ],
+   "tip": "Banka ani pošta vám nikdy nepošle odkaz, přes který máte zadat číslo karty nebo heslo.",
+   "cviceni": {
+    "typ": "trideni",
+    "zadani": "U každé zprávy rozhodněte: je bezpečná, nebo je to podvod?",
+    "nadpis": "📩 Bezpečná, nebo podvod?",
+    "ikony": [
+     "✅",
+     "🚫"
+    ],
+    "volby": [
+     "Bezpečná",
+     "Podvod"
+    ],
+    "spatne": "Podívejte se znovu: chce po vás zpráva spěch, peníze nebo údaje přes odkaz?",
+    "polozky": [
+     {
+      "text": "Zásilka nemohla být doručena. Uhraďte poplatek 39 Kč do 24 hodin: http://posta-cz-dorucit.info",
+      "spravne": 1,
+      "vysvetleni": "Spěch, malý poplatek a podivná adresa. Podvodníci chtějí číslo vaší karty."
+     },
+     {
+      "text": "Dobrý den, připomínáme termín u zubního lékaře v úterý v 9:00. Ordinace MUDr. Novákové.",
+      "spravne": 0,
+      "vysvetleni": "Jen informace, žádný odkaz, žádné peníze ani údaje. To je běžná připomínka."
+     },
+     {
+      "text": "Váš bankovní účet byl zablokován! Pro odblokování ověřte údaje zde: banka-overeni.com",
+      "spravne": 1,
+      "vysvetleni": "Strašení a odkaz na cizí stránku. Banka tohle nikdy nedělá."
+     }
+    ]
+   }
+  },
+  {
+   "id": "l2",
+   "nazev": "Telefonát „z banky“",
+   "ikona": "📞",
+   "text": [
+    "Zazvoní telefon a na displeji je dokonce číslo vaší banky. Příjemný hlas říká: „Na vašem účtu probíhá podezřelá platba. Abychom vaše peníze ochránili, převeďte je na bezpečný účet.“",
+    "Je to podvod. Podvodníci umějí podvrhnout číslo, které se zobrazí. Někdy se představí i jako policisté. Žádný bezpečný účet neexistuje – peníze by odešly přímo podvodníkům.",
+    "Banka ani policie po vás nikdy nebude chtít převést peníze, sdělit PIN, heslo nebo kód z SMS, ani nainstalovat aplikaci do telefonu."
+   ],
+   "tip": "Hovor klidně ukončete. Pak sami zavolejte do banky na číslo ze zadní strany své platební karty.",
+   "cviceni": {
+    "typ": "volba",
+    "zadani": "Volá „bezpečnostní oddělení banky“: na účtu je hacker a vy musíte peníze rychle převést na nový účet. Co uděláte?",
+    "moznosti": [
+     {
+      "text": "Hovor ukončím a zavolám do banky sám/sama na číslo z karty",
+      "spravne": true,
+      "vysvetleni": "Přesně tak. Tím ověříte, s kým opravdu mluvíte. Skutečná banka vám potvrdí, že žádný převod nechce."
+     },
+     {
+      "text": "Peníze rychle převedu, ať je nepřipravím o úspory",
+      "spravne": false,
+      "vysvetleni": "Právě tohle podvodníci chtějí. „Bezpečný účet“ je jejich účet."
+     },
+     {
+      "text": "Řeknu jim alespoň kód z SMS, převod udělají oni",
+      "spravne": false,
+      "vysvetleni": "Kód z SMS je jako podpis. S ním mohou podvodníci platit vaším jménem."
+     }
+    ]
+   }
+  },
+  {
+   "id": "l3",
+   "nazev": "„Ahoj mami, mám nové číslo“",
+   "ikona": "💬",
+   "text": [
+    "Přijde zpráva z neznámého čísla: „Ahoj mami, rozbil se mi telefon, tohle je moje nové číslo. Potřebuji rychle zaplatit fakturu, můžeš mi poslat peníze?“",
+    "Podvodník se vydává za vaše dítě nebo vnouče. Spoléhá na to, že chcete pomoci a nebudete se moc ptát. Dnes umí podvodníci s pomocí umělé inteligence napodobit i hlas blízkého člověka do telefonu.",
+    "Obrana je snadná: zavolejte svému dítěti na jeho STARÉ, známé číslo. Nebo se zeptejte na něco, co ví jen on – třeba jak se jmenoval váš první pes."
+   ],
+   "tip": "Domluvte se v rodině na „heslu“ – slovu, které řeknete jen tehdy, když opravdu jde o peníze nebo nouzi.",
+   "cviceni": {
+    "typ": "volba",
+    "zadani": "Z neznámého čísla píše „vnuk“, že má nový telefon a nutně potřebuje 15 000 Kč. Co uděláte?",
+    "moznosti": [
+     {
+      "text": "Zavolám vnukovi na jeho staré číslo a ověřím si to",
+      "spravne": true,
+      "vysvetleni": "Správně. Skutečný vnuk to buď potvrdí, nebo zjistíte, že o ničem neví."
+     },
+     {
+      "text": "Peníze pošlu, vnuk je v nesnázích",
+      "spravne": false,
+      "vysvetleni": "Nejdřív ověřte, kdo píše. Podvodník spoléhá právě na vaši dobrotu."
+     },
+     {
+      "text": "Napíšu na nové číslo, ať mi pošle fotku",
+      "spravne": false,
+      "vysvetleni": "Fotku vnuka může podvodník najít na internetu. Spolehlivé je jen staré číslo nebo osobní otázka."
+     }
+    ]
+   }
+  },
+  {
+   "id": "l4",
+   "nazev": "Zázračné investice a výhry",
+   "ikona": "🎁",
+   "text": [
+    "Na internetu se objevují reklamy, ve kterých známá osobnost – herec, moderátor nebo politik – „prozrazuje“, jak rychle zbohatl. Stačí vložit 5 000 Kč a za měsíc prý máte desetkrát víc.",
+    "Tyto reklamy jsou podvod. Slavný člověk o nich nic neví, jeho fotku nebo video podvodníci zneužili, často i s pomocí umělé inteligence. Kdo peníze pošle, už je neuvidí – a pak mu volají „poradci“, kteří chtějí další.",
+    "Totéž platí pro výhry v soutěžích, do kterých jste se nepřihlásili, a pro dědictví od neznámých lidí z ciziny."
+   ],
+   "tip": "Rychlé a jisté zbohatnutí neexistuje. Než peníze kamkoli vložíte, poraďte se s někým z rodiny nebo ve své bance.",
+   "cviceni": {
+    "typ": "karty",
+    "zadani": "Klepněte na kartu a poznejte varovné znamení podvodu.",
+    "nadpis": "🚩 Varovná znamení",
+    "ikona": "🚩",
+    "dalsi": "Další znamení →",
+    "zpet": "← Zpět na znamení",
+    "konec": "Znám je, další lekce →",
+    "tisk_pokyn": "Přečtěte si všechna varovná znamení. Kdykoli se objeví, zbystřete.",
+    "tisk_ukol": "Setkal/a jsem se už s některým z nich? Kde?",
+    "karty": [
+     {
+      "predni": "Spěch",
+      "zadni": "„Jen dnes“, „do 24 hodin“, „rychle, jinak přijdete o peníze“. Podvodník vám nechce dát čas na rozmyšlenou."
+     },
+     {
+      "predni": "Strach",
+      "zadni": "Zablokovaný účet, pokuta, policie, nemocný vnuk. Strach vypíná rozvahu."
+     },
+     {
+      "predni": "Lákavý slib",
+      "zadni": "Výhra, dědictví, desetinásobný zisk. Co zní příliš dobře, není pravda."
+     },
+     {
+      "predni": "Tajnost",
+      "zadni": "„Nikomu to neříkejte, ani v bance.“ Poctivý člověk vás od rady blízkých neodrazuje."
+     },
+     {
+      "predni": "Vaše údaje",
+      "zadni": "PIN, heslo, kód z SMS, číslo karty. Kdo o ně žádá, chce vaše peníze."
+     }
+    ]
+   }
+  },
+  {
+   "id": "l5",
+   "nazev": "Bezpečné heslo",
+   "ikona": "🔐",
+   "text": [
+    "Heslo je klíč od vašeho e-mailu, bankovnictví nebo účtu na Facebooku. Slabé heslo jako „123456“ nebo jméno psa uhodne podvodník za pár vteřin.",
+    "Silné heslo je dlouhé. Nejlépe se pamatuje věta ze tří či čtyř slov, která spolu nesouvisejí, třeba „ModryHrnekTancujeVPondeli“. Pro každou službu mějte jiné heslo – když jedno uteče, ostatní zůstanou v bezpečí.",
+    "Kde to jde, zapněte dvoufázové ověření: kromě hesla vás služba požádá ještě o kód z SMS nebo potvrzení v telefonu. I kdyby někdo heslo zjistil, bez vašeho telefonu se nepřihlásí."
+   ],
+   "tip": "Hesla si můžete zapsat do sešitu, který leží doma na bezpečném místě. Nikdy ne na papírek nalepený na počítači nebo v peněžence u karty.",
+   "cviceni": {
+    "typ": "volba",
+    "zadani": "Které heslo je nejbezpečnější?",
+    "moznosti": [
+     {
+      "text": "Rexik1950",
+      "spravne": false,
+      "vysvetleni": "Jméno psa a rok narození se dají snadno zjistit nebo uhodnout."
+     },
+     {
+      "text": "123456",
+      "spravne": false,
+      "vysvetleni": "Tohle je jedno z nejčastějších hesel na světě. Uhodnou ho okamžitě."
+     },
+     {
+      "text": "ZelenaKonevSpiNaPude",
+      "spravne": true,
+      "vysvetleni": "Správně. Dlouhá věta z nesouvisejících slov se dobře pamatuje a těžko hádá."
+     }
+    ]
+   }
+  },
+  {
+   "id": "l6",
+   "nazev": "Když se to stane",
+   "ikona": "🆘",
+   "text": [
+    "Zadali jste údaje na podvodné stránce nebo poslali peníze? Nestyďte se a jednejte hned – každá minuta se počítá.",
+    "1. Zavolejte do banky (číslo je na zadní straně karty) a nechte zablokovat kartu i internetové bankovnictví. 2. Změňte heslo, které jste prozradili. 3. Oznamte podvod Policii ČR na lince 158 nebo na kterékoli služebně.",
+    "Řekněte to také někomu blízkému. Pomůže vám s dalšími kroky a podvodníci často zkoušejí stejného člověka znovu – ve dvou se jim lépe ubráníte."
+   ],
+   "tip": "Uložte si číslo své banky do telefonu pod jménem „BANKA – nouzová linka“. V panice ho nebudete muset hledat.",
+   "cviceni": {
+    "typ": "volba",
+    "zadani": "Zadali jste číslo karty na stránce, která se pak ukázala jako podvodná. Co uděláte jako první?",
+    "moznosti": [
+     {
+      "text": "Hned zavolám do banky a nechám kartu zablokovat",
+      "spravne": true,
+      "vysvetleni": "Správně. Zablokovaná karta už podvodníkům k ničemu nebude. Pak zavolejte policii na 158."
+     },
+     {
+      "text": "Počkám, jestli se něco stane",
+      "spravne": false,
+      "vysvetleni": "Čekání nahrává podvodníkům. Kartu zablokujte hned."
+     },
+     {
+      "text": "Nikomu nic neřeknu, stydím se",
+      "spravne": false,
+      "vysvetleni": "Nemáte se za co stydět – podvodníci jsou profesionálové. Rychlá reakce vás ochrání."
+     }
+    ]
+   }
+  }
+ ],
+ "kviz": [
+  {
+   "otazka": "Přijde SMS s odkazem na doplatek za zásilku. Co uděláte?",
+   "moznosti": [
+    "Klepnu na odkaz a zaplatím",
+    "Na odkaz neklepnu, zásilku ověřím u přepravce",
+    "Pošlu SMS známým"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Odkazy ve zprávách s poplatkem jsou častý podvod."
+  },
+  {
+   "otazka": "Kdo po vás může chtít PIN nebo kód z SMS?",
+   "moznosti": [
+    "Pracovník banky do telefonu",
+    "Policie",
+    "Nikdo"
+   ],
+   "spravne": 2,
+   "vysvetleni": "PIN a kódy z SMS nikomu nesdělujte."
+  },
+  {
+   "otazka": "Co je „bezpečný účet“, na který máte převést peníze?",
+   "moznosti": [
+    "Ochrana banky",
+    "Účet podvodníků",
+    "Spořicí účet"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Žádný bezpečný účet neexistuje – je to podvod."
+  },
+  {
+   "otazka": "Píše „dcera“ z nového čísla a chce peníze. Jak to ověříte?",
+   "moznosti": [
+    "Zavolám jí na staré číslo",
+    "Pošlu menší částku",
+    "Uvěřím, píše mi „mami“"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Ověření na známém čísle odhalí podvodníka."
+  },
+  {
+   "otazka": "Které heslo je nejbezpečnější?",
+   "moznosti": [
+    "heslo123",
+    "Jméno vnučky",
+    "TichyMostPeceRohliky"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Dlouhá věta z nesouvisejících slov je silné heslo."
+  },
+  {
+   "otazka": "Prozradili jste údaje ke kartě. Co udělat hned?",
+   "moznosti": [
+    "Zavolat do banky a kartu zablokovat",
+    "Počkat do zítřka",
+    "Smazat zprávu"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Zablokování karty zastaví další platby."
+  }
+ ],
+ "sebehodnoceni": [
+  "Poznám podvodnou SMS a e-mail.",
+  "Hovor „z banky“ ukončím a ověřím.",
+  "Zprávu z nového čísla ověřím.",
+  "Mám silná a různá hesla.",
+  "Vím, co dělat po podvodu."
+ ],
+ "seb_lekce": [
+  0,
+  1,
+  2,
+  4,
+  5
+ ],
+ "urovne": [
+  "Začínám",
+  "S pomocí zvládnu",
+  "Zvládnu sám/sama",
+  "Pomáhám ostatním"
+ ],
+ "tahak": [
+  "Na odkazy v SMS a e-mailech neklepu.",
+  "PIN, heslo, kód z SMS = nikomu, nikdy.",
+  "„Bezpečný účet“ neexistuje – ukončím hovor, zavolám bance sám/sama.",
+  "Nové číslo od rodiny? Ověřím na starém.",
+  "Spěch + strach + lákavý slib = podvod.",
+  "Heslo = dlouhá věta, pro každou službu jiná.",
+  "Stalo se? Banka (číslo na kartě) → policie 158.",
+  "V nouzi volám 112 – tísňové volání."
+ ],
+ "kontakty": [
+  {
+   "nazev": "Tísňové volání (IZS)",
+   "hodnota": "112"
+  },
+  {
+   "nazev": "Policie ČR",
+   "hodnota": "158"
+  },
+  {
+   "nazev": "Linka NESTOR+",
+   "hodnota": "607 209 505"
+  }
+ ],
+ "dalsi": {
+  "nazev": "Když něco nefunguje v digisvětě",
+  "popis": "Nebojte se, když něco přestane fungovat. Většina problémů se dá snadno vyřešit."
+ }
+}

@@ -1,0 +1,364 @@
+{
+ "id": "m6",
+ "poradi": "6",
+ "nazev": "Umělá inteligence – váš pomocník",
+ "podnazev": "Umělá inteligence (zkráceně AI) je jako chytrý pomocník v počítači nebo telefonu",
+ "rada": "NESTOR+ Digitální jistota",
+ "digcomp": "DigComp 3.0 · AI napříč oblastmi · kompetence 1.2, 2.1, 4.2, 5.4",
+ "web": "https://nestorplus.cz/digitalni/digcomp/ai",
+ "uvod": [
+  "Osvícenci snili o tom, že vědění bude dostupné každému. Umělá inteligence je dalším krokem na této cestě: můžete se jí zeptat jako vzdělaného souseda a ona vám odpoví srozumitelnými slovy – kdykoli a bez čekání.",
+  "Je to ale pomocník, ne neomylný rádce. Někdy se splete a zní přitom velmi přesvědčivě. V tomto kurzu se naučíte AI používat k užitku, poznat, kdy jí nevěřit, a co jí nikdy nesvěřovat."
+ ],
+ "citat": {
+  "text": "Myslet znamená mluvit sám se sebou.",
+  "autor": "Immanuel Kant"
+ },
+ "cile": [
+  "vím, co je umělá inteligence a kde ji potkávám",
+  "umím se AI dobře zeptat",
+  "vím, s čím mi AI pomůže",
+  "ověřím si důležitou odpověď",
+  "nesvěřím AI citlivé údaje a poznám falešné video"
+ ],
+ "lekce": [
+  {
+   "id": "l1",
+   "nazev": "Co je umělá inteligence",
+   "ikona": "🤖",
+   "text": [
+    "Umělá inteligence je počítačový program, který se „naučil“ z obrovského množství textů, obrázků a záznamů. Díky tomu umí odpovídat na otázky, psát texty, překládat nebo rozpoznávat hlas.",
+    "Nemyslí jako člověk a nic necítí. Odpověď skládá podle toho, co je nejpravděpodobnější – podobně jako zkušený luštitel doplňuje křížovku. Většinou se trefí, ale ne vždy.",
+    "Možná ji už používáte, aniž byste o tom věděli: navigace v autě, překladač, hlasový asistent v telefonu („Ok Google“, „Siri“) nebo doporučení filmů v televizi."
+   ],
+   "tip": "Nejznámější AI pomocníci, se kterými si můžete psát česky, jsou ChatGPT, Google Gemini, Microsoft Copilot nebo Claude. Základní verze jsou zdarma.",
+   "cviceni": {
+    "typ": "trideni",
+    "zadani": "U každé věci rozhodněte: používá umělou inteligenci, nebo ne?",
+    "nadpis": "🤖 Je v tom AI?",
+    "ikony": [
+     "🤖",
+     "⚙️"
+    ],
+    "volby": [
+     "Ano, AI",
+     "Ne, obyčejný přístroj"
+    ],
+    "spatne": "Zamyslete se: umí to porozumět řeči nebo se přizpůsobit vám? To je znak AI.",
+    "polozky": [
+     {
+      "text": "Hlasový asistent v telefonu, kterému řeknete „Zavolej dceři“.",
+      "spravne": 0,
+      "vysvetleni": "Rozpoznat vaši řeč a pochopit pokyn – to dělá umělá inteligence."
+     },
+     {
+      "text": "Obyčejná rychlovarná konvice.",
+      "spravne": 1,
+      "vysvetleni": "Konvice jen ohřeje vodu podle termostatu. Žádná AI v ní není."
+     },
+     {
+      "text": "Překladač, který přeloží fotku jídelního lístku v cizině.",
+      "spravne": 0,
+      "vysvetleni": "Rozpoznat text na fotce a přeložit ho umí díky AI."
+     }
+    ]
+   }
+  },
+  {
+   "id": "l2",
+   "nazev": "Jak se dobře zeptat",
+   "ikona": "💬",
+   "text": [
+    "S AI si píšete nebo mluvíte jako s člověkem. Čím lépe se zeptáte, tím lepší dostanete odpověď.",
+    "Řekněte, KDO jste nebo pro koho to je, CO přesně potřebujete a JAK to chcete. Místo „recept“ napište: „Jsem důchodce, vařím pro sebe. Poraď mi jednoduchý recept na polévku z brambor a mrkve, krok za krokem.“",
+    "Když odpověď nesedí, klidně doplňte: „Napiš to jednodušeji“, „Kratší, prosím“ nebo „Vysvětli mi to slovo“. AI se nikdy neurazí a trpělivě vysvětlí znovu."
+   ],
+   "tip": "Na telefonu se AI můžete ptát i hlasem – v aplikaci klepněte na ikonu mikrofonu.",
+   "cviceni": {
+    "typ": "volba",
+    "zadani": "Chcete od AI napsat přání k narozeninám pro sestru. Jak se zeptáte nejlépe?",
+    "moznosti": [
+     {
+      "text": "„Napiš krátké vtipné přání k 75. narozeninám pro mou sestru Marii, která ráda peče a chodí na procházky.“",
+      "spravne": true,
+      "vysvetleni": "Výborně. AI ví, pro koho, k čemu a jaké má přání být. Výsledek bude osobní."
+     },
+     {
+      "text": "„přání“",
+      "spravne": false,
+      "vysvetleni": "AI neví, k jaké příležitosti ani pro koho. Dostanete obecný text."
+     },
+     {
+      "text": "„Napiš něco hezkého.“",
+      "spravne": false,
+      "vysvetleni": "Je to příliš neurčité. Řekněte, pro koho a k jaké příležitosti."
+     }
+    ]
+   }
+  },
+  {
+   "id": "l3",
+   "nazev": "S čím vám AI pomůže",
+   "ikona": "🧰",
+   "text": [
+    "AI je dobrý pomocník na každodenní drobnosti. Ukažte si na kartách, co všechno umí.",
+    "Pamatujte: AI vám pomůže věci pochopit a připravit. Rozhodnutí – co podepsat, kolik zaplatit, jaký lék vzít – ale zůstává na vás a na odbornících."
+   ],
+   "tip": "Dopis z úřadu, kterému nerozumíte, můžete AI přepsat a požádat: „Vysvětli mi jednoduše, co po mně chtějí.“ Jména a čísla v něm ale vynechte.",
+   "cviceni": {
+    "typ": "karty",
+    "zadani": "Klepněte na každou kartu.",
+    "nadpis": "🧰 Co AI umí",
+    "ikona": "🧰",
+    "dalsi": "Další karta →",
+    "zpet": "← Zpět na karty",
+    "konec": "Mám přehled, další lekce →",
+    "tisk_pokyn": "Přečtěte si karty a zaškrtněte, co byste chtěli vyzkoušet.",
+    "tisk_ukol": "Na co se AI zeptám jako první?",
+    "karty": [
+     {
+      "predni": "Vysvětlit",
+      "zadni": "Složitý text, cizí slovo nebo návod k pračce – jednoduše a srozumitelně."
+     },
+     {
+      "predni": "Napsat",
+      "zadni": "Přání, pozvánku, stížnost na reklamaci nebo dopis na úřad. Vy pak upravíte a podepíšete."
+     },
+     {
+      "predni": "Přeložit",
+      "zadni": "Zprávu od vnučky z ciziny nebo návod v angličtině."
+     },
+     {
+      "predni": "Poradit",
+      "zadni": "Recept ze zbytků v lednici, nápad na výlet, jak zalévat orchidej."
+     },
+     {
+      "predni": "Popovídat si",
+      "zadni": "Trénovat paměť kvízem, procvičit cizí jazyk nebo si nechat vyprávět o historii."
+     }
+    ]
+   }
+  },
+  {
+   "id": "l4",
+   "nazev": "Kdy AI nevěřit",
+   "ikona": "🔍",
+   "text": [
+    "AI někdy odpoví špatně – a přesto velmi sebejistě. Odborníci tomu říkají „halucinace“: AI si vymyslí údaj, citát nebo zákon, který neexistuje.",
+    "Proto platí: u ZDRAVÍ, PENĚZ a PRÁVA si každou odpověď ověřte. U lékaře nebo v lékárně, ve své bance, na úřadě nebo na ověřených stránkách jako nzip.cz či portal.gov.cz.",
+    "Pomůže i otázka přímo AI: „Odkud to víš? Uveď zdroj.“ Když zdroj neumí uvést, nebo vede na neexistující stránku, buďte opatrní."
+   ],
+   "tip": "Použijte pravidlo pěti prstů z kurzu „Jak hledat a hodnotit informace“ – platí i pro odpovědi umělé inteligence.",
+   "cviceni": {
+    "typ": "volba",
+    "zadani": "AI vám poradila, že léky na tlak můžete zapíjet grapefruitovým džusem. Co uděláte?",
+    "moznosti": [
+     {
+      "text": "Zeptám se lékárníka nebo lékaře",
+      "spravne": true,
+      "vysvetleni": "Správně. Grapefruit se s některými léky skutečně neslučuje. U zdraví vždy rozhoduje odborník."
+     },
+     {
+      "text": "Udělám to, AI to ví nejlíp",
+      "spravne": false,
+      "vysvetleni": "AI se může mýlit a u léků je chyba nebezpečná. Ověřte si to u lékárníka."
+     },
+     {
+      "text": "Zeptám se jiné AI a udělám, co řekne",
+      "spravne": false,
+      "vysvetleni": "I jiná AI se může splést. U zdraví je správná cesta lékař nebo lékárník."
+     }
+    ]
+   }
+  },
+  {
+   "id": "l5",
+   "nazev": "Co AI nesvěřovat",
+   "ikona": "🤐",
+   "text": [
+    "Co do AI napíšete, se odesílá firmě, která ji provozuje, a může být uloženo. Proto se k ní chovejte jako k cizímu člověku – vstřícně, ale opatrně.",
+    "Nikdy do AI nepište: rodné číslo, číslo občanky, číslo karty nebo účtu, PIN a hesla, přesnou adresu, ani podrobnosti o zdraví spojené s vaším jménem.",
+    "Když chcete pomoct s dopisem, jména a čísla nahraďte: místo „Jan Novák, rodné číslo …“ napište „[jméno]“ a „[číslo]“. Do hotového textu si je doplníte sami."
+   ],
+   "tip": "V nastavení mnoha AI aplikací můžete vypnout ukládání historie nebo používání vašich rozhovorů k učení. Vyplatí se to zkontrolovat.",
+   "cviceni": {
+    "typ": "trideni",
+    "zadani": "Můžu to AI napsat, nebo raději ne?",
+    "nadpis": "🤐 Napsat, nebo nenapsat?",
+    "ikony": [
+     "✅",
+     "🚫"
+    ],
+    "volby": [
+     "Můžu napsat",
+     "Raději ne"
+    ],
+    "spatne": "Zeptejte se sami sebe: dal/a bych tuhle informaci cizímu člověku na ulici?",
+    "polozky": [
+     {
+      "text": "Jak se peče bábovka?",
+      "spravne": 0,
+      "vysvetleni": "Obecná otázka, žádné osobní údaje. Klidně se ptejte."
+     },
+     {
+      "text": "Moje číslo karty je 4…, zkontroluj, jestli je platná.",
+      "spravne": 1,
+      "vysvetleni": "Číslo karty do AI nikdy nepište. AI ho navíc ani ověřit neumí."
+     },
+     {
+      "text": "Vysvětli mi, co znamená slovo ‚exekuce‘.",
+      "spravne": 0,
+      "vysvetleni": "Vysvětlení pojmu je v pořádku – neprozrazujete nic o sobě."
+     },
+     {
+      "text": "Jsem Marie Dvořáková, Lipová 12, Tábor, a mám tuhle nemoc…",
+      "spravne": 1,
+      "vysvetleni": "Jméno, adresa a zdraví dohromady jsou citlivé údaje. Ptejte se obecně, bez jména."
+     }
+    ]
+   }
+  },
+  {
+   "id": "l6",
+   "nazev": "Falešná videa a hlasy",
+   "ikona": "🎭",
+   "text": [
+    "AI umí vytvořit fotky, videa i hlasy, které vypadají jako skutečné. Říká se jim deepfake. Podvodníci tak „nechají“ známou osobnost doporučovat investici nebo napodobí hlas vnuka do telefonu.",
+    "Falešné video často prozradí: rty nesedí přesně na slova, hlas zní ploše, obličej se na okrajích rozmazává, ruce mají divný počet prstů. A hlavně – obsah je až příliš lákavý nebo děsivý.",
+    "Podle evropských pravidel má být obsah vytvořený umělou inteligencí označen. Podvodníci to ale nedělají. Proto nejvíc pomáhá zdravá nedůvěra a ověření jinou cestou."
+   ],
+   "tip": "Když vám zavolá blízký hlas a chce peníze, zavěste a zavolejte zpět na číslo, které znáte. Nebo se zeptejte na rodinné heslo.",
+   "cviceni": {
+    "typ": "volba",
+    "zadani": "Na internetu vidíte video, kde známý moderátor doporučuje „zaručenou investici s výnosem 300 %“. Co si o tom myslíte?",
+    "moznosti": [
+     {
+      "text": "Je to nejspíš falešné video – nic neinvestuji",
+      "spravne": true,
+      "vysvetleni": "Správně. Známé tváře zneužívají podvodníci velmi často. Slib vysokého zisku je varovný signál."
+     },
+     {
+      "text": "Když to říká on, bude to pravda",
+      "spravne": false,
+      "vysvetleni": "Video mohla vytvořit AI. Moderátor o něm nejspíš vůbec neví."
+     },
+     {
+      "text": "Pošlu jim zatím jen malou částku na zkoušku",
+      "spravne": false,
+      "vysvetleni": "I malá částka skončí u podvodníků a pak budou chtít další."
+     }
+    ]
+   }
+  }
+ ],
+ "kviz": [
+  {
+   "otazka": "Co je umělá inteligence?",
+   "moznosti": [
+    "Program, který se učil z velkého množství dat",
+    "Malý robot v telefonu",
+    "Člověk, který odpovídá na zprávy"
+   ],
+   "spravne": 0,
+   "vysvetleni": "AI je program, který skládá odpovědi podle toho, co se naučil."
+  },
+  {
+   "otazka": "Jak dostanete od AI nejlepší odpověď?",
+   "moznosti": [
+    "Napíšu jedno slovo",
+    "Řeknu, pro koho to je, co potřebuji a jak to chci",
+    "Budu psát velkými písmeny"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Přesné zadání = přesná odpověď."
+  },
+  {
+   "otazka": "AI vám poradila v otázce léků. Co uděláte?",
+   "moznosti": [
+    "Řídím se tím",
+    "Ověřím si to u lékaře nebo lékárníka",
+    "Pošlu to známým"
+   ],
+   "spravne": 1,
+   "vysvetleni": "U zdraví, peněz a práva vždy ověřujte u odborníka."
+  },
+  {
+   "otazka": "Co do AI nikdy nepíšete?",
+   "moznosti": [
+    "Otázku na recept",
+    "Číslo karty a hesla",
+    "Prosbu o vysvětlení slova"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Citlivé údaje do AI nepatří."
+  },
+  {
+   "otazka": "Co je deepfake?",
+   "moznosti": [
+    "Falešné video nebo hlas vytvořené AI",
+    "Hluboký bazén",
+    "Druh hesla"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Deepfake napodobí tvář nebo hlas skutečného člověka."
+  },
+  {
+   "otazka": "Volá „vnuk“ změněným hlasem a chce peníze. Co uděláte?",
+   "moznosti": [
+    "Pošlu peníze",
+    "Zavěsím a zavolám mu na známé číslo",
+    "Pošlu jen polovinu"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Zpětné volání na známé číslo odhalí podvod."
+  }
+ ],
+ "sebehodnoceni": [
+  "Vím, co je umělá inteligence.",
+  "Umím se AI dobře zeptat.",
+  "Vím, s čím mi AI pomůže.",
+  "Důležité odpovědi si ověřím.",
+  "Nesvěřím AI citlivé údaje."
+ ],
+ "seb_lekce": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "urovne": [
+  "Začínám",
+  "S pomocí zvládnu",
+  "Zvládnu sám/sama",
+  "Pomáhám ostatním"
+ ],
+ "tahak": [
+  "AI = pomocník, ne neomylný rádce.",
+  "Ptám se přesně: KDO, CO, JAK.",
+  "„Napiš to jednodušeji“ – AI vysvětlí znovu.",
+  "Zdraví, peníze, právo → ověřím u odborníka.",
+  "„Odkud to víš? Uveď zdroj.“",
+  "Do AI nepíšu: rodné číslo, kartu, hesla, adresu, zdraví se jménem.",
+  "Lákavé video se známou tváří = možná deepfake.",
+  "V nouzi volám 112 – tísňové volání."
+ ],
+ "kontakty": [
+  {
+   "nazev": "Tísňové volání (IZS)",
+   "hodnota": "112"
+  },
+  {
+   "nazev": "Linka NESTOR+",
+   "hodnota": "607 209 505"
+  },
+  {
+   "nazev": "Policie ČR – podvody",
+   "hodnota": "158"
+  }
+ ],
+ "dalsi": {
+  "nazev": "další kurzy NESTOR+",
+  "popis": "Na nestorplus.cz najdete i kurzy finanční, zdravotní a sociální gramotnosti."
+ }
+}

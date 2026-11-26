@@ -1,0 +1,832 @@
+[
+  {
+    "letter": "A",
+    "cards": [
+      {
+        "title": "\uD83E\uDD16 AI (Artificial Intelligence)",
+        "description": "Česky umělá inteligence. Je to chytrý počítačový program, který umí odpovídat na otázky, psát texty nebo překládat. Představte si ho jako velmi trpělivého pomocníka, který má vždy čas a nikdy se nezlobí."
+      },
+      {
+        "title": "\uD83D\uDD04 Aktualizace",
+        "description": "Vylepšení programu nebo aplikace. Podobně jako když opravář přijde opravit a vylepšit váš spotřebič – aktualizace opravují chyby a přidávají nové funkce. Je dobré je pravidelně instalovat."
+      },
+      {
+        "title": "Algorithm / Algoritmus",
+        "description": "Vzorec nebo sada pravidel (nebo procedura, procesy či instrukce) pro řešení problému nebo provedení úkolu. Běžné příklady zahrnují rozhodovací stromy, shlukovací algoritmy, klasifikační algoritmy nebo regresní algoritmy."
+      },
+      {
+        "title": "\uD83D\uDED2 Alza",
+        "description": "Velký a ověřený český internetový obchod (e-shop), kde můžete bezpečně nakupovat elektroniku, knihy a další zboží. Má zelené logo s mimozemšťanem."
+      },
+      {
+        "title": "Data analysis / Analýza dat",
+        "description": "Systematický proces shromažďování, čištění, transformace a interpretace dat za účelem objevení užitečných informací, identifikace vzorců a podpory rozhodování."
+      },
+      {
+        "title": "\uD83D\uDCDA Andragogika",
+        "description": "Věda o vzdělávání dospělých. Zabývá se tím, jak se dospělí lidé nejlépe učí – jinak než děti ve škole."
+      },
+      {
+        "title": "\uD83D\uDCF1 Android",
+        "description": "Systém (program), který běží v mnoha chytrých telefonech (Samsung, Huawei, Xiaomi a další). Je to jako mozek telefonu od firmy Google."
+      },
+      {
+        "title": "Anonymisation / Anonymizace",
+        "description": "V obecném nařízení o ochraně osobních údajů (GDPR, 2018) se anonymizací rozumí zpracování údajů s cílem nevratně zabránit identifikaci jednotlivce."
+      },
+      {
+        "title": "\uD83C\uDFE2 Anthropic",
+        "description": "Americká firma, která vytvořila chytrého pomocníka Claude. Podobně jako je Škoda firma vyrábějící auta, Anthropic je firma vyrábějící umělou inteligenci."
+      },
+      {
+        "title": "Antivirus software / Antivirový software",
+        "description": "Počítačový program určený k prevenci, detekci a odstranění škodlivého softwaru. Označuje se také jako anti-malware."
+      },
+      {
+        "title": "\uD83D\uDEE1️ Antivirus",
+        "description": "Ochranný program pro počítač nebo telefon. Funguje jako hlídač, který chrání vaše zařízení před viry a škodlivými programy. Měl by být v každém počítači."
+      },
+      {
+        "title": "\uD83D\uDCF2 Aplikace (zkráceně appka)",
+        "description": "Program v telefonu nebo počítači, který dělá něco užitečného – například WhatsApp pro volání, Seznam pro hledání nebo Mapy pro navigaci."
+      },
+      {
+        "title": "Application/App / Aplikace",
+        "description": "Počítačový program nebo softwarová aplikace, zejména ta určená k běhu na mobilním zařízení, jako je chytrý telefon, tablet nebo hodinky."
+      },
+      {
+        "title": "Assistive technologies / Asistenční technologie",
+        "description": "Zastřešující pojem pro asistenční produkty a jejich související systémy a služby. V DigComp se asistenční technologie vztahují k těm používaným v digitálních prostředích. Příklady zahrnují mimo jiné čtečky obrazovky, adaptivní klávesnice, alternativní vstupní zařízení, čtecí asistenty, nástroje pro augmentativní a alternativní komunikaci a elektronické lupy."
+      },
+      {
+        "title": "Copyright / Autorské právo",
+        "description": "Druh duševního vlastnictví, který chrání původní autorská díla, jakmile autor zachytí dílo v hmotné formě vyjádření."
+      }
+    ]
+  },
+  {
+    "letter": "B",
+    "cards": [
+      {
+        "title": "\uD83C\uDFE6 Bankovnictví (internetové)",
+        "description": "Možnost ovládat svůj bankovní účet přes internet – kontrolovat zůstatek, platit složenky, posílat peníze. Vše z domova, bez čekání ve frontě na pobočce."
+      }
+    ]
+  },
+  {
+    "letter": "C",
+    "cards": [
+      {
+        "title": "\uD83E\uDD16 Claude",
+        "description": "Chytrý pomocník (umělá inteligence) od firmy Anthropic. Je zdvořilý, trpělivý a skvěle rozumí česky. Najdete ho na stránce claude.ai."
+      },
+      {
+        "title": "Clickbait / Clickbait (návnadový titulek)",
+        "description": "Text nebo miniatura odkazu, která je navržena tak, aby přitáhla pozornost a nalákala uživatele ke kliknutí na tento odkaz a zobrazení, přečtení, streamování nebo poslechu propojeného online obsahu. Obsah je typicky klamavý, senzacechtivý nebo jinak zavádějící."
+      },
+      {
+        "title": "Cloud services / Cloudové služby",
+        "description": "Infrastruktura, platformy nebo software, které jsou hostovány poskytovateli třetích stran a zpřístupněny uživatelům prostřednictvím internetu. Veškerá infrastruktura, platformy, software nebo technologie, ke kterým uživatelé přistupují prostřednictvím internetu bez nutnosti dalšího stahování softwaru, lze považovat za služby cloud computingu."
+      },
+      {
+        "title": "\uD83D\uDCBB Copilot (Microsoft Copilot)",
+        "description": "Chytrý pomocník od firmy Microsoft, který je zabudovaný do systému Windows a programů jako Word nebo Excel."
+      }
+    ]
+  },
+  {
+    "letter": "D",
+    "cards": [
+      {
+        "title": "Data / Data",
+        "description": "Jakékoli digitální vyjádření činů, faktů nebo informací a jakákoli kompilace takových činů, faktů nebo informací, včetně formy zvukového, vizuálního nebo audiovizuálního záznamu."
+      },
+      {
+        "title": "Data centre / Datové centrum",
+        "description": "Fyzická místnost, budova nebo zařízení, které obsahuje digitální technologickou infrastrukturu pro vytváření, provoz a dodávání aplikací a služeb. Také ukládá a spravuje data spojená s těmito aplikacemi a službami."
+      },
+      {
+        "title": "Deep-fake / Deepfake",
+        "description": "Generovaný nebo manipulovaný obrazový, zvukový nebo video obsah, který připomíná existující osoby, objekty, místa, entity nebo události a který by osobě falešně připadal jako autentický nebo pravdivý."
+      },
+      {
+        "title": "Design thinking / Designové myšlení",
+        "description": "Přístup k řešení problémů a inovacím zaměřený na design orientovaný na člověka, zahrnující čtyři fáze (objasnění, ideace, vývoj a implementace)."
+      },
+      {
+        "title": "Disinformation / Dezinformace",
+        "description": "Nepravdivé nebo zavádějící informace úmyslně vytvořené a šířené s cílem klamat lidi, včetně ekonomického zisku nebo způsobení politické nebo veřejné újmy."
+      },
+      {
+        "title": "⚠️ Dezinformace",
+        "description": "Nepravdivé nebo zavádějící zprávy, které se šíří po internetu. Často vypadají věrohodně, ale nejsou pravdivé. Je důležité si informace ověřovat."
+      },
+      {
+        "title": "\uD83D\uDCCB DigComp",
+        "description": "Zkratka pro Digital Competence – evropský seznam dovedností, které by měl umět každý, kdo používá počítač a internet. Verze 3.0 je nejnovější."
+      },
+      {
+        "title": "\uD83D\uDCBB Digitální",
+        "description": "Všechno, co souvisí s počítači, telefony a internetem. Digitální fotka je fotka v počítači, digitální gramotnost je umění používat tyto přístroje."
+      },
+      {
+        "title": "Digital identity / Digitální identita",
+        "description": "V DigComp 3.0 se digitální identita vztahuje ke sbírce digitálních informací o jednotlivci, pokrývající aspekty jako osobní údaje, informace o online účtech, přihlašovací údaje, behaviorální a biometrická data."
+      },
+      {
+        "title": "Digital inclusion / Digitální inkluze",
+        "description": "Proces, jehož cílem je zajistit, aby jednotlivec – nebo skupina – měli přístup k informačním a komunikačním technologiím (ICT) a mohli je používat k plné účasti na ekonomickém, sociálním a kulturním životě."
+      },
+      {
+        "title": "Digital interaction / Digitální interakce",
+        "description": "Jakýkoli typ online aktivity, která probíhá mezi lidmi, mezi osobou a platformou nebo mezi platformami. V DigComp 3.0 digitální interakce zahrnují ty mezi lidmi a systémy AI."
+      },
+      {
+        "title": "Digital communication / Digitální komunikace",
+        "description": "Komunikace pomocí digitálních technologií. Existují různé režimy komunikace, např. synchronní komunikace (komunikace v reálném čase) a asynchronní (souběžná komunikace) a může být v režimu jeden na jednoho, jeden na mnoho nebo mnoho na mnoho."
+      },
+      {
+        "title": "Digital legislation / Digitální legislativa",
+        "description": "Od roku 2018 bylo zveřejněno několik částí digitální legislativy EU. Oddíl 1.2 rámce DigComp 3.0 obsahuje popis některé klíčové digitální legislativy a předpisů, které by mohly být relevantní v kontextu DigComp 3.0."
+      },
+      {
+        "title": "Digital tool / Digitální nástroj",
+        "description": "Digitální technologie, která se používá pro daný účel nebo k provádění určité funkce."
+      },
+      {
+        "title": "Digital citizenship / Digitální občanství",
+        "description": "Schopnost aktivně, nepřetržitě a zodpovědně se účastnit komunit online i offline prostřednictvím kompetentního a pozitivního zapojení do digitálních technologií."
+      },
+      {
+        "title": "Digital content / Digitální obsah",
+        "description": "Široká škála informací a dat (které mohou zahrnovat například počítačové programy, aplikace, hry, hudbu, videa nebo texty), které lze vytvářet, ukládat, zpracovávat, sdílet a přistupovat k nim pomocí digitálních zařízení."
+      },
+      {
+        "title": "Digital participation / Digitální participace",
+        "description": "Aktivní zapojení jednotlivců do společnosti prostřednictvím využívání digitálních technologií."
+      },
+      {
+        "title": "Digital platforms and services / Digitální platformy a služby",
+        "description": "Softwarové online infrastruktury navržené k usnadnění uživatelských interakcí a transakcí. Digitální platformy a služby mohou sloužit řadě funkcí včetně vládních a veřejných služeb, vyhledávačů, bankovnictví, nákupu a prodeje produktů a služeb, online kolaborativních komunit a sociálních médií."
+      },
+      {
+        "title": "Digital environment / Digitální prostředí",
+        "description": "Kontext nebo 'místo', které je umožněno technologií a digitálními zařízeními, často přenášeno přes internet nebo jinými digitálními prostředky, např. mobilní telefonní síť."
+      },
+      {
+        "title": "Digital reputation / Digitální reputace",
+        "description": "Vnímání nebo názor, který si ostatní utvářejí o osobě, organizaci nebo značce na základě jejich online přítomnosti a chování."
+      },
+      {
+        "title": "Digital footprint / Digitální stopa",
+        "description": "Historie používání digitálních zařízení osobou, která zahrnuje mimo jiné stažené webové stránky, přihlášené webové stránky, odeslané textové, chatové a zprávy na sociálních médiích, kliknuté odkazy a lajkované stránky na sociálních médiích."
+      },
+      {
+        "title": "Digital stress / Digitální stres",
+        "description": "Psychická zátěž vyplývající z nadměrného vystavení digitálním prostředím a systémům, často charakterizovaná kognitivním přetížením, vyhořením, sníženou životní spokojeností a emocionálním odcizením."
+      },
+      {
+        "title": "Digital technologies / Digitální technologie",
+        "description": "Zařízení jako osobní počítače a tablety, nástroje jako roboti, kamery, kalkulačky a digitální hračky, systémy jako software a aplikace, rozšířená a virtuální realita a méně hmatatelné formy technologie jako internet."
+      },
+      {
+        "title": "Digital exclusion / Digitální vyloučení",
+        "description": "Marginalizace jednotlivce – nebo skupiny – zbavené plného přístupu a schopnosti používat informační a komunikační technologie (ICT), což brání jejich účasti na ekonomickém, sociálním a politickém životě společnosti."
+      },
+      {
+        "title": "Digital device / Digitální zařízení",
+        "description": "Jednotka vybavení, která obsahuje počítač nebo mikrokontrolér. Běžná digitální zařízení zahrnují přenosné počítače, stolní počítače, chytré telefony, tablety, chytré hodinky a chytré televizory."
+      },
+      {
+        "title": "\uD83D\uDCB5 Dobírka",
+        "description": "Způsob platby při nakupování na internetu, kdy zaplatíte až kurýrovi nebo na poště, když si zboží přebíráte. Nejbezpečnější způsob pro začátečníky."
+      },
+      {
+        "title": "Intellectual property / Duševní vlastnictví",
+        "description": "Něčí nápad, vynález, výtvor atd., který může být chráněn zákonem před kopírováním někým jiným."
+      },
+      {
+        "title": "Trustworthy AI / Důvěryhodná AI",
+        "description": "Důvěryhodná AI má tři složky: (1) měla by být zákonná, zajišťující soulad se všemi platnými zákony a předpisy (2) měla by být etická, prokazující respekt k etickým principům a hodnotám a (3) měla by být robustní, jak z technického, tak sociálního hlediska."
+      }
+    ]
+  },
+  {
+    "letter": "E",
+    "cards": [
+      {
+        "title": "\uD83D\uDCE7 E-mail (elektronická pošta)",
+        "description": "Zpráva poslaná přes internet. Je to jako dopis, ale přijde okamžitě. Adresa vypadá například takto: jan.novak@seznam.cz"
+      },
+      {
+        "title": "\uD83D\uDED2 E-shop (elektronický obchod)",
+        "description": "Obchod na internetu, kde si můžete vybrat a objednat zboží. Zboží vám pak přivezou domů. Příklady: Alza, Mall, Rohlík."
+      },
+      {
+        "title": "E-commerce / Elektronický obchod",
+        "description": "Nákup a prodej zboží a služeb přes internet. V elektronickém obchodu se používají různé obchodní modely (např. business-to-consumer, business-to-business, consumer-to-consumer)."
+      },
+      {
+        "title": "Emoji / Emoji",
+        "description": "Grafický symbol nebo obrázek, který často doprovází text, zejména v digitálních zprávách a komunikacích. Emoji fungují k vyjádření emocionálního stavu nebo k objasnění tónu nebo záměru."
+      },
+      {
+        "title": "Ethical usage of digital technologies / Etické používání digitálních technologií",
+        "description": "Používání digitálních technologií, které je v souladu s hodnotami respektu k lidské důstojnosti, svobodě, demokracii, rovnosti, právnímu státu a respektu k lidským právům. Etické používání také zahrnuje ohled na přírodní prostředí a další živé bytosti, které jsou součástí lidského ekosystému."
+      },
+      {
+        "title": "European Qualifications Framework (EQF) / Evropský rámec kvalifikací",
+        "description": "Osmistupňový rámec založený na výsledcích učení pro všechny typy kvalifikací. Slouží jako překladatelský nástroj mezi různými národními rámci kvalifikací."
+      },
+      {
+        "title": "External storage / Externí úložiště",
+        "description": "Prostor pro ukládání dat mimo vlastní interní hardware digitálního zařízení. Externí úložiště může odkazovat na vyměnitelná média, přenosná úložná zařízení, síťově připojené úložiště nebo cloudové úložiště."
+      }
+    ]
+  },
+  {
+    "letter": "F",
+    "cards": [
+      {
+        "title": "Filter bubble / Filtrační bublina",
+        "description": "Ozvěnová komora primárně produkovaná algoritmy řazení na digitálních platformách, jako jsou vyhledávače a sociální média, které personalizují informace bez jakékoli aktivní volby ze strany jednotlivce."
+      },
+      {
+        "title": "\uD83D\uDCBE Flashka (USB flash disk)",
+        "description": "Malé zařízení velikosti prstu, které zastrčíte do počítače a můžete na něj ukládat fotky, dokumenty a další soubory. Hodí se pro zálohování."
+      }
+    ]
+  },
+  {
+    "letter": "G",
+    "cards": [
+      {
+        "title": "Gamification / Gamifikace",
+        "description": "Aplikace prvků z her v neherních kontextech. Cílem je zvýšit zapojení uživatelů, motivaci, soutěživost a účast prostřednictvím použití herních mechanismů, jako jsou body, odznaky, žebříčky a odměny."
+      },
+      {
+        "title": "Generative AI / Generativní AI",
+        "description": "Podmnožina AI, která využívá specializované modely strojového učení navržené k produkci široké a obecné škály výstupů, schopné řady úkolů a aplikací, jako je generování textu, obrázků nebo zvuku."
+      },
+      {
+        "title": "\uD83C\uDFA8 Generativní AI",
+        "description": "Umělá inteligence, která umí vytvářet (generovat) nové věci – texty, obrázky, hudbu. Claude a ChatGPT jsou příklady generativní AI."
+      },
+      {
+        "title": "United Nations Global Digital Compact (GDC) / Globální digitální pakt OSN",
+        "description": "První komplexní rámec pro globální digitální správu dohodnutý členskými státy OSN v roce 2024, jehož cílem je podporovat inkluzivní, otevřený, bezpečný a zabezpečený digitální prostor, který respektuje, chrání a podporuje lidská práva."
+      },
+      {
+        "title": "\uD83D\uDD0D Google",
+        "description": "Největší internetový vyhledávač na světě. Když něco potřebujete najít, napíšete to do Google a on vám ukáže stránky s odpovědí. Také firma, která ho vytvořila."
+      },
+      {
+        "title": "\uD83D\uDDE3️ Google Asistent",
+        "description": "Chytrý pomocník v telefonech Android. Aktivujete ho slovy Hej Google a můžete se ho ptát na cokoliv."
+      }
+    ]
+  },
+  {
+    "letter": "H",
+    "cards": [
+      {
+        "title": "\uD83D\uDD12 Https",
+        "description": "Zabezpečené připojení na internetu. Když adresa stránky začíná https:// a je tam obrázek zámečku, stránka je bezpečná pro zadávání hesel a plateb."
+      }
+    ]
+  },
+  {
+    "letter": "C",
+    "cards": [
+      {
+        "title": "Chatbot / Chatbot",
+        "description": "Počítačový program navržený k simulaci konverzace s člověkem, obvykle přes internet, zejména k poskytování informací nebo pomoci uživateli jako součást automatizované služby."
+      },
+      {
+        "title": "\uD83D\uDCAC ChatGPT",
+        "description": "Chytrý pomocník (umělá inteligence) od firmy OpenAI. Můžete si s ním povídat, ptát se ho na věci, nechat si napsat texty. Najdete ho na stránce chat.openai.com."
+      }
+    ]
+  },
+  {
+    "letter": "I",
+    "cards": [
+      {
+        "title": "Social media influencer / Influencer na sociálních médiích",
+        "description": "Online tvůrci obsahu, kteří zveřejňují obsah na sociálních médiích nebo platformách pro sdílení videí, prostřednictvím kterého ovlivňují společnost, veřejné mínění a osobní názory svého publika."
+      },
+      {
+        "title": "Computational thinking / Informatické myšlení",
+        "description": "Schopnost jednotlivce rozpoznat aspekty problémů reálného světa, které jsou vhodné pro výpočetní formulaci, a vyhodnotit a vyvinout algoritmická řešení těchto problémů tak, aby řešení mohla být operacionalizována počítačem."
+      },
+      {
+        "title": "\uD83D\uDD17 Integrace",
+        "description": "Spojení různých částí do jednoho celku. V mozku znamená, že různé oblasti spolupracují. V počítači znamená, že různé programy fungují společně."
+      },
+      {
+        "title": "\uD83E\uDD1D Interakce",
+        "description": "Vzájemná komunikace nebo spolupráce. Když píšete s někým zprávy nebo mluvíte s umělou inteligencí, je to interakce."
+      },
+      {
+        "title": "\uD83C\uDF10 Internet",
+        "description": "Celosvětová síť propojených počítačů. Díky němu můžete číst zprávy, posílat e-maily, volat s rodinou nebo nakupovat – vše přes počítač nebo telefon."
+      },
+      {
+        "title": "\uD83D\uDCF1 iPhone",
+        "description": "Chytrý telefon od firmy Apple. Má systém iOS a hlasového pomocníka Siri."
+      }
+    ]
+  },
+  {
+    "letter": "J",
+    "cards": [
+      {
+        "title": "Simple task / Jednoduchý úkol",
+        "description": "V DigComp 3.0 se termín 'jednoduchý' používá v souvislosti s úrovněmi odbornosti, kompetenčními výroky a výsledky učení. Jednoduchý úkol je takový, který je dobře definován a skládá se z mála částí, a proto je snadný na pochopení a dokončení. JSON JavaScript Object Notation, široce používaný, lehký formát pro výměnu dat."
+      }
+    ]
+  },
+  {
+    "letter": "K",
+    "cards": [
+      {
+        "title": "Deceptive patterns / Klamavé vzory (dark patterns)",
+        "description": "Nekalé praktiky nasazované prostřednictvím struktury, designu nebo funkcí digitálních rozhraní nebo systémové architektury, které mohou ovlivnit jednotlivce k přijímání rozhodnutí, která by jinak neučinili. Dříve označovány jako dark patterns."
+      },
+      {
+        "title": "\uD83E\uDDE0 Kognitivní",
+        "description": "Souvisí s myšlením, pamětí a učením. Kognitivní schopnosti jsou schopnosti přemýšlet, pamatovat si a řešit problémy."
+      },
+      {
+        "title": "\uD83D\uDCAA Kompetence",
+        "description": "Schopnost nebo dovednost něco udělat. Digitální kompetence znamená, že umíte pracovat s počítačem a internetem."
+      },
+      {
+        "title": "Competence statement / Kompetenční výrok",
+        "description": "V DigComp 3.0 jsou kompetenční výroky krátké, konkrétní a technologicky neutrální popisy druhů schopností, které by jednotlivci na základní, střední, pokročilé a vysoce pokročilé úrovni měli znát nebo uplatňovat pro každou z 21 kompetencí."
+      },
+      {
+        "title": "Constructive alignment / Konstruktivní sladění",
+        "description": "Interaktivní systém, ve kterém jsou výukové a učební aktivity a hodnotící úkoly sladěny se zamýšlenými výsledky učení a vzájemně se posilují."
+      },
+      {
+        "title": "Reality-virtuality (RV) continuum / Kontinuum realita-virtualita",
+        "description": "Původně navrženo v 90. letech pro vizuální displeje, kontinuum realita-virtualita má na jednom konci čistě reálné prostředí a na druhém konci čistě virtuální prostředí. Jakékoli prostředí, které se skládá z prolínání reálných a virtuálních objektů, se nazývá smíšená realita (MR). Prostředí smíšené reality, kde je reálný svět rozšířen o virtuální obsah, se nazývá rozšířená realita (AR)."
+      },
+      {
+        "title": "Identity theft / Krádež identity",
+        "description": "Čin krádeže osobních identifikačních údajů jiné osoby, jako je její jméno, údaje o bance nebo kreditní kartě, elektronické podpisy nebo hesla bez jejího svolení ke spáchání podvodu nebo jiných trestných činů."
+      },
+      {
+        "title": "Cybercrime / Kyberkriminalita",
+        "description": "Využití digitálních technologií ke spáchání nebo usnadnění trestného činu. Kyberkriminalitu lze kategorizovat jako kyberneticky závislou (trestný čin, který může být spáchán pouze pomocí digitálních technologií) nebo kyberneticky umožněnou (trestný čin usnadněný digitálními technologiemi)."
+      },
+      {
+        "title": "Cybersecurity / Kybernetická bezpečnost",
+        "description": "Akce, procesy a nástroje navržené k ochraně osoby, organizace nebo země a jejich digitálních zařízení před zločinem nebo útoky prováděnými pomocí internetu."
+      },
+      {
+        "title": "\uD83D\uDEE1️ Kybernetická bezpečnost",
+        "description": "Ochrana před podvodníky a hackery na internetu. Zahrnuje bezpečná hesla, antivirus a opatrnost při otevírání podezřelých zpráv."
+      },
+      {
+        "title": "Cyber threat / Kybernetická hrozba",
+        "description": "Jakákoli škodlivá činnost zaměřená na ohrožení integrity, důvěrnosti nebo dostupnosti digitálních systémů, sítí nebo dat."
+      },
+      {
+        "title": "Cyberattack / Kybernetický útok",
+        "description": "Neoprávněná akce proti počítačové infrastruktuře, která ohrožuje důvěrnost, integritu nebo dostupnost jejího obsahu."
+      },
+      {
+        "title": "Cyberbullying / Kyberšikana",
+        "description": "Agresivní, úmyslný čin prováděný skupinou nebo jednotlivcem pomocí elektronických forem kontaktu, opakovaně a v průběhu času proti oběti, která se nemůže snadno bránit."
+      }
+    ]
+  },
+  {
+    "letter": "L",
+    "cards": [
+      {
+        "title": "Licence / Licence",
+        "description": "Uděluje povolení k používání konkrétního softwaru, aplikace, obsahu nebo služby. Hlavním účelem licence je stanovit zákonná práva a omezení týkající se používání softwaru, aplikace, obsahu nebo služby."
+      },
+      {
+        "title": "Creative Commons (licences) / Licence Creative Commons",
+        "description": "Standardizovaný způsob udělení povolení k používání tvůrčího díla podle autorského práva. V závislosti na tom, o jaké tvůrčí dílo se jedná a jak má být sdíleno, si tvůrce může vybrat ze šesti druhů licencí Creative Commons."
+      }
+    ]
+  },
+  {
+    "letter": "M",
+    "cards": [
+      {
+        "title": "\uD83D\uDED2 Mall",
+        "description": "Velký český internetový obchod (e-shop), kde můžete bezpečně nakupovat elektroniku, hračky a další zboží."
+      },
+      {
+        "title": "\uD83D\uDCBB Microsoft",
+        "description": "Velká americká firma, která vyrábí systém Windows pro počítače a programy jako Word a Excel."
+      },
+      {
+        "title": "Misinformation / Misinformace",
+        "description": "Nepravdivé informace bez ohledu na záměr klamat nebo zavádět lidi."
+      },
+      {
+        "title": "Circular economy model / Model oběhového hospodářství",
+        "description": "Systém, kde jsou produkty a materiály sdíleny, pronajímány, opakovaně používány, opravovány, renovány a recyklovány místo toho, aby byly vyhazovány."
+      },
+      {
+        "title": "\uD83D\uDCE6 Modularita",
+        "description": "Rozdělení na samostatné části (moduly). Mozek seniorů pracuje více modulárně – proto je lepší učit se po menších částech."
+      }
+    ]
+  },
+  {
+    "letter": "N",
+    "cards": [
+      {
+        "title": "National Qualifications Framework (NQF) / Národní rámec kvalifikací",
+        "description": "Nástroj pro vývoj, klasifikaci a vydávání kvalifikací v zemi podle souboru kritérií pro specifikované úrovně dosaženého učení."
+      },
+      {
+        "title": "Digital assistance tool / Nástroj digitální asistence",
+        "description": "Digitální technologie, která pomáhá nebo podporuje jednotlivce při provádění úkolu. V DigComp 3.0 se nástroje digitální asistence vztahují k funkcím zabudovaným do softwaru; platformám nebo službám; softwaru nebo službám, které vykonávají asistenční funkci; a digitálním asistentům (virtuálním asistentům)."
+      },
+      {
+        "title": "Privacy tool / Nástroj na ochranu soukromí",
+        "description": "Digitální technologie, která chrání soukromí uživatele, typicky pracující společně s používáním internetu k řízení nebo omezení množství uživatelských informací sdílených třetím stranám."
+      },
+      {
+        "title": "Digital communication tool / Nástroj pro digitální komunikaci",
+        "description": "Digitální technologie navržené k usnadnění digitální komunikace. Zahrnují instant messaging, videokonference, e-mail, komunikační funkce na sociálních médiích a v nástrojích pro digitální spolupráci."
+      },
+      {
+        "title": "Digital collaboration tool / Nástroj pro digitální spolupráci",
+        "description": "Digitální technologie navržené tak, aby pomáhaly lidem pracujícím na společném úkolu dosáhnout svých cílů. Takové nástroje zahrnují kolaborativní komunikaci, spolupráci na dokumentech, projektový management a správu znalostí."
+      },
+      {
+        "title": "Digital search tool / Nástroj pro digitální vyhledávání",
+        "description": "Řada digitálních technologií navržených nebo obsahujících funkce usnadňující vyhledávání a získávání informací. Nástroje pro digitální vyhledávání mohou zahrnovat vyhledávače, prohledávatelné databáze, vyhledávací funkce v rámci platforem a služeb, digitální platformy geografických informačních systémů a velké jazykové modely."
+      },
+      {
+        "title": "Data collection tool / Nástroj pro sběr dat",
+        "description": "Digitální technologie, které jsou navrženy k provádění sběru dat – shromažďování a měření informací o cílových proměnných v rámci zavedeného systému."
+      },
+      {
+        "title": "Digital content creation tool / Nástroj pro tvorbu digitálního obsahu",
+        "description": "Digitální technologie navržené k umožnění tvorby, úprav a integrace digitálního obsahu. Zahrnují software pro zpracování a úpravu textu, obrázků, videa a zvuku, software pro 3D modelování, systémy AI, zejména generativní AI, a tvorbu obsahu online."
+      },
+      { "title": "Baiting / Návnada", "description": "Viz Sociální inženýrství." },
+      {
+        "title": "\uD83E\uDD1D Netiketa",
+        "description": "Pravidla slušného chování na internetu. Podobně jako v běžném životě – nepíšeme hrubě, neobtěžujeme, chováme se slušně."
+      },
+      {
+        "title": "\uD83D\uDED2 Notino",
+        "description": "Ověřený český e-shop specializovaný na parfémy a kosmetiku."
+      }
+    ]
+  },
+  {
+    "letter": "O",
+    "cards": [
+      {
+        "title": "Data restoration / Obnova dat",
+        "description": "Proces získávání smazaných, nepřístupných, ztracených, poškozených nebo přepsaných dat ze sekundárního úložiště, vyměnitelných médií nebo souborů. Označuje se také jako obnova dat."
+      },
+      {
+        "title": "'Unplugged' activities / 'Odpojené' aktivity",
+        "description": "Aktivity, které nezahrnují obrazovky nebo elektronická zařízení. Mohou zahrnovat koníčky a cvičení až po společenská setkání, která nevyžadují žádný digitální vstup. V DigComp 3.0 se odpojené aktivity vztahují primárně k výukovým a učebním aktivitám, které nevyžadují žádný digitální vstup."
+      },
+      {
+        "title": "Data protection / Ochrana dat",
+        "description": "Odkazuje jak na bezpečnost, tak na soukromí osobních údajů jednotlivce (jako je jméno, datum narození, adresa bydliště, e-mailová adresa nebo telefonní číslo) a osobního majetku (jako jsou e-maily, soubory a účty vlastněné nebo spravované jednotlivcem)."
+      },
+      {
+        "title": "\uD83C\uDF10 Online",
+        "description": "Na internetu nebo připojený k internetu. Online nakupování = nakupování přes internet. Online hovor = hovor přes internet."
+      },
+      {
+        "title": "Online platform / Online platforma",
+        "description": "Viz Digitální platformy a služby."
+      },
+      {
+        "title": "Online service / Online služba",
+        "description": "Viz Digitální platformy a služby."
+      },
+      {
+        "title": "Operating system / Operační systém",
+        "description": "Systémový software digitálního zařízení, který spravuje počítačový hardware a softwarové zdroje a poskytuje běžné služby pro počítačové programy."
+      },
+      {
+        "title": "Human-centric / Orientovaný na člověka",
+        "description": "Přístup k vývoji a používání digitálních technologií, který usiluje o zajištění toho, aby lidské hodnoty byly ústřední, zajištěním respektu k základním právům."
+      },
+      {
+        "title": "Personal data / Osobní údaje",
+        "description": "Údaje týkající se fyzické osoby, kterou lze pomocí těchto údajů přímo nebo nepřímo identifikovat."
+      },
+      {
+        "title": "Open data / Otevřená data",
+        "description": "Data, která jsou otevřeně přístupná, využitelná, upravitelná a sdílitelná kýmkoli pro jakýkoli účel."
+      },
+      {
+        "title": "Open educational resources (OER) / Otevřené vzdělávací zdroje",
+        "description": "Digitální materiály nabízené zdarma a otevřeně pro výuku, učení a výzkum. Otevřené vzdělávací zdroje zahrnují vzdělávací obsah, softwarové nástroje pro vývoj, používání a distribuci obsahu a implementační zdroje, jako jsou otevřené licence."
+      }
+    ]
+  },
+  {
+    "letter": "P",
+    "cards": [
+      {
+        "title": "Peripheral device / Periferní zařízení",
+        "description": "Jakékoli hardwarové zařízení, které není součástí centrální procesorové jednotky nebo základní desky počítačového zařízení. Nepřispívá k primární funkci počítačového systému, ale spíše pomáhá uživatelům přistupovat k dalším funkcím. Periferní zařízení zahrnují vstupní zařízení (klávesnice, myš, mikrofon), výstupní zařízení (obrazovka, sluchátka, reproduktor), periferní úložná zařízení (externí pevný disk) a externí zařízení (webová kamera)."
+      },
+      {
+        "title": "Personalisation / Personalizace",
+        "description": "Digitální služby přizpůsobené zájmům a preferencím jednotlivých uživatelů, zejména prostřednictvím aplikace algoritmů na online chování uživatelů."
+      },
+      { "title": "Phishing / Phishing", "description": "Viz Sociální inženýrství." },
+      {
+        "title": "\uD83C\uDFA3 Phishing",
+        "description": "Podvodná technika, kdy se podvodníci vydávají za banku nebo jinou organizaci a snaží se z vás vylákat hesla nebo údaje o kartě. Pozor na podezřelé e-maily a SMS!"
+      },
+      {
+        "title": "Piracy / Pirátství",
+        "description": "Forma porušení autorských práv, která zahrnuje stahování a digitální distribuci autorsky chráněných děl, jako je hudba, filmy nebo software, bez povolení. Označuje se také jako online pirátství, digitální pirátství nebo softwarové pirátství."
+      },
+      {
+        "title": "Plagiarism / Plagiátorství",
+        "description": "Použití cizích myšlenek nebo díla a předstírání, že jsou vlastní."
+      },
+      {
+        "title": "Platform economy / Platformová ekonomika",
+        "description": "Digitální srovnávací společnosti, které využívají online platformy k propojení poskytovatelů služeb se spotřebiteli, usnadňují peer-to-peer transakce a umožňují interakce vytvářející hodnotu v rámci sítě."
+      },
+      {
+        "title": "Computer program / Počítačový program",
+        "description": "Sekvence nebo sada instrukcí v programovacím jazyce pro počítač k vykonání."
+      },
+      {
+        "title": "Wellbeing in digital environments / Pohoda v digitálních prostředích",
+        "description": "Stav fyzické, duševní a sociální pohody ve vztahu k používání digitálních prostředí jednotlivcem a jeho přítomnosti v nich. Fyzický aspekt se vztahuje k charakteristikám jako spánek a odpočinek, rovnováha fyzické a sedavé aktivity, držení těla a zdraví svalů a kostí a zrak. Duševní aspekt zahrnuje přítomnost nebo nepřítomnost deprese, úzkosti, nízkého sebevědomí nebo problematického používání digitálních technologií. Sociální aspekt pohody se vztahuje k pocitu zapojení do jednotlivců a komunit."
+      },
+      {
+        "title": "\uD83C\uDFDB️ Portál občana",
+        "description": "Webová stránka státu (portal.gov.cz), kde můžete vyřizovat úřední záležitosti přes internet – výpisy z rejstříků, komunikace s úřady."
+      },
+      {
+        "title": "Nudging / Postrčení (nudging)",
+        "description": "Termín z behaviorálních věd, který označuje jakýkoli pokus ovlivnit úsudek, volbu nebo chování lidí využitím znalostí o kognitivních omezeních, předsudcích, rutinách a zvycích v individuálním a sociálním rozhodování."
+      },
+      {
+        "title": "Right to disconnect / Právo na odpojení",
+        "description": "Odkazuje na právo pracovníka být schopen se odpojit od práce a zdržet se zapojení do pracovní digitální komunikace, jako jsou e-maily nebo jiné zprávy, mimo pracovní dobu."
+      },
+      {
+        "title": "Data removal rights / Právo na výmaz dat",
+        "description": "V obecném nařízení o ochraně osobních údajů (GDPR, 2018) jsou práva na odstranění dat označována jako 'právo na výmaz' nebo 'právo být zapomenut'. Tato práva umožňují jednotlivcům požádat o vymazání jejich dat."
+      },
+      {
+        "title": "Bias / Předpojatost (zkreslení)",
+        "description": "Systematická odchylka od skutečného stavu. Existují různé formy předpojatosti, jako je subjektivní předpojatost jednotlivců, předpojatost dat a algoritmů, předpojatost vývojářů a institucionalizované předpojatosti, které jsou zakořeněny v základním společenském kontextu."
+      },
+      {
+        "title": "Pre-bunking / Prevence dezinformací (pre-bunking)",
+        "description": "Soubor strategií, které mohou jednotlivci použít k vybudování preventivní odolnosti proti dezinformacím tím, že řeší zdroje dezinformací na vyšší úrovni než jejich konkrétní dezinformační tvrzení."
+      },
+      {
+        "title": "Accessibility / Přístupnost",
+        "description": "Míra, do jaké mohou produkty, systémy, služby, prostředí a zařízení používat lidé s nejširší škálou potřeb, vlastností a schopností k dosažení stanovených cílů v daných kontextech použití (včetně přímého použití nebo použití podporovaného asistenčními technologiemi)."
+      },
+      {
+        "title": "\uD83D\uDC64 Profil",
+        "description": "Vaše vizitka na internetu – informace o vás na sociálních sítích nebo v různých službách. Je důležité chránit, jaké informace sdílíte."
+      },
+      {
+        "title": "Linked open data / Propojená otevřená data",
+        "description": "Volně přístupná a opakovaně použitelná data, která jsou ve formátu, který lze propojit s jinými daty."
+      },
+      {
+        "title": "Pseudonymisation / Pseudonymizace",
+        "description": "V obecném nařízení o ochraně osobních údajů (GDPR, 2018) se pseudonymizací rozumí zpracování osobních údajů takovým způsobem, že údaje již nemohou být přiřazeny konkrétnímu subjektu údajů bez použití dodatečných informací."
+      }
+    ]
+  },
+  {
+    "letter": "R",
+    "cards": [
+      {
+        "title": "Problem solving / Řešení problémů",
+        "description": "Zapojení se do kognitivních a metakognitivních procesů jednotlivě nebo s ostatními k dosažení úkolu, kde metoda řešení není okamžitě zřejmá."
+      },
+      {
+        "title": "\uD83D\uDD04 Restart",
+        "description": "Vypnutí a znovu zapnutí počítače nebo telefonu. Často vyřeší problémy – zkuste to nejdřív vypnout a zapnout."
+      },
+      {
+        "title": "Robot / Robot",
+        "description": "Stroj – zejména takový, který je programovatelný počítačem – schopný automaticky provádět složitou sérii akcí. Roboti mohou pracovat s různou mírou autonomie."
+      },
+      {
+        "title": "Robotics / Robotika",
+        "description": "Interdisciplinární studium a praxe návrhu, konstrukce, provozu a použití robotů, zahrnující aspekty informatiky a inženýrských disciplín."
+      }
+    ]
+  },
+  {
+    "letter": "S",
+    "cards": [
+      {
+        "title": "\uD83D\uDCE6 Segregace",
+        "description": "Oddělení nebo rozdělení. V mozku znamená, že různé části pracují samostatněji. Není to nic špatného – jen jiný způsob fungování."
+      },
+      {
+        "title": "\uD83D\uDC41️ Senzorický",
+        "description": "Týkající se smyslů – zrak, sluch, hmat. Senzorické změny u seniorů znamenají například zhoršení zraku."
+      },
+      {
+        "title": "\uD83D\uDDE3️ Siri",
+        "description": "Chytrá pomocnice v telefonech iPhone od Apple. Aktivujete ji slovy Hej Siri."
+      },
+      {
+        "title": "Complex task / Složitý úkol",
+        "description": "V DigComp 3.0 se termín 'složitý' používá v souvislosti s úrovněmi odbornosti a výsledky učení. V těchto kontextech je složitý úkol takový, který není dobře definován a skládá se z mnoha různých a vzájemně propojených částí, a proto je složitý a není snadné ho pochopit nebo dokončit."
+      },
+      {
+        "title": "\uD83D\uDCC2 Složka (adresář)",
+        "description": "Místo v počítači, kam ukládáte soubory. Jako šanon nebo krabice, do které třídíte dokumenty podle tématu."
+      },
+      {
+        "title": "\uD83D\uDCF1 SMS",
+        "description": "Krátká textová zpráva posílaná mezi telefony. Pozor na podvodné SMS s odkazy – neklikejte na ně!"
+      },
+      {
+        "title": "Social innovation / Sociální inovace",
+        "description": "Proces vývoje a nasazení účinných řešení náročných a často systémových sociálních a environmentálních problémů na podporu společenského pokroku."
+      },
+      {
+        "title": "Social engineering / Sociální inženýrství",
+        "description": "Čin manipulace nebo klamání jednotlivců, zejména pomocí psychologického přesvědčování, za účelem získání přístupu k systémům obsahujícím data, dokumenty a informace. Dva běžné přístupy jsou phishing (používá klamavé e-maily, webové stránky nebo zprávy k vylákání citlivých informací) a baiting (používá atraktivní reklamy nebo nabídky k nalákání uživatele ke kliknutí na odkaz obsahující malware)."
+      },
+      {
+        "title": "Social media / Sociální média",
+        "description": "Řada digitálních technologií, které usnadňují vytváření, sdílení a agregaci obsahu (jako jsou nápady, zájmy a další formy vyjádření) mezi virtuálními komunitami a sítěmi."
+      },
+      {
+        "title": "Software / Software",
+        "description": "Počítačové programy, které instruují provádění počítače. Software lze kategorizovat na operační systémy (které spravují hardwarové zdroje a poskytují služby pro aplikace) a aplikační software (který provádí specifické úkoly pro uživatele)."
+      },
+      {
+        "title": "\uD83D\uDCC4 Soubor",
+        "description": "Dokument, fotka, video nebo jiná věc uložená v počítači. Má název a příponu (např. fotka.jpg, dopis.docx)."
+      },
+      {
+        "title": "Privacy / Soukromí",
+        "description": "V kontextu legislativy jako je obecné nařízení o ochraně osobních údajů (GDPR, 2018) se soukromí dat vztahuje k posílení postavení uživatelů, aby mohli sami rozhodovat o tom, kdo může zpracovávat jejich data a za jakým účelem."
+      },
+      {
+        "title": "Human-AI collaboration / Spolupráce člověka a AI",
+        "description": "Proces jednoho nebo více lidí spolupracujících se systémem AI nebo systémy k dosažení lidmi definovaného cíle, založený na zdůvodnění, že lidé a systémy AI mají komplementární silné stránky."
+      },
+      {
+        "title": "Machine learning / Strojové učení",
+        "description": "Oblast umělé inteligence zabývající se vývojem a studiem statistických algoritmů, které se mohou učit z dat a zobecňovat na neviděná data, a tak provádět úkoly bez explicitních instrukcí."
+      },
+      {
+        "title": "AI system / Systém umělé inteligence",
+        "description": "Strojový systém navržený k provozu s různou mírou autonomie, který může vykazovat adaptivitu po nasazení a který pro explicitní nebo implicitní cíle odvozuje ze vstupu, který přijímá, jak generovat výstup, jako jsou předpovědi, obsah, doporučení nebo rozhodnutí, která mohou ovlivnit fyzické nebo virtuální prostředí."
+      }
+    ]
+  },
+  {
+    "letter": "T",
+    "cards": [
+      {
+        "title": "\uD83D\uDCF1 Tablet",
+        "description": "Zařízení mezi telefonem a počítačem – větší obrazovka než telefon, ale menší než notebook. Dobré pro čtení a prohlížení fotek."
+      },
+      {
+        "title": "Specialised purpose/task / Specializovaný účel/úkol",
+        "description": "V DigComp 3.0, zejména v souvislosti s úrovněmi odbornosti, kompetenčními výroky a výsledky učení, jsou zmínky o specializovaných účelech a úkolech. Specializovaný znamená související s konkrétní disciplínou, oborem nebo oblastí."
+      }
+    ]
+  },
+  {
+    "letter": "U",
+    "cards": [
+      {
+        "title": "Task / Úkol",
+        "description": "V DigComp 3.0 je úkol specifická činnost zahrnující použití digitálních technologií, která přispívá k cíli v jakémkoli kontextu – každodenním životě, práci nebo učení."
+      },
+      {
+        "title": "\uD83E\uDD16 Umělá inteligence (AI)",
+        "description": "Počítačový program, který umí přemýšlet a odpovídat na otázky. Příklady: Claude, ChatGPT, Siri, Google Asistent."
+      },
+      {
+        "title": "Universal Meaningful Connectivity (UMC) / Univerzální smysluplné připojení",
+        "description": "Možnost, aby každý mohl využívat bezpečný, obohacující, produktivní a cenově dostupný online zážitek, skládající se ze šesti vzájemně závislých dimenzí: kvalita připojení, dostupnost pro použití, cenová dostupnost, zařízení, dovednosti a bezpečnost."
+      },
+      {
+        "title": "Proficiency level / Úroveň odbornosti",
+        "description": "V DigComp 3.0 úrovně odbornosti popisují úroveň osvojení digitální kompetence jednotlivcem podle kognitivní náročnosti, složitosti úkolu a úrovně autonomie. DigComp 3.0 rozlišuje čtyři úrovně odbornosti (Základní, Střední, Pokročilá a Vysoce pokročilá)."
+      },
+      {
+        "title": "\uD83D\uDD0C USB",
+        "description": "Univerzální přípojka (zdířka) na počítači, kam se zapojuje flashka, tiskárna nebo nabíječka telefonu."
+      },
+      {
+        "title": "User experience (UX) / Uživatelská zkušenost",
+        "description": "Jak uživatel interaguje s produktem, systémem nebo službou a jak je zažívá. Zahrnuje vnímání užitečnosti, snadnosti použití a efektivity."
+      }
+    ]
+  },
+  {
+    "letter": "V",
+    "cards": [
+      {
+        "title": "Big data / Velká data",
+        "description": "Masivní a složité datové sady, které tradiční nástroje pro správu dat nemohou zpracovat. Velká data lze charakterizovat velkým objemem, vysokou rozmanitostí (často v nestrukturovaných nebo polo-strukturovaných formátech), vysokou rychlostí generování a zpracování a různou mírou kvality a spolehlivosti."
+      },
+      {
+        "title": "Multi-factor authentication / Vícefaktorová autentizace",
+        "description": "Digitální metoda ověřování, při které je uživateli udělen přístup k webové stránce nebo aplikaci pouze po úspěšném předložení dvou nebo více odlišných typů důkazů (nebo faktorů) autentizačnímu mechanismu."
+      },
+      {
+        "title": "\uD83D\uDCF9 Videohovor",
+        "description": "Telefonní hovor, při kterém se navzájem vidíte na obrazovce. Můžete ho uskutečnit přes WhatsApp, Skype nebo jiné aplikace."
+      },
+      {
+        "title": "Virtual assistant / Virtuální asistent",
+        "description": "Digitální technologie, která může provádět řadu úkolů nebo služeb pro uživatele na základě uživatelského vstupu, jako jsou příkazy nebo otázky, včetně verbálních. Interakce může být prostřednictvím textu, grafického rozhraní nebo hlasu."
+      },
+      {
+        "title": "Virtual reality (VR) / Virtuální realita",
+        "description": "Typicky označuje trojrozměrná, imerzivní, plně počítačově generovaná prostředí, ke kterým uživatelé přistupují například prostřednictvím headsetů pro virtuální realitu. Různé koncepty jako rozšířená realita (AR) a smíšená realita (MR) se používají k označení různých stupňů na kontinuu realita-virtualita."
+      },
+      {
+        "title": "\uD83D\uDD0D Vyhledávač",
+        "description": "Webová stránka, která vám pomůže najít informace na internetu. Nejznámější jsou Google a Seznam."
+      },
+      {
+        "title": "Computable and non-computable problems / Vypočitatelné a nevypočitatelné problémy",
+        "description": "Rozlišení mezi vypočitatelnými a nevypočitatelnými problémy souvisí s vypočitatelností, tj. schopností určit, zda konkrétní problém může být vyřešen počítačem. Pokud problém může být vyřešen počítačem, je vypočitatelný. Pokud nemůže, je nevypočitatelný."
+      },
+      {
+        "title": "Learning outcomes / Výsledky učení",
+        "description": "Prohlášení o tom, co jednotlivec zná, chápe a je schopen udělat po dokončení procesu učení, která jsou definována z hlediska znalostí, dovedností a postojů."
+      },
+      {
+        "title": "High-risk AI system / Vysoce rizikový systém AI",
+        "description": "Systém, který pravděpodobně negativně ovlivní zdraví, bezpečnost nebo základní práva. Vysoké riziko je v zákoně o AI umístěno mezi nepřijatelné riziko (zakázané) a omezené riziko (s určitými požadavky na transparentnost)."
+      },
+      {
+        "title": "De-bunking / Vyvracení (debunking)",
+        "description": "Proces odhalování nepřesností, nepravdivých informací nebo mýtů v různých teoriích, přesvědčeních nebo tvrzeních. Zahrnuje kritickou analýzu důkazů, vyvrácení mylných představ a odhalení pravdy nebo faktických informací o určitém tématu."
+      }
+    ]
+  },
+  {
+    "letter": "W",
+    "cards": [
+      {
+        "title": "\uD83D\uDC9A Wellbeing",
+        "description": "Anglické slovo pro pohodu nebo dobré zdraví. Digitální wellbeing znamená zdravé používání technologií – dělat přestávky, nečíst do noci."
+      },
+      {
+        "title": "\uD83D\uDCAC WhatsApp",
+        "description": "Oblíbená aplikace pro posílání zpráv a videohovory. Zdarma, jednoduchá na ovládání, skvělá pro kontakt s rodinou."
+      },
+      {
+        "title": "\uD83D\uDCF6 Wi-Fi",
+        "description": "Bezdrátové připojení k internetu. Doma máte router (krabičku), která vysílá Wi-Fi signál, a telefon nebo počítač se k němu připojí."
+      }
+    ]
+  },
+  {
+    "letter": "Z",
+    "cards": [
+      {
+        "title": "Customer experience (CX) / Zákaznická zkušenost",
+        "description": "Kognitivní, afektivní, senzorické a behaviorální reakce zákazníka během všech fází spotřebního procesu včetně před nákupem, spotřeby a po nákupu."
+      },
+      {
+        "title": "\uD83D\uDCBE Záloha (zálohování)",
+        "description": "Uložení kopie důležitých souborů na jiné místo (flashku, jiný počítač). Kdyby se vám něco stalo s počítačem, máte vše uložené jinde."
+      },
+      {
+        "title": "Data backup / Záloha dat",
+        "description": "Proces duplikování dat a jejich ukládání na samostatném místě pro zajištění dostupnosti v případě ztráty dat v důsledku poškození nebo havárie."
+      },
+      {
+        "title": "Responsible use of digital technologies / Zodpovědné používání digitálních technologií",
+        "description": "Vědomé, etické a efektivní používání digitálních technologií k maximalizaci jejich přínosů a minimalizaci jejich rizik."
+      },
+      {
+        "title": "Data processing / Zpracování dat",
+        "description": "Shromažďování a manipulace s digitálními daty za účelem vytvoření smysluplných informací."
+      }
+    ]
+  }
+]

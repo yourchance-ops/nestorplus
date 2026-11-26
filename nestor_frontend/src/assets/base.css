@@ -1,0 +1,323 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-size: 16px;
+
+  --color-background: var(--vt-c-nestor-white);
+  --color-background-soft: var(--vt-c-white-soft);
+  --color-background-mute: var(--vt-c-white-mute);
+
+  --color-border: var(--vt-c-divider-light-2);
+  --color-border-hover: var(--vt-c-divider-light-1);
+
+  --color-heading: var(--vt-c-text-light-1);
+  --color-text: var(--vt-c-text-light-1);
+
+  --section-gap: 160px;
+
+  --color-social: #54a106;
+  --color-finance: #d49900;
+  --color-health: #e64082;
+  --color-digital: #009abc;
+  --metal-gradient-stops: #8883 10%, #fff3 42%, #fff1 43%, #0001 45%, #0003 100%;
+  --metal-gradient-stops2: #fff4 0%, #0003 100%;
+  --metal-gradient-stops3: #fff2 0%, #fff5 25%, #aaa5 27%, #0005 100%;
+  --metal-gradient-45: linear-gradient(45deg, var(--metal-gradient-stops));
+  --metal-gradient-90: linear-gradient(90deg, var(--metal-gradient-stops2));
+  --metal-gradient-0: linear-gradient(182deg, var(--metal-gradient-stops3));
+  --metal-gradient-115: linear-gradient(115deg, var(--metal-gradient-stops));
+}
+/* color palette from <https://github.com/vuejs/theme> */
+
+:root {
+  --vt-c-white: #ffffff;
+  --vt-c-nestor-white: #fafbf9;
+  --vt-c-white-soft: #f8f8f8;
+  --vt-c-white-mute: #f2f2f2;
+
+  --vt-c-black: #181818;
+  --vt-c-black-soft: #222222;
+  --vt-c-black-mute: #282828;
+
+  --vt-c-indigo: #2c3e50;
+
+  --vt-c-divider-light-1: rgba(60, 60, 60, 0.29);
+  --vt-c-divider-light-2: rgba(60, 60, 60, 0.12);
+  --vt-c-divider-dark-1: rgba(84, 84, 84, 0.65);
+  --vt-c-divider-dark-2: rgba(84, 84, 84, 0.48);
+
+  --vt-c-text-light-1: var(--vt-c-indigo);
+  --vt-c-text-light-2: rgba(60, 60, 60, 0.66);
+  --vt-c-text-dark-1: var(--vt-c-white);
+  --vt-c-text-dark-2: rgba(235, 235, 235, 0.64);
+}
+/* semantic color variables for this project */
+
+/*@media (prefers-color-scheme: dark) {*/
+/*  :root {*/
+/*    --color-background: var(--vt-c-black);*/
+/*    --color-background-soft: var(--vt-c-black-soft);*/
+/*    --color-background-mute: var(--vt-c-black-mute);*/
+
+/*    --color-border: var(--vt-c-divider-dark-2);*/
+/*    --color-border-hover: var(--vt-c-divider-dark-1);*/
+
+/*    --color-heading: var(--vt-c-text-dark-1);*/
+/*    --color-text: var(--vt-c-text-dark-2);*/
+/*  }*/
+/*}*/
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  font-weight: normal;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--color-text);
+  background: var(--color-background);
+  transition:
+    color 0.5s,
+    background-color 0.5s;
+  line-height: 1.6;
+  font-family:
+    'Poppins',
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    'Fira Sans',
+    'Droid Sans',
+    'Helvetica Neue',
+    sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.gradient {
+  background: var(--color-social);
+  background: linear-gradient(115deg, #3335 31%, #fff5 42%, #8882 43%, #0002 59%);
+}
+
+.social-gradient {
+  background: var(--color-social) var(--metal-gradient-115);
+}
+.social-gradient-vertical {
+  background: var(--color-social) var(--metal-gradient-90);
+}
+
+.social-gradient-horizontal {
+  background: var(--color-social) var(--metal-gradient-0);
+}
+
+.health-gradient {
+  background: var(--color-health) var(--metal-gradient-115);
+}
+
+.health-gradient-vertical {
+  background: var(--color-health) var(--metal-gradient-90);
+}
+
+.health-gradient-horizontal {
+  background: var(--color-health) var(--metal-gradient-0);
+}
+
+.finance-gradient {
+  background: var(--color-finance) var(--metal-gradient-115);
+}
+
+.finance-gradient-vertical {
+  background: var(--color-finance) var(--metal-gradient-90);
+}
+
+.finance-gradient-horizontal {
+  background: var(--color-finance) var(--metal-gradient-0);
+}
+
+.digital-gradient {
+  background: var(--color-digital) var(--metal-gradient-115);
+}
+
+.digital-gradient-vertical {
+  background: var(--color-digital) var(--metal-gradient-90);
+}
+
+.digital-gradient-horizontal {
+  background: var(--color-digital) var(--metal-gradient-0);
+}
+
+.bg-size-big {
+  background-size: 200% 100%;
+  background-position: 0 0;
+}
+
+.markdown h1 {
+  @apply text-2xl font-bold;
+}
+
+.markdown h2 {
+  @apply text-xl font-semibold;
+}
+
+.markdown h3 {
+  @apply text-lg font-medium;
+}
+
+.markdown h4 {
+  @apply text-base font-medium;
+}
+
+.markdown h5 {
+  @apply text-sm font-semibold;
+}
+
+.markdown h6 {
+  @apply text-xs font-semibold;
+}
+
+.markdown a {
+  @apply cursor-pointer text-primary-400 hover:underline hover:text-green-700 transition;
+}
+
+.markdown img {
+  @apply max-w-full rounded-lg mx-auto;
+}
+
+.markdown ul {
+  @apply list-disc pl-5 mb-4 ml-4;
+}
+
+.markdown ol {
+  @apply list-decimal pl-10 mb-4;
+}
+
+.markdown li {
+  @apply mb-2;
+}
+
+.markdown blockquote {
+  @apply border-l-4 border-gray-300 pl-4 italic text-gray-600 mb-4;
+}
+
+.markdown code {
+  @apply bg-gray-100 text-red-500 px-1 rounded;
+}
+
+.markdown pre {
+  @apply bg-gray-900 text-gray-100 p-4 rounded overflow-auto;
+}
+
+.markdown hr {
+  @apply border-t border-gray-300 my-4;
+}
+
+.markdown p {
+  @apply text-gray-700 m-2;
+}
+
+.markdown table {
+  @apply w-full border-collapse border border-gray-300 mb-4;
+}
+
+.markdown thead {
+  @apply bg-gray-100;
+}
+
+.markdown th,
+.markdown td {
+  @apply border border-gray-300 px-4 py-2 text-left;
+}
+
+.markdown th {
+  @apply font-semibold;
+}
+
+.markdown tbody tr:nth-child(even) {
+  @apply bg-gray-50;
+}
+
+/* Adjust spacing for headings based on context */
+.markdown h1,
+.markdown h2,
+.markdown h3,
+.markdown h4,
+.markdown h5,
+.markdown h6 {
+  @apply mb-4;
+}
+
+.markdown h1:only-child,
+.markdown h2:only-child,
+.markdown h3:only-child,
+.markdown h4:only-child,
+.markdown h5:only-child,
+.markdown h6:only-child {
+  @apply mt-4 mb-4;
+}
+
+.markdown h1 + h2,
+.markdown h2 + h3,
+.markdown h3 + h4,
+.markdown h4 + h5,
+.markdown h5 + h6 {
+  @apply mt-2;
+}
+
+.markdown *:not(h1):not(h2):not(h3):not(h4):not(h5):not(h6) + h2,
+.markdown *:not(h1):not(h2):not(h3):not(h4):not(h5):not(h6) + h3,
+.markdown *:not(h1):not(h2):not(h3):not(h4):not(h5):not(h6) + h4,
+.markdown *:not(h1):not(h2):not(h3):not(h4):not(h5):not(h6) + h5,
+.markdown *:not(h1):not(h2):not(h3):not(h4):not(h5):not(h6) + h6 {
+  @apply mt-8;
+}
+
+/* Nested unordered lists */
+.markdown ul ul {
+  @apply pl-6 mb-2;
+  list-style-type: circle !important;
+}
+/* Nested unordered lists */
+.markdown ul ul ul {
+  @apply pl-6 mb-2;
+  list-style-type: square !important;
+}
+
+/* Nested ordered lists */
+.markdown ol ol {
+  @apply pl-12 mb-2;
+  list-style-type: lower-latin !important;
+}
+
+/* Nested list items */
+.markdown ul li ul li,
+.markdown ol li ol li {
+  @apply mb-1;
+}
+
+.bevel {
+  --tw-shadow: 0px 0px 0px 0px rgb(0 0 0 / 0);
+  box-shadow:
+    var(--tw-shadow),
+    inset 0.05em 0.05em 0.05em 0 rgba(256, 256, 256, 0.5),
+    inset -0.05em -0.05em 0.05em 0 rgba(0, 0, 0, 0.5);
+}
+.bevel.hover\:shadow:hover {
+  --tw-shadow: -5px 5px 10px 5px rgb(0 0 0 / 0.2);
+  box-shadow:
+    var(--tw-shadow),
+    inset 0.05em 0.05em 0.05em 0 rgba(256, 256, 256, 0.5),
+    inset -0.05em -0.05em 0.05em 0 rgba(0, 0, 0, 0.5);
+}
+.reverse-bevel {
+  box-shadow: inset 0.1em 0.1em 0.1em 0 rgba(0, 0, 0, 0.5);
+}

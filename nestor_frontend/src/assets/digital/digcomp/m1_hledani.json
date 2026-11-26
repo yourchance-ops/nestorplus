@@ -1,0 +1,400 @@
+{
+ "id": "m1",
+ "poradi": "1",
+ "nazev": "Jak hledat a hodnotit informace",
+ "podnazev": "Internet je jako obrovská knihovna, kde najdete informace o všem možném",
+ "rada": "NESTOR+ Digitální jistota",
+ "digcomp": "DigComp 3.0 · oblast 1 · kompetence 1.1, 1.2, 1.3",
+ "web": "https://nestorplus.cz/digitalni/digcomp/hledani",
+ "uvod": [
+  "Kdysi jsme za informacemi chodili do knihovny, do novinového stánku nebo jsme se zeptali souseda. Dnes máme knihovnu přímo v telefonu nebo v počítači. Je obrovská, otevřená ve dne i v noci a nic nestojí.",
+  "V takové knihovně ale nestojí u každé knihy zkušený knihovník. Vedle poctivých knih tu leží i letáky, reklamy a výmysly. V tomto kurzu se naučíte dvě věci: jak v knihovně rychle najít, co potřebujete, a jak poznat, čemu můžete věřit."
+ ],
+ "citat": {
+  "text": "Sapere aude – měj odvahu používat vlastní rozum.",
+  "autor": "Immanuel Kant, 1784"
+ },
+ "cile": [
+  "najdu na internetu to, co potřebuji",
+  "poznám reklamu mezi výsledky hledání",
+  "než zprávě uvěřím, položím si pět otázek",
+  "vím, kde hledat ověřené informace",
+  "umím si užitečnou stránku uložit"
+ ],
+ "lekce": [
+  {
+   "id": "l1",
+   "nazev": "Vyhledávač – váš knihovník",
+   "ikona": "🔎",
+   "text": [
+    "Vyhledávač je stránka, která za vás prohledá celý internet. V Česku se nejčastěji používají Seznam (www.seznam.cz) a Google (www.google.cz).",
+    "Do políčka pro hledání napíšete, co vás zajímá, a stisknete klávesu Enter nebo tlačítko s lupou. Vyhledávač vám nabídne seznam stránek, kde se o tom píše.",
+    "Nejlépe funguje krátké a přesné zadání: CO hledáte + KDE + KDY. Například: „lékárna Písek sobota“. Zdvořilostní slova jako „dobrý den“ nebo „prosím“ vyhledávač nepotřebuje."
+   ],
+   "tip": "Nenašli jste, co jste chtěli? Nic se neděje. Zkuste jiné slovo – místo „doktor“ napište „lékař“, místo „vlak“ napište „jízdní řád“.",
+   "cviceni": {
+    "typ": "volba",
+    "zadani": "Chcete zjistit, jestli má lékárna v Písku otevřeno v sobotu. Co napíšete do vyhledávače?",
+    "moznosti": [
+     {
+      "text": "lékárna",
+      "spravne": false,
+      "vysvetleni": "Najdete tisíce lékáren po celé republice. Chybí KDE a KDY."
+     },
+     {
+      "text": "lékárna Písek sobota",
+      "spravne": true,
+      "vysvetleni": "Výborně. Máte tu CO, KDE i KDY. Vyhledávač vám ukáže přesně to, co potřebujete."
+     },
+     {
+      "text": "Dobrý den, prosím vás, kdy je otevřeno?",
+      "spravne": false,
+      "vysvetleni": "Vyhledávač neví, kterou lékárnu myslíte. Zdvořilost tu nepomůže, pomůže přesnost."
+     }
+    ]
+   }
+  },
+  {
+   "id": "l2",
+   "nazev": "Co vám vyhledávač ukáže",
+   "ikona": "📋",
+   "text": [
+    "Po hledání uvidíte seznam výsledků. Každý výsledek má modrý nadpis, pod ním adresu stránky a pár řádků textu.",
+    "Pozor na první řádky! Nahoře často bývají reklamy. Firmy za ně platí, aby byly vidět. Poznáte je podle malého slova „Reklama“, „Sponzorováno“ nebo „Sponzorovaný odkaz“.",
+    "Dívejte se i na adresu stránky. Úřady mají adresu končící na .gov.cz nebo .cz od známé instituce. Když adresa vypadá podivně, například „lekarna-sleva-dnes123.xyz“, buďte opatrní."
+   ],
+   "tip": "Reklama nemusí být podvod. Jen je dobré vědět, že vám ji někdo zaplatil ukázat – a že to nemusí být nejlepší nabídka.",
+   "cviceni": {
+    "typ": "volba",
+    "zadani": "Hledáte informace o důchodu. Který výsledek je placená reklama?",
+    "moznosti": [
+     {
+      "text": "Česká správa sociálního zabezpečení · www.cssz.cz · Informace o starobním důchodu",
+      "spravne": false,
+      "vysvetleni": "Tohle je oficiální stránka úřadu, který důchody vyplácí. Je to spolehlivý zdroj."
+     },
+     {
+      "text": "Sponzorováno · www.duchod-hned.xyz · Zvyšte si důchod o 5 000 Kč ještě dnes!",
+      "spravne": true,
+      "vysvetleni": "Správně. Prozradí ji slovo „Sponzorováno“, podivná adresa a lákavý slib. Takovému slibu nevěřte."
+     },
+     {
+      "text": "Portál veřejné správy · portal.gov.cz · Starobní důchod – životní situace",
+      "spravne": false,
+      "vysvetleni": "Tohle je státní portál. Adresa končí na .gov.cz, takže mu můžete důvěřovat."
+     }
+    ]
+   }
+  },
+  {
+   "id": "l3",
+   "nazev": "Pět otázek, než uvěříte",
+   "ikona": "✋",
+   "text": [
+    "Na internetu může psát kdokoli – lékař i podvodník, novinář i člověk, který si jen něco myslí. Než zprávě uvěříte nebo ji pošlete dál, spočítejte si to na prstech jedné ruky.",
+    "Každý prst je jedna otázka. Když na většinu otázek nenajdete odpověď, zprávu raději neposílejte dál."
+   ],
+   "tip": "Pět prstů máte vždycky u sebe. Stačí si na ně vzpomenout, než kliknete na „Sdílet“.",
+   "cviceni": {
+    "typ": "karty",
+    "zadani": "Klepněte na každý prst a přečtěte si otázku.",
+    "karty": [
+     {
+      "predni": "Palec",
+      "zadni": "KDO to napsal? Je pod textem jméno autora nebo název známé instituce?"
+     },
+     {
+      "predni": "Ukazováček",
+      "zadni": "KDY to vyšlo? Není to stará zpráva, která už neplatí?"
+     },
+     {
+      "predni": "Prostředníček",
+      "zadni": "PROČ to vzniklo? Chce mě to informovat, nebo mi něco prodat či mě vyděsit?"
+     },
+     {
+      "predni": "Prsteníček",
+      "zadni": "ODKUD to autor ví? Uvádí, z čeho čerpá – studii, úřad, odborníka?"
+     },
+     {
+      "predni": "Malíček",
+      "zadni": "PÍŠE se to i JINDE? Najdete stejnou zprávu u jiného, známého zdroje?"
+     }
+    ],
+    "nadpis": "✋ Pět prstů",
+    "dalsi": "Další prst →",
+    "zpet": "← Zpět na prsty",
+    "konec": "Mám všech pět, další lekce →",
+    "tisk_pokyn": "Ukažte si na každý prst a řekněte otázku nahlas.",
+    "tisk_ukol": "Zkuste otázky říct zpaměti. Kterou si pamatujete nejhůř? Napište ji sem:",
+    "ikona": "✋"
+   }
+  },
+  {
+   "id": "l4",
+   "nazev": "Poplašné zprávy a zázraky",
+   "ikona": "⚠️",
+   "text": [
+    "Některé zprávy jsou napsané tak, aby vás rozrušily. Když se člověk lekne nebo rozzlobí, přestane přemýšlet a rychle zprávu pošle dál. Přesně o to autorům jde.",
+    "Takovou zprávu prozradí: VELKÁ PÍSMENA a spousta vykřičníků, věty jako „lékaři to tají“ nebo „sdílejte, než to smažou“, zázračné léky a nečekané výhry, žádný autor a žádný zdroj.",
+    "Takové zprávy často chodí jako řetězové e-maily nebo zprávy od známých. Ani to, že vám zprávu poslal kamarád, neznamená, že je pravdivá – možná se nechal sám nachytat."
+   ],
+   "tip": "Ověřit zprávu můžete na stránkách, které se tomu věnují: www.manipulatori.cz nebo www.demagog.cz. Stačí do vyhledávače napsat pár slov ze zprávy a slovo „hoax“.",
+   "cviceni": {
+    "typ": "trideni",
+    "zadani": "U každého titulku rozhodněte: můžu věřit, nebo to musím ověřit?",
+    "volby": [
+     "Můžu věřit",
+     "Musím ověřit"
+    ],
+    "polozky": [
+     {
+      "text": "ŠOK!!! Lékaři tají tento levný lék, který vyléčí klouby za tři dny! Sdílejte, než to smažou!",
+      "spravne": 1,
+      "vysvetleni": "Velká písmena, vykřičníky, zázračný lék a výzva ke sdílení. To jsou všechny znaky poplašné zprávy."
+     },
+     {
+      "text": "Ministerstvo zdravotnictví: v pondělí začíná očkování proti chřipce, objednat se můžete u praktického lékaře. (mzd.gov.cz)",
+      "spravne": 0,
+      "vysvetleni": "Je tu jasný zdroj – oficiální stránka ministerstva. Klidný tón, žádné sliby. Tomu můžete věřit."
+     },
+     {
+      "text": "Od příštího měsíce vám seberou důchod, pokud nevyplníte tento formulář! Pošlete to všem známým!",
+      "spravne": 1,
+      "vysvetleni": "Strašení, naléhání a žádný úřad pod zprávou. Úřady takhle nekomunikují. Informace o důchodech najdete na www.cssz.cz."
+     },
+     {
+      "text": "Jízdní řád vlaků se mění od prosince. Nové časy najdete na www.cd.cz.",
+      "spravne": 0,
+      "vysvetleni": "Věcná informace s odkazem na oficiální stránku dopravce. Můžete si ji tam snadno ověřit."
+     }
+    ],
+    "ikony": [
+     "👍",
+     "🔍"
+    ],
+    "nadpis": "✎ Věřit, nebo ověřit?",
+    "spatne": "Zamyslete se znovu nad tím, kdo zprávu napsal a jestli vás nechce postrašit."
+   }
+  },
+  {
+   "id": "l5",
+   "nazev": "Kde hledat ověřené informace",
+   "ikona": "🏛️",
+   "text": [
+    "Nemusíte pokaždé hledat od nuly. Pro důležité věci existují spolehlivé stránky, které spravují úřady a odborníci. Stačí si je pamatovat nebo uložit.",
+    "A co umělá inteligence, třeba ChatGPT? Umí odpovídat jako člověk, ale někdy se splete nebo si odpověď vymyslí – a zní přitom velmi jistě. U důležitých věcí (zdraví, peníze, úřady) si její odpověď vždy ověřte na stránkách z tohoto seznamu. Více se dozvíte v kurzu „Umělá inteligence – váš pomocník“."
+   ],
+   "zdroje": [
+    {
+     "oblast": "Úřady a životní situace",
+     "nazev": "Portál veřejné správy",
+     "adresa": "https://portal.gov.cz"
+    },
+    {
+     "oblast": "Zdraví a nemoci",
+     "nazev": "Národní zdravotnický informační portál",
+     "adresa": "https://www.nzip.cz"
+    },
+    {
+     "oblast": "Důchody",
+     "nazev": "Česká správa sociálního zabezpečení",
+     "adresa": "https://www.cssz.cz"
+    },
+    {
+     "oblast": "Počasí a výstrahy",
+     "nazev": "Český hydrometeorologický ústav",
+     "adresa": "https://www.chmi.cz"
+    },
+    {
+     "oblast": "Vlaky a autobusy",
+     "nazev": "Jízdní řády IDOS",
+     "adresa": "https://idos.cz"
+    },
+    {
+     "oblast": "Ověření zprávy",
+     "nazev": "Manipulátoři.cz",
+     "adresa": "https://manipulatori.cz"
+    },
+    {
+     "oblast": "Ověření výroků",
+     "nazev": "Demagog.cz",
+     "adresa": "https://demagog.cz"
+    }
+   ],
+   "tip": "Spolehlivý zdroj poznáte i podle toho, že nespěchá. Nestraší vás, nic po vás nechce a uvádí, kdo za ním stojí.",
+   "cviceni": {
+    "typ": "volba",
+    "zadani": "Chcete se dozvědět, jak se chránit před chřipkou. Kde začnete?",
+    "moznosti": [
+     {
+      "text": "Na Národním zdravotnickém informačním portálu (nzip.cz)",
+      "spravne": true,
+      "vysvetleni": "Správně. Portál spravuje Ministerstvo zdravotnictví a texty kontrolují lékaři."
+     },
+     {
+      "text": "V řetězovém e-mailu, který mi poslala známá",
+      "spravne": false,
+      "vysvetleni": "Řetězové e-maily často šíří nepravdy. Známá to myslela dobře, ale zdroj neuvádí."
+     },
+     {
+      "text": "V reklamě na doplněk stravy",
+      "spravne": false,
+      "vysvetleni": "Reklama chce hlavně prodat. O zdraví se raději poraďte s lékařem nebo s ověřeným portálem."
+     }
+    ]
+   }
+  },
+  {
+   "id": "l6",
+   "nazev": "Jak si informaci uložit",
+   "ikona": "⭐",
+   "text": [
+    "Našli jste užitečnou stránku? Nemusíte ji příště hledat znovu. Máte tři jednoduché možnosti.",
+    "Záložka: v prohlížeči klepněte na hvězdičku vedle adresy stránky. Stránka se uloží mezi oblíbené a najdete ji v nabídce Záložky.",
+    "Snímek obrazovky: vyfotí to, co právě vidíte na displeji. Na většině telefonů stačí současně stisknout tlačítko zapnutí a tlačítko pro ztišení. Snímek najdete v Galerii nebo ve Fotkách.",
+    "Poslat si to: odkaz na stránku si můžete poslat e-mailem nebo zprávou sami sobě či někomu z rodiny."
+   ],
+   "tip": "Snímek obrazovky se hodí třeba na jízdní řád nebo na adresu ordinace – uvidíte ho, i když zrovna nebudete mít internet.",
+   "cviceni": {
+    "typ": "volba",
+    "zadani": "Našli jste jízdní řád autobusu, který budete potřebovat zítra na zastávce. Co uděláte?",
+    "moznosti": [
+     {
+      "text": "Udělám si snímek obrazovky",
+      "spravne": true,
+      "vysvetleni": "Výborně. Na zastávce ho otevřete ve Fotkách, i kdyby nefungoval internet."
+     },
+     {
+      "text": "Zítra to najdu znovu",
+      "spravne": false,
+      "vysvetleni": "Jde to, ale na zastávce může být slabý signál a hledání zabere čas. Snímek je jistější."
+     },
+     {
+      "text": "Zavřu prohlížeč a budu doufat, že si to zapamatuji",
+      "spravne": false,
+      "vysvetleni": "Paměť nás někdy zradí. Uložení zabere jen chvilku."
+     }
+    ]
+   }
+  }
+ ],
+ "kviz": [
+  {
+   "otazka": "Co napíšete do vyhledávače, když hledáte otevírací dobu pošty v Táboře?",
+   "moznosti": [
+    "Dobrý den, kdy je otevřeno?",
+    "pošta Tábor otevírací doba",
+    "pošta"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Přesné zadání: CO + KDE + co chcete vědět."
+  },
+  {
+   "otazka": "Podle čeho mezi výsledky hledání poznáte reklamu?",
+   "moznosti": [
+    "Je vždy na konci stránky",
+    "Má u sebe slovo „Reklama“ nebo „Sponzorováno“",
+    "Má modrý nadpis"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Reklamy bývají nahoře a vyhledávač je označuje malým slovem."
+  },
+  {
+   "otazka": "Přišel vám e-mail: „Sdílejte, než to smažou! Lékaři tají zázračný lék!“ Co uděláte?",
+   "moznosti": [
+    "Hned ho pošlu všem známým",
+    "Zprávu neposílám dál a případně ji ověřím",
+    "Koupím si ten lék"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Naléhání a zázraky jsou typické znaky poplašné zprávy."
+  },
+  {
+   "otazka": "Kterou otázku si NEMUSÍTE klást, když hodnotíte zprávu?",
+   "moznosti": [
+    "Kdo to napsal?",
+    "Kolik lidí to už sdílelo?",
+    "Píše se to i jinde?"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Počet sdílení nic neříká o pravdě. Nepravdy se šíří často rychleji než pravda."
+  },
+  {
+   "otazka": "Kde najdete ověřené informace o zdraví?",
+   "moznosti": [
+    "www.nzip.cz",
+    "V diskusi pod článkem",
+    "V reklamě"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Národní zdravotnický informační portál spravuje Ministerstvo zdravotnictví."
+  },
+  {
+   "otazka": "Umělá inteligence vám odpověděla na otázku o lécích. Co uděláte?",
+   "moznosti": [
+    "Odpovědi slepě věřím, zní přece jistě",
+    "Ověřím ji u lékaře, lékárníka nebo na nzip.cz",
+    "Odpověď pošlu sousedce"
+   ],
+   "spravne": 1,
+   "vysvetleni": "AI se může splést. U zdraví a peněz si vždy ověřte odpověď u odborníka."
+  },
+  {
+   "otazka": "Jak si nejrychleji uložíte to, co vidíte na displeji telefonu?",
+   "moznosti": [
+    "Snímkem obrazovky",
+    "Opíšu si to do sešitu",
+    "Nijak to nejde"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Většinou stačí současně stisknout zapnutí a ztišení."
+  }
+ ],
+ "sebehodnoceni": [
+  "Najdu na internetu, co potřebuji.",
+  "Poznám reklamu mezi výsledky hledání.",
+  "Než zprávě uvěřím, položím si pět otázek.",
+  "Vím, kde najít ověřené informace.",
+  "Umím si stránku uložit."
+ ],
+ "urovne": [
+  "Začínám",
+  "S pomocí zvládnu",
+  "Zvládnu sám/sama",
+  "Pomáhám ostatním"
+ ],
+ "tahak": [
+  "Hledám krátce a přesně: CO + KDE + KDY.",
+  "Nahoře bývá reklama – hledám slovo „Sponzorováno“.",
+  "Pět prstů: KDO? KDY? PROČ? ODKUD? JINDE?",
+  "VELKÁ PÍSMENA, vykřičníky a „sdílejte“ = pozor.",
+  "Zdraví: nzip.cz · Úřady: portal.gov.cz · Důchody: cssz.cz",
+  "Užitečnou stránku si uložím hvězdičkou nebo snímkem obrazovky.",
+  "V nouzi volám 112 – tísňové volání."
+ ],
+ "kontakty": [
+  {
+   "nazev": "Tísňové volání (IZS)",
+   "hodnota": "112"
+  },
+  {
+   "nazev": "Linka NESTOR+",
+   "hodnota": "607 209 505"
+  },
+  {
+   "nazev": "Policie ČR – podvody",
+   "hodnota": "158"
+  }
+ ],
+ "dalsi": {
+  "nazev": "Jak komunikovat a nakupovat",
+  "popis": "Díky internetu můžete zůstat v kontaktu s rodinou a přáteli, vyřizovat věci na úřadech, v bance a nakupovat – vše z pohodlí domova."
+ },
+ "seb_lekce": [
+  0,
+  1,
+  2,
+  4,
+  5
+ ]
+}

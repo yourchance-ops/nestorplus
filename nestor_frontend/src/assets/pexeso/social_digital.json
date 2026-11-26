@@ -1,0 +1,482 @@
+[
+  {
+    "letter": "A",
+    "question": "Co nám pomáhá být v bezpečí jak mezi lidmi, tak při používání počítače?",
+    "answers": [
+      "Raději být sám a nikomu nevěřit",
+      "Pravidelně se zapojovat a vše aktuální",
+      "Pouze se dívat, ale nic nedělat"
+    ],
+    "correctAnswer": 1,
+    "tile1": {
+      "key": "Aktivní spolupráce",
+      "text": "Pomáhat si navzájem a být součástí dění. Přináší radost ze společných chvil a pocit, že jsme potřební.",
+      "category": "socialni"
+    },
+    "tile2": {
+      "key": "Aktualizace zařízení",
+      "text": "Pravidelné aktualizace chrání telefon i počítač před viry. Zařízení pak funguje lépe a jsme v bezpečí.",
+      "category": "digitalni"
+    }
+  },
+  {
+    "letter": "B",
+    "question": "Na čem stojí dobré vztahy i bezpečné používání internetu?",
+    "answers": [
+      "Sdílet hesla se všemi známými",
+      "Důvěřovat jen ověřeným lidem a zdrojům",
+      "Nebát se vůbec ničeho"
+    ],
+    "correctAnswer": 1,
+    "tile1": {
+      "key": "Budování důvěry",
+      "text": "Důvěra vzniká, když jednáme otevřeně a slušně. Přináší pocit jistoty a vzájemné úcty.",
+      "category": "socialni"
+    },
+    "tile2": {
+      "key": "Blokace podvodníků",
+      "text": "Ochrana před podvodnými zprávami a hovory chrání naše peníze i osobní údaje. Blokujte podezřelá čísla.",
+      "category": "digitalni"
+    }
+  },
+  {
+    "letter": "C",
+    "question": "Co získáme, když se učíme ovládat emoce i počítač?",
+    "answers": [
+      "Jen papírové potvrzení",
+      "Větší jistotu a radost z nových dovedností",
+      "Strach ze selhání"
+    ],
+    "correctAnswer": 1,
+    "tile1": {
+      "key": "Cvičení v sebeovládání",
+      "text": "Ovládat své emoce pomáhá udržet dobré vztahy. Přináší klid a pohodu v každodenním životě.",
+      "category": "socialni"
+    },
+    "tile2": {
+      "key": "Kurzy ICT",
+      "text": "Učit se práci s počítačem a mobilem udržuje mysl svěží. Kurzy pomáhají překonat strach z techniky.",
+      "category": "digitalni"
+    }
+  },
+  {
+    "letter": "D",
+    "question": "Jak se chráníme v rodině i na internetu?",
+    "answers": [
+      "Další vrstvou ochrany - rozhovor i druhé heslo",
+      "Vše to jen komplikuje",
+      "Úplně novým životem"
+    ],
+    "correctAnswer": 0,
+    "tile1": {
+      "key": "Dialog s rodinou",
+      "text": "Otevřený rozhovor posiluje důvěru. Sdílení radostí i starostí přináší podporu a vzájemné pochopení.",
+      "category": "socialni"
+    },
+    "tile2": {
+      "key": "Dvoufaktorové ověření",
+      "text": "Kromě hesla potřebujeme ještě kód ze zprávy nebo z aplikace. To chrání naše účty mnohem lépe.",
+      "category": "digitalni"
+    }
+  },
+  {
+    "letter": "E",
+    "question": "Co nám pomáhá držet mysl svěží?",
+    "answers": [
+      "Jen pasivně sledovat televizi",
+      "Učit se novému a předávat své zkušenosti dál",
+      "Nechat vše na mladších"
+    ],
+    "correctAnswer": 1,
+    "tile1": {
+      "key": "Efektivní sdílení poznatků",
+      "text": "Učit se novému a předávat své zkušenosti dál je cenné. Obohacuje rodinu i přátele a udržuje mysl čilou.",
+      "category": "socialni"
+    },
+    "tile2": {
+      "key": "E-learning zdarma",
+      "text": "Vzdělávání přes internet nabízí učení z pohodlí domova. Bezplatné kurzy jsou dostupné pro všechny věky.",
+      "category": "digitalni"
+    }
+  },
+  {
+    "letter": "F",
+    "question": "Jak se ubránit podvodníkům v životě i na internetu?",
+    "answers": [
+      "Hned souhlasit s každou nabídkou",
+      "Vše si ověřit a podezřelé zprávy vyřadit",
+      "Raději nevěřit nikomu a ničemu"
+    ],
+    "correctAnswer": 1,
+    "tile1": {
+      "key": "Fakta proti nátlaku",
+      "text": "Nebrat smlouvy pod tlakem a ověřovat si informace chrání peníze i klid. Vždy si vyžádejte čas na rozmyšlenou.",
+      "category": "socialni"
+    },
+    "tile2": {
+      "key": "Filtrace spamů",
+      "text": "Rozpoznat nevyžádané zprávy chrání před podvody. Když poznáme spam, neztratíme peníze ani osobní údaje.",
+      "category": "digitalni"
+    }
+  },
+  {
+    "letter": "G",
+    "question": "Co je důležité, když se učíme jeden od druhého?",
+    "answers": [
+      "Každý si jde svou cestou",
+      "Vyměňujeme si zkušenosti - mladí i starší",
+      "Jen mladí učí starší"
+    ],
+    "correctAnswer": 1,
+    "tile1": {
+      "key": "Generační spolupráce",
+      "text": "Mladší učí starší nové věci, starší předávají životní zkušenosti. Vzájemné učení obohacuje obě strany.",
+      "category": "socialni"
+    },
+    "tile2": {
+      "key": "Generační výuka ICT",
+      "text": "Mladí nás naučí práci s technikou, my je můžeme naučit opatrnosti. Společně se dostaneme dál.",
+      "category": "digitalni"
+    }
+  },
+  {
+    "letter": "H",
+    "question": "Jak chráníme své osobní údaje?",
+    "answers": [
+      "Všechno sdílíme veřejně",
+      "Hlídáme si, co o sobě říkáme",
+      "Raději nic nevyhledáváme"
+    ],
+    "correctAnswer": 1,
+    "tile1": {
+      "key": "Hledáme zdroje bezpečí",
+      "text": "Ochrana osobních údajů znamená bezpečí i klid. Vězte, kde hledat ověřené zdroje a komu důvěřovat.",
+      "category": "socialni"
+    },
+    "tile2": {
+      "key": "Historie prohlížení",
+      "text": "Historie ukazuje, co jsme hledali a kde jsme nakupovali. Pravidelné mazání chrání naše soukromí.",
+      "category": "digitalni"
+    }
+  },
+  {
+    "letter": "CH",
+    "question": "Co nám dodává klid a jistotu?",
+    "answers": [
+      "Ochrana před nebezpečím a pochopení souvislostí",
+      "Složité odborné výrazy",
+      "Jen čtení návodů"
+    ],
+    "correctAnswer": 0,
+    "tile1": {
+      "key": "Chápání souvislostí",
+      "text": "Když rozumíme dění kolem sebe, lépe se rozhodujeme. Bezpečné prostředí podporuje zdraví i pohodu.",
+      "category": "socialni"
+    },
+    "tile2": {
+      "key": "Chytrý antivirus",
+      "text": "Program chrání počítač a telefon před viry a útoky. Umožňuje klidné používání internetu bez obav.",
+      "category": "digitalni"
+    }
+  },
+  {
+    "letter": "I",
+    "question": "Co potřebujeme, abychom se mohli dobře rozhodovat?",
+    "answers": [
+      "Čekat, až rozhodnou ostatní",
+      "Ověřené informace a aktivní přístup",
+      "Spoléhat jen na rady známých"
+    ],
+    "correctAnswer": 1,
+    "tile1": {
+      "key": "Iniciativa ve společenství",
+      "text": "Nabízet nápady a pomoc místo jen sledování. Správné informace pomáhají lépe se rozhodovat.",
+      "category": "socialni"
+    },
+    "tile2": {
+      "key": "Informační zdroje",
+      "text": "Najít důvěryhodné informace na internetu je důležité. Ověřené zdroje pomáhají v každodenním životě.",
+      "category": "digitalni"
+    }
+  },
+  {
+    "letter": "J",
+    "question": "Co nám dává pocit bezpečí?",
+    "answers": [
+      "Jednoduchá hesla, která si pamatujeme",
+      "Silná ochrana a podpora blízkých",
+      "Být úplně nezávislý"
+    ],
+    "correctAnswer": 1,
+    "tile1": {
+      "key": "Jistota komunitní podpory",
+      "text": "Vědět, že nejsme sami, přináší klid. Pomoc sousedů a přátel pomáhá zvládat starosti i nečekané situace.",
+      "category": "socialni"
+    },
+    "tile2": {
+      "key": "Jednoduchá hesla NE",
+      "text": "Silné heslo chrání všechny účty. Jednoduchá hesla typu 123456 se prolomí okamžitě.",
+      "category": "digitalni"
+    }
+  },
+  {
+    "letter": "K",
+    "question": "Co nám pomáhá, když se učíme něco nového?",
+    "answers": [
+      "Učit se jen sám doma",
+      "Učit se společně a radit si navzájem",
+      "Soutěžit, kdo je lepší"
+    ],
+    "correctAnswer": 1,
+    "tile1": {
+      "key": "Kolegiální spolupráce",
+      "text": "Vzájemná pomoc a sdílení zkušeností posiluje vztahy. Přináší pocit sounáležitosti a radost ze spolupráce.",
+      "category": "socialni"
+    },
+    "tile2": {
+      "key": "Kurzy digitální bezpečnosti",
+      "text": "Společné učení v klubech přináší podporu a možnost radit se. Je to bezpečný prostor bez strachu z chyb.",
+      "category": "digitalni"
+    }
+  },
+  {
+    "letter": "L",
+    "question": "Na kom závisí pomoc s technikou?",
+    "answers": [
+      "Jen na placených odbornících",
+      "Na laskavých lidech kolem nás - sousedech, rodině",
+      "Musíme si vše vyřešit sami"
+    ],
+    "correctAnswer": 1,
+    "tile1": {
+      "key": "Laskavé sdílení",
+      "text": "Sdílet s druhými čas, pozornost a porozumění. Posiluje přátelství a vytváří pocit blízkosti.",
+      "category": "socialni"
+    },
+    "tile2": {
+      "key": "Lokální IT pomoc",
+      "text": "Mít někoho blízkého, kdo pomůže s technikou, je cenné. Může to být soused, rodina nebo knihovna.",
+      "category": "digitalni"
+    }
+  },
+  {
+    "letter": "M",
+    "question": "Co je důležité při ochraně mobilního telefonu i při předávání rad?",
+    "answers": [
+      "Moudře zvážit, co sdílíme a komu",
+      "Sdílet všechno se všemi",
+      "Odmítat všechno nové"
+    ],
+    "correctAnswer": 0,
+    "tile1": {
+      "key": "Mezigenerační sdílení",
+      "text": "Starší předávají zkušenosti, mladší přinášejí nové nápady. Udržuje tradice a otevírá nové možnosti.",
+      "category": "socialni"
+    },
+    "tile2": {
+      "key": "Mobilní zabezpečení",
+      "text": "Telefon obsahuje spoustu osobních údajů. Zámek obrazovky a obezřetnost při instalaci aplikací chrání soukromí.",
+      "category": "digitalni"
+    }
+  },
+  {
+    "letter": "N",
+    "question": "Co nám pomáhá zůstat čilí a nebýt sami?",
+    "answers": [
+      "Držet se starých způsobů",
+      "Rozvíjet se a vzájemně si pomáhat",
+      "Spoléhat jen na pomoc druhých"
+    ],
+    "correctAnswer": 1,
+    "tile1": {
+      "key": "Nápomocná solidarita",
+      "text": "Pomáhat si v těžkých i radostných chvílích. Ukazuje, že na problémy nemusíme být sami.",
+      "category": "socialni"
+    },
+    "tile2": {
+      "key": "Naučte se nové aplikace",
+      "text": "Učit se nové aplikace udržuje mozek v kondici. Usnadňují každodenní život od hovorů po zdraví.",
+      "category": "digitalni"
+    }
+  },
+  {
+    "letter": "O",
+    "question": "Co je základ dobrých vztahů i bezpečnosti na internetu?",
+    "answers": [
+      "Věřit všemu, co slyšíme",
+      "Otevřeně mluvit a ověřovat si informace",
+      "Raději nic nikomu neříkat"
+    ],
+    "correctAnswer": 1,
+    "tile1": {
+      "key": "Otevřená a asertivní komunikace",
+      "text": "Říkat věci jasně a upřímně, přitom respektovat druhé. Předchází hádkám a přináší klid do vztahů.",
+      "category": "socialni"
+    },
+    "tile2": {
+      "key": "Ověřování informací",
+      "text": "Ne všechny informace na internetu jsou pravdivé. Ověřování z více zdrojů chrání před lžemi.",
+      "category": "digitalni"
+    }
+  },
+  {
+    "letter": "P",
+    "question": "Co nám pomůže, když nevíme si rady?",
+    "answers": [
+      "Důvěřovat každému e-mailu",
+      "Poznat důvěryhodné lidi a nebát se zeptat",
+      "Raději nikoho neobtěžovat"
+    ],
+    "correctAnswer": 1,
+    "tile1": {
+      "key": "Pomoc a jak si o ni říci",
+      "text": "Požádat o pomoc není slabost, ale důvěra. Vzájemná pomoc přináší klid i radost do života.",
+      "category": "socialni"
+    },
+    "tile2": {
+      "key": "Phishingové útoky",
+      "text": "Podvodníci se vydávají za banky a úřady. Rozpoznání podvodných zpráv chrání peníze i osobní údaje.",
+      "category": "digitalni"
+    }
+  },
+  {
+    "letter": "R",
+    "question": "Co je zdravé jak v životě, tak u počítače?",
+    "answers": [
+      "Trávit čas bez omezení",
+      "Najít rovnováhu a respektovat sám sebe",
+      "Být úplně oddělen od ostatních"
+    ],
+    "correctAnswer": 1,
+    "tile1": {
+      "key": "Respekt k sobě i druhým",
+      "text": "Vážit si sebe i ostatních přináší spokojenější život. Pomáhá udržet dobré vztahy a vzájemnou úctu.",
+      "category": "socialni"
+    },
+    "tile2": {
+      "key": "Rozumný čas online",
+      "text": "Příliš času u obrazovky unaví oči a izoluje. Rovnováha mezi internetem a skutečným životem je zdravá.",
+      "category": "digitalni"
+    }
+  },
+  {
+    "letter": "S",
+    "question": "Čemu můžeme věřit - zkušenostem i na internetu?",
+    "answers": [
+      "Všemu novému bez ověření",
+      "Prověřeným zdrojům a životním zkušenostem",
+      "Jen úplně novým věcem"
+    ],
+    "correctAnswer": 1,
+    "tile1": {
+      "key": "Sdílení zkušeností seniorů",
+      "text": "Životní zkušenosti jsou cenný zdroj rad. Sdílení pomáhá druhým vyhnout se chybám.",
+      "category": "socialni"
+    },
+    "tile2": {
+      "key": "Seriózní weby",
+      "text": "Důvěryhodné stránky mají jasné kontakty a profesionální vzhled. Používání spolehlivých zdrojů chrání před podvody.",
+      "category": "digitalni"
+    }
+  },
+  {
+    "letter": "T",
+    "question": "Co je lepší než řešit problémy sám?",
+    "answers": [
+      "Všechno dělat jen sám",
+      "Pomáhat si navzájem a učit se společně",
+      "Porovnávat se s ostatními"
+    ],
+    "correctAnswer": 1,
+    "tile1": {
+      "key": "Týmové aktivity",
+      "text": "Spolupráce posiluje vztahy a přináší radost ze společného úspěchu. Každý může přispět svými schopnostmi.",
+      "category": "socialni"
+    },
+    "tile2": {
+      "key": "Technická podpora",
+      "text": "Řešit problémy s rodinou nebo v kurzu je příjemnější. Společná pomoc posiluje vztahy a podporuje učení.",
+      "category": "digitalni"
+    }
+  },
+  {
+    "letter": "U",
+    "question": "Co nám pomáhá neztratit důležité věci?",
+    "answers": [
+      "Být sám a nikomu nic neukazovat",
+      "Sdílet s blízkými a zálohovat do cloudu",
+      "Postupně ztratit kontakt s lidmi"
+    ],
+    "correctAnswer": 1,
+    "tile1": {
+      "key": "Udržování sociálních vztahů",
+      "text": "Pečovat o přátelství a rodinu posiluje zdraví i pohodu. Být v kontaktu s lidmi dává pocit, že někam patříme.",
+      "category": "socialni"
+    },
+    "tile2": {
+      "key": "Ukládání do cloudu",
+      "text": "Cloud je online úložiště pro fotky a dokumenty. Chrání před ztrátou a můžeme sdílet s rodinou.",
+      "category": "digitalni"
+    }
+  },
+  {
+    "letter": "V",
+    "question": "Kdo nám nejlépe pomůže s technikou?",
+    "answers": [
+      "Jen profesionální technici za peníze",
+      "Známí senioři, kteří to už umí",
+      "Nikdo, musíme se učit sami"
+    ],
+    "correctAnswer": 1,
+    "tile1": {
+      "key": "Vztahová síť podpory",
+      "text": "Pomáhat si navzájem vytváří pocit bezpečí. Když máme kolem sebe síť podpory, lépe zvládáme starosti.",
+      "category": "socialni"
+    },
+    "tile2": {
+      "key": "Výuka mezi seniory",
+      "text": "Senioři, kteří umí techniku, mohou učit ostatní. Učení mezi vrstevníky je přátelské a srozumitelné.",
+      "category": "digitalni"
+    }
+  },
+  {
+    "letter": "Z",
+    "question": "Co je důležité pro budoucnost?",
+    "answers": [
+      "Nechat všechno zapomenout",
+      "Předat zkušenosti dál a zálohovat důležitá data",
+      "Uložit jen na chvíli"
+    ],
+    "correctAnswer": 1,
+    "tile1": {
+      "key": "Zprostředkování zkušenosti",
+      "text": "Předávat zkušenosti pomáhá druhým lépe se orientovat. Sdílená zkušenost šetří čas a buduje důvěru.",
+      "category": "socialni"
+    },
+    "tile2": {
+      "key": "Zálohování dat",
+      "text": "Pravidelné zálohování chrání vzpomínky a dokumenty. Ztráta telefonu pak neznamená ztrátu všeho.",
+      "category": "digitalni"
+    }
+  },
+  {
+    "letter": "Ž",
+    "question": "Co hledáme v životě i u technologií?",
+    "answers": [
+      "Být nejlepší za každou cenu",
+      "Klid, radost a užitek bez stresu",
+      "Vyhýbat se všemu novému"
+    ],
+    "correctAnswer": 1,
+    "tile1": {
+      "key": "Životní spokojenost",
+      "text": "Rovnováha mezi zdravím, vztahy a pohodou. Spokojenost přináší klid, radost a chuť do života.",
+      "category": "socialni"
+    },
+    "tile2": {
+      "key": "Žádný stres z technologií",
+      "text": "Technologie mají usnadňovat život, ne stresovat. Postupovat pomalu a bez tlaku přináší pohodu.",
+      "category": "digitalni"
+    }
+  }
+]
