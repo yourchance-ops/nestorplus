@@ -3,7 +3,6 @@ import PropTypes from "prop-types"
 import { Router, BrowserRouter, IndexRoute, MemoryRouter } from "react-router-dom";
 import App from "./app";
 import { createStore, applyMiddleware } from "redux";
-import { createLogger } from 'redux-logger';
 import thunk from 'redux-thunk';
 import promise from 'redux-promise';
 import { Provider } from 'react-redux';
@@ -13,7 +12,6 @@ import { apiMiddleware } from 'redux-api-middleware';
 import { ConnectedRouter, routerReducer, routerMiddleware, push } from 'react-router-redux'
 import { loadGameState } from './actions'
 import gameListener from './game-listener'
-import ReactGA from 'react-ga';
 
 const history = createHistory({ basename: '/' });
 const historyMiddleware = routerMiddleware(history);

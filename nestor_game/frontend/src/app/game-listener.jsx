@@ -1,7 +1,6 @@
 import { push } from 'react-router-redux'
 import {modalShow} from "./actions";
 import * as types from "./actions/action_types";
-import * as ReactGA from "react-ga";
 
 let currentState;
 let reduxStore;

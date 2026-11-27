@@ -1,5 +1,5 @@
 ﻿// Enum to manage different types of ArticleComponents
-import type { IconDefinition } from '@fortawesome/free-brands-svg-icons'
+import type { IconDefinition } from '@fortawesome/fontawesome-svg-core'
 
 export enum NestorCategories {
   HEALTH = 'zdravotni',
