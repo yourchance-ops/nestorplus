@@ -19,6 +19,8 @@ Read the applicable `AGENTS.md` before working in a subproject. The main Vue app
 - [`terraform/`](terraform/) defines the Google Cloud infrastructure. See the [Google Cloud runbook](docs/deployment/google-cloud.md) for deployment procedures.
 - [`tools/`](tools/) contains the [deployment scripts](tools/deploy/) and the [AiWatermark utility](tools/AiWatermark/README.md).
 
+Agents may generate and review Terraform plans. Never apply a Terraform plan, whether through `terraform apply`, a deployment script, or automation. The user applies plans manually.
+
 Keep local configuration, credentials, and the private PGN implementation out of the published repository. See [NOTICE](NOTICE) for the publication and licensing scope.
 
 ## Plans

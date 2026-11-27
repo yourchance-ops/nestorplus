@@ -31,6 +31,12 @@ Run `dotnet run --launch-profile http`. The API listens at `http://localhost:501
 
 Configuration can also be supplied through environment variables, such as `ConnectionStrings__DefaultConnection` and `JWT__Secret`, which override JSON settings. Configure `Smtp` to send email, and `ExpertQuestions` and reCAPTCHA Enterprise credentials to verify and route expert questions. Set `Cors:AllowedOrigins` to the frontend origins when deploying outside Development.
 
+## Research downloads
+
+`GET /research-data` lists files in `ResearchData:Bucket` and accepts the `nextPageToken` from the response as the next request's `pageToken`. `GET /research-data/download?name=OBJECT_NAME` returns a five-minute signed URL for the named file. Both endpoints require the `ResearchData` Identity role, which is seeded by a migration and checked against current database membership on each request. The download endpoint takes the complete object name, including any folder prefix.
+
+Cloud Run supplies the bucket name and uses its runtime identity for Cloud Storage and IAM signing. For local verification, set `ResearchData__Bucket` to a development bucket and use Application Default Credentials with object list and get access and support for IAM signing. The API returns `503` for research requests when no bucket is configured.
+
 ## Build and deploy
 
 - Run `dotnet build` from `nestor_backend/` to check compilation without connecting to PostgreSQL.

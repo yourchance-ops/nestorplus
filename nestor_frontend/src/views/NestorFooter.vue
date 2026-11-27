@@ -17,6 +17,7 @@
         <ul class="space-y-1">
           <li><RouterLink to="/vystupy/konference">Konferenční výstupy</RouterLink></li>
           <li><RouterLink to="/vystupy/publikace">Publikační výstupy</RouterLink></li>
+          <li><RouterLink :to="{ name: 'ResearchData' }">Věda a výzkum</RouterLink></li>
         </ul>
       </div>
       <div>

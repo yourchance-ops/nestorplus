@@ -19,7 +19,7 @@ namespace Nestor.Migrations
         {
 #pragma warning disable 612, 618
             modelBuilder
-                .HasAnnotation("ProductVersion", "10.0.7")
+                .HasAnnotation("ProductVersion", "10.0.15")
                 .HasAnnotation("Relational:MaxIdentifierLength", 63);
 
             NpgsqlModelBuilderExtensions.UseIdentityByDefaultColumns(modelBuilder);
@@ -83,6 +83,13 @@ namespace Nestor.Migrations
                             ConcurrencyStamp = "c99da3d1-4cb8-4595-91f3-78c000bfb498",
                             Name = "Export",
                             NormalizedName = "EXPORT"
+                        },
+                        new
+                        {
+                            Id = new Guid("f61a5c69-ee48-4ad1-a373-ab98b2f697c5"),
+                            ConcurrencyStamp = "698d07c4-fb46-4165-854d-50689c796b01",
+                            Name = "ResearchData",
+                            NormalizedName = "RESEARCHDATA"
                         });
                 });
 

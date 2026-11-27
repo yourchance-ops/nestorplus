@@ -4,13 +4,15 @@ import NestorFooter from '@/views/NestorFooter.vue'
 import SponsorLogos from '@/pages/SponsorLogos.vue'
 import { faHeart, faLaptop, faMoneyBill, faUsers } from '@fortawesome/free-solid-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome'
-import { ref } from 'vue'
+import { computed, ref } from 'vue'
 import { authService } from '@/services/auth'
 import { StorageUnavailableError } from '@/services/storage'
 import { normalizeUsername } from '@/utils/username'
-import { useRouter } from 'vue-router'
+import { useRoute, useRouter } from 'vue-router'
 
 const router = useRouter()
+const route = useRoute()
+const fromResearch = computed(() => route.query.from === 'research')
 
 const validationError = ref<string | null>(null)
 const username = ref('')
@@ -25,6 +27,10 @@ async function submit() {
   try {
     validationError.value = null
     await authService.login(normalizeUsername(username.value).trim(), password.value)
+    if (fromResearch.value) {
+      await router.replace({ name: 'ResearchData' })
+      return
+    }
     const completed = await authService.fetchEntryTestStatus()
     if (!authService.isLoggedIn()) {
       validationError.value = 'Přihlášení vypršelo. Zkuste se přihlásit znovu.'
@@ -93,6 +99,9 @@ async function submit() {
             class="w-full bg-white border border-gray-200 rounded-3xl shadow-md p-6 md:p-8 flex flex-col gap-2"
             v-on:submit.prevent="submit"
           >
+            <p v-if="fromResearch" class="mb-2 font-semibold">
+              Pro přístup k souborům v sekci Věda a výzkum se přihlaste.
+            </p>
             <div class="flex flex-col gap-1">
               <label class="text-gray-700" for="username">Uživatelské jméno nebo e-mail</label>
               <input

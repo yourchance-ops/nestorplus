@@ -24,6 +24,13 @@ public class IdentityRoleConfiguration : IEntityTypeConfiguration<IdentityRole<G
                 Name = Roles.Export,
                 NormalizedName = Roles.Export.ToUpper(),
                 ConcurrencyStamp = "c99da3d1-4cb8-4595-91f3-78c000bfb498"
+            },
+            new IdentityRole<Guid>
+            {
+                Id = Guid.Parse("f61a5c69-ee48-4ad1-a373-ab98b2f697c5"),
+                Name = Roles.ResearchData,
+                NormalizedName = Roles.ResearchData.ToUpperInvariant(),
+                ConcurrencyStamp = "698d07c4-fb46-4165-854d-50689c796b01"
             }
         );
     }

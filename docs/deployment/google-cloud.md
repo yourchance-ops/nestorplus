@@ -173,3 +173,27 @@ The Hosting script reads the service URLs, bucket URL, and site ID from Terrafor
 ```
 
 Hard-refresh the live site and check the affected flow. For routing, API, or media changes, check a deep SPA route, sign-in and refresh, video playback and seeking, and the game and forum links. After moving traffic, review the full Terraform plan and apply the VM cleanup when ready.
+
+### Publish research files
+
+Terraform creates `gs://nestorplus-vav` in Frankfurt with uniform bucket-level access and enforced public access prevention. The Cloud Run backend identity can list and read objects and sign download URLs through the IAM Service Account Credentials API using its Google-managed credentials. Deploy the backend revision with `ResearchData__Bucket` set by Terraform before publishing the frontend that uses it.
+
+Only Nestor+ accounts assigned the `ResearchData` Identity role can list files and request download links. The backend creates the role when it applies its migrations at startup. To grant access, run the following in the Nestor+ application database in Cloud SQL with the exact registered username.
+
+```sql
+INSERT INTO "AspNetUserRoles" ("UserId", "RoleId")
+SELECT u."Id", r."Id"
+FROM "AspNetUsers" AS u
+CROSS JOIN "AspNetRoles" AS r
+WHERE u."UserName" = 'EXACT_USERNAME'
+  AND r."Name" = 'ResearchData'
+ON CONFLICT ("UserId", "RoleId") DO NOTHING;
+```
+
+The backend checks membership on every research request. Removing the matching row from `AspNetUserRoles` revokes access on the next request. Previously issued links remain usable until they expire after five minutes. Upload files approved for users with the role, and set `Cache-Control` so browsers and intermediary caches do not retain the download.
+
+```powershell
+gcloud storage cp --cache-control='private, no-store' ./research-report.pdf gs://nestorplus-vav/
+```
+
+After deployment, follow **Věda a výzkum** under **Výsledky projektu** in the footer while signed out. Check that an account without the role sees an access message. Sign in with an account assigned the role, confirm the page lists the uploaded file, and select **Stáhnout**. Check that the direct unsigned Cloud Storage URL denies anonymous access.

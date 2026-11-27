@@ -21,6 +21,7 @@ locals {
         ExpertQuestions__ProjectId                    = var.project_id
         ExpertQuestions__SiteKey                      = google_recaptcha_enterprise_key.expert_question.name
         ExpertQuestions__MinimumScore                 = tostring(var.expert_question_minimum_score)
+        ResearchData__Bucket                          = google_storage_bucket.research_data.name
         ForwardedHeaders__CloudRunLoadBalancerAddress = var.cloud_run_domains == null ? "" : google_compute_global_address.cloud_run[0].address
         }, {
         for index, origin in local.frontend_origins : "Cors__AllowedOrigins__${index}" => origin
@@ -158,6 +159,8 @@ resource "google_cloud_run_v2_service" "app" {
     google_project_service.required["run.googleapis.com"],
     google_artifact_registry_repository.app,
     google_project_iam_member.expert_question_recaptcha_agent,
+    google_storage_bucket_iam_member.research_data_backend,
+    google_service_account_iam_member.research_data_signer,
     google_secret_manager_secret_iam_member.cloud_run,
     google_sql_database.app,
   ]

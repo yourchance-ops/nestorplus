@@ -82,6 +82,7 @@ public partial class Program
                 "ExpertQuestions:MinimumScore must be between 0 and 1.")
             .ValidateOnStart();
         builder.Services.AddSingleton<ExpertQuestionVerification>();
+        builder.Services.AddSingleton<ResearchDataStorage>();
 
         builder.Services.AddRateLimiter(options =>
         {
@@ -117,7 +118,22 @@ public partial class Program
         builder.Services.AddDataProtection()
             .PersistKeysToDbContext<NestorDbContext>();
 
-        builder.Services.AddAuthorization();
+        builder.Services.AddAuthorization(options =>
+        {
+            options.AddPolicy(Roles.ResearchData, policy => policy.RequireAuthenticatedUser()
+                .RequireAssertion(async context =>
+                {
+                    if (context.User.Identity?.IsAuthenticated != true || context.Resource is not HttpContext httpContext)
+                    {
+                        return false;
+                    }
+
+                    // Use current Identity membership so SQL grants and revocations take effect on the next request.
+                    var userManager = httpContext.RequestServices.GetRequiredService<UserManager<User>>();
+                    var user = await userManager.GetUserAsync(context.User);
+                    return user is not null && await userManager.IsInRoleAsync(user, Roles.ResearchData);
+                }));
+        });
 
         bool isCloudRun = !string.IsNullOrEmpty(Environment.GetEnvironmentVariable("K_SERVICE"));
         builder.Services.Configure<ForwardedHeadersOptions>(options =>

@@ -519,6 +519,16 @@ const routes: RouteRecordRaw[] = [
         component: () => import('../pages/TopBar/KonferencniVystupy.vue'),
       },
       {
+        path: '/vystupy/veda-a-vyzkum',
+        name: 'ResearchData',
+        component: () => import('../pages/TopBar/ResearchData.vue'),
+        beforeEnter: () => {
+          if (!authService.isLoggedIn()) {
+            return { name: 'OnboardingLogin', query: { from: 'research' } }
+          }
+        },
+      },
+      {
         path: '/pracovni-listy',
         name: 'PracovniListy',
         component: () => import('../pages/TopBar/PracovniListy.vue'),
