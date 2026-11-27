@@ -5,22 +5,22 @@ import vue from '@vitejs/plugin-vue'
 import vueDevTools from 'vite-plugin-vue-devtools'
 import { optimizeImages } from './vite/optimizeImages'
 
-function externalVideos(): Plugin {
+function externalVideoAssets(): Plugin {
   const assetPrefix = normalizePath(fileURLToPath(new URL('./src/assets/', import.meta.url)))
-  const modulePrefix = '\0external-video:'
+  const modulePrefix = '\0external-video-asset:'
   let base: URL | undefined
 
   return {
-    name: 'external-videos',
+    name: 'external-video-assets',
     enforce: 'pre',
     configResolved(config) {
       const baseUrl = config.env.VITE_VIDEO_BASE_URL
       base = baseUrl ? new URL(`${baseUrl.replace(/\/+$/, '')}/`) : undefined
     },
     resolveId(source) {
-      if (!base || !source.endsWith('.mp4')) return
+      if (!base || !/\.(?:mp4|vtt\?url)$/.test(source)) return
 
-      const path = normalizePath(source)
+      const path = normalizePath(source.replace(/\?url$/, ''))
       if (path.startsWith(assetPrefix)) {
         return `${modulePrefix}${path.slice(assetPrefix.length)}`
       }
@@ -36,7 +36,7 @@ function externalVideos(): Plugin {
 
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [vue(), vueDevTools(), externalVideos(), optimizeImages()],
+  plugins: [vue(), vueDevTools(), externalVideoAssets(), optimizeImages()],
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url)),

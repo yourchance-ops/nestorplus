@@ -7,6 +7,11 @@ import { telemetryService } from '@/services/telemetryService'
 
 const props = defineProps<{
   src: string
+  subtitles?: {
+    src: string
+    language: string
+    label: string
+  }
   telemetryEventStart?: string
   telemetryEventPause?: string
   telemetryEventEnd?: string
@@ -105,7 +110,23 @@ onBeforeUnmount(() => {
   <figure>
     <div class="relative cursor-pointer" @click="!hasStarted && handleClick()">
       <!-- Reveal native controls after the first play to avoid duplicate browser play overlays. -->
-      <video ref="videoRef" :src="src" type="video/mp4" :controls="hasStarted" class="w-full" />
+      <video
+        ref="videoRef"
+        :crossorigin="subtitles ? 'anonymous' : undefined"
+        :src="src"
+        type="video/mp4"
+        :controls="hasStarted"
+        class="w-full"
+      >
+        <track
+          v-if="subtitles"
+          :src="subtitles.src"
+          kind="subtitles"
+          :srclang="subtitles.language"
+          :label="subtitles.label"
+          default
+        />
+      </video>
       <button
         v-if="!hasStarted"
         type="button"

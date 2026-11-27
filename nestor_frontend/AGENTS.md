@@ -29,7 +29,7 @@ The `NestorCategories` enum in `src/models/models.ts` maps slugs to colors; `get
 
 ## Backend / API
 
-- Axios uses `VITE_API_ENDPOINT` as its base URL. Set it in the ignored `.env.local` for local development. `VITE_VIDEO_BASE_URL` controls whether Vite resolves `.mp4` imports to hosted URLs.
+- Axios uses `VITE_API_ENDPOINT` as its base URL. Set it in the ignored `.env.local` for local development. `VITE_VIDEO_BASE_URL` controls whether Vite resolves `.mp4` and `.vtt?url` imports to hosted URLs.
 - `src/services/auth.ts` owns sign-in, account registration, sign-out, and guest mode. Use `src/services/storage.ts` for browser storage. The shared Axios instance in `src/services/api.ts` attaches the access token and coordinates token refresh across requests that return `401`.
 - The telemetry service posts to `event` for signed-in users. The router excludes password recovery pages from navigation telemetry because reset links contain credentials. `src/App.vue` records external-link clicks.
 

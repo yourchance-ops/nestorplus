@@ -15,7 +15,8 @@ import {
 import { ref } from 'vue'
 import Crossword from '@/components/Crossword.vue'
 import VideoWithTelemetry from '@/components/VideoWithTelemetry.vue'
-import videoSrc from '@/assets/health/prevence-srdce/video.mp4'
+import videoSrc from '@/assets/health/prevence-srdce/prevence-srdce.mp4'
+import subtitlesSrc from '@/assets/health/prevence-srdce/prevence-srdce.cs.vtt?url'
 
 const quiz1: QuizQuestion[] = [
   {
@@ -372,7 +373,11 @@ function onQuizComplete(points: number[]) {
           <li>LDL (tedy „zlý cholesterol“) byl objeven až v roce 1950.</li>
         </ol>
         <h2>Video prezentace</h2>
-        <VideoWithTelemetry :src="videoSrc" video-id="health-prevence-srdce" />
+        <VideoWithTelemetry
+          :src="videoSrc"
+          :subtitles="{ src: subtitlesSrc, language: 'cs', label: 'Čeština' }"
+          video-id="health-prevence-srdce"
+        />
         <h2>Co pro sebe mohu udělat sám/a ve vztahu k prevenci srdečně-cévních onemocnění?</h2>
         <!-- Original request was to put the activities into the boxes, but I feel like that would be too cramped -->
         <div class="term-grid health">

@@ -51,7 +51,7 @@ variable "public_videos" {
 }
 
 variable "video_origins" {
-  description = "Allowed origins for browser requests that require CORS, such as JavaScript fetches. Plain video playback can use the default empty list."
+  description = "Override the video bucket's CORS origins. An empty list uses the configured frontend origins so browsers can load subtitle tracks."
   type        = list(string)
   default     = []
 }

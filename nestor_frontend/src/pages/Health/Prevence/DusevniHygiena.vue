@@ -7,7 +7,8 @@ import { ref } from 'vue'
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome'
 import { faLightbulb, faVideoCamera } from '@fortawesome/free-solid-svg-icons'
 import VideoWithTelemetry from '@/components/VideoWithTelemetry.vue'
-import videoSrc from '@/assets/health/dusevni-hygiena/video.mp4'
+import videoSrc from '@/assets/health/dusevni-hygiena/dusevni-hygiena.mp4'
+import subtitlesSrc from '@/assets/health/dusevni-hygiena/dusevni-hygiena.cs.vtt?url'
 
 const answers: QuizPointAnswer[] = [
   {
@@ -152,7 +153,11 @@ function completeSymptomQuiz(points: number[]) {
           <font-awesome-icon :icon="faVideoCamera" aria-hidden="true"></font-awesome-icon> Video
           prezentace
         </h2>
-        <VideoWithTelemetry :src="videoSrc" video-id="health-dusevni-hygiena" />
+        <VideoWithTelemetry
+          :src="videoSrc"
+          :subtitles="{ src: subtitlesSrc, language: 'cs', label: 'Čeština' }"
+          video-id="health-dusevni-hygiena"
+        />
         <h2>A jak se tedy stresu účinně bránit?</h2>
         <ol class="tip-list">
           <li>

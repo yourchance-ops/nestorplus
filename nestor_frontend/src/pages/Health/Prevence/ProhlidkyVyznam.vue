@@ -15,7 +15,8 @@ import {
   faVideoCamera,
 } from '@fortawesome/free-solid-svg-icons'
 import VideoWithTelemetry from '@/components/VideoWithTelemetry.vue'
-import videoSrc from '@/assets/health/prohlidky-vyznam/video.mp4'
+import videoSrc from '@/assets/health/prohlidky-vyznam/prohlidky-vyznam.mp4'
+import subtitlesSrc from '@/assets/health/prohlidky-vyznam/prohlidky-vyznam.cs.vtt?url'
 
 const textSpans = [
   new TextDragSpan('Problematika', TextDragSpanType.FLOW),
@@ -85,7 +86,11 @@ const missingWords = [
           <font-awesome-icon class="mr-2" :icon="faVideoCamera" aria-hidden="true" />
           Video prezentace
         </h2>
-        <VideoWithTelemetry :src="videoSrc" video-id="health-prohlidky-vyznam" />
+        <VideoWithTelemetry
+          :src="videoSrc"
+          :subtitles="{ src: subtitlesSrc, language: 'cs', label: 'Čeština' }"
+          video-id="health-prohlidky-vyznam"
+        />
         <h2 class="font-semibold mb-4">Na které prohlídky máme v dospělosti nárok?</h2>
         <div class="term-grid">
           <div class="flex flex-col h-full border-rose-300 !bg-rose-50">

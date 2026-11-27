@@ -4,7 +4,8 @@ import Breadcrumbs from '@/components/Breadcrumbs.vue'
 import { faVideoCamera } from '@fortawesome/free-solid-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome'
 import VideoWithTelemetry from '@/components/VideoWithTelemetry.vue'
-import videoSrc from '@/assets/health/aktivni-stari/video.mp4'
+import videoSrc from '@/assets/health/aktivni-stari/aktivni-stari.mp4'
+import subtitlesSrc from '@/assets/health/aktivni-stari/aktivni-stari.cs.vtt?url'
 </script>
 
 <template>
@@ -51,7 +52,11 @@ import videoSrc from '@/assets/health/aktivni-stari/video.mp4'
           <font-awesome-icon :icon="faVideoCamera" aria-hidden="true"></font-awesome-icon> Video
           prezentace
         </h2>
-        <VideoWithTelemetry :src="videoSrc" video-id="health-aktivni-stari" />
+        <VideoWithTelemetry
+          :src="videoSrc"
+          :subtitles="{ src: subtitlesSrc, language: 'cs', label: 'Čeština' }"
+          video-id="health-aktivni-stari"
+        />
         <h2>Jak budovat zdravé stáří a stárnutí?</h2>
         <div>To je jistě otázka, kterou si mnoho lidí klade. Odpověď není příliš složitá.</div>
         <ol class="tip-list list-decimal">

@@ -162,7 +162,9 @@ terraform -chdir=terraform output -json public_service_urls
 
 The default `run.app` URLs remain available for verification. When `cloud_run_domains` is configured, the Hosting build uses the custom hostnames from `public_service_urls`.
 
-The video base URL expects object keys relative to `nestor_frontend/src/assets`, including their original case and filenames. For example, `finance/Nestor_1.mp4` lives under that relative key in the bucket. Verify that the existing objects match those paths and return successful ranged requests. If needed, upload the referenced `.mp4` files with those relative keys.
+Upload referenced videos and WebVTT subtitles to the media bucket using their paths relative to `nestor_frontend/src/assets`. Preserve the exact spelling and case of each path. Serve WebVTT files as `text/vtt` and verify that the videos support ranged requests.
+
+Browsers use CORS to load subtitle tracks and their associated videos. The bucket allows the configured frontend origins by default. If `video_origins` is set, include each frontend origin that serves pages with hosted subtitles.
 
 The Hosting script reads the service URLs, bucket URL, and site ID from Terraform. It builds the frontend and publishes `dist` to the live Firebase site selected by the profile.
 

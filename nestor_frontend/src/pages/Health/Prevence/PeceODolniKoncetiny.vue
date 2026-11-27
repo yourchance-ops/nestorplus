@@ -6,7 +6,8 @@ import { faLightbulb, faVideoCamera } from '@fortawesome/free-solid-svg-icons'
 import VideoWithTelemetry from '@/components/VideoWithTelemetry.vue'
 import WordSearch from '@/components/WordSearch.vue'
 import imgNoha from '@/assets/health/pece-o-dolni-koncetiny/01.png'
-import videoSrc from '@/assets/health/pece-o-dolni-koncetiny/video.mp4'
+import videoSrc from '@/assets/health/pece-o-dolni-koncetiny/pece-o-dolni-koncetiny.mp4'
+import subtitlesSrc from '@/assets/health/pece-o-dolni-koncetiny/pece-o-dolni-koncetiny.cs.vtt?url'
 
 const osmismerkaWords = [
   'koleno',
@@ -101,7 +102,11 @@ const osmismerkaWords = [
           <font-awesome-icon class="text-health-400 me-1" :icon="faVideoCamera"></font-awesome-icon>
           VIDEO: Péče o dolní končetiny
         </h2>
-        <VideoWithTelemetry :src="videoSrc" video-id="health-pece-o-dolni-koncetiny" />
+        <VideoWithTelemetry
+          :src="videoSrc"
+          :subtitles="{ src: subtitlesSrc, language: 'cs', label: 'Čeština' }"
+          video-id="health-pece-o-dolni-koncetiny"
+        />
         <h2>Desatero péče o nohy - jak o nohy správně pečovat?</h2>
         <div class="term-grid health">
           <div>

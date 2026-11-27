@@ -12,7 +12,7 @@ From `nestor_frontend/`, create the ignored `.env.local` file. Set the API URL t
 VITE_API_ENDPOINT=http://localhost:5018/
 ```
 
-The frontend imports video paths under `src/assets/`. Supply those `.mp4` files locally or set `VITE_VIDEO_BASE_URL` to a media server that exposes the same paths relative to `src/assets/`. The hosted URL option lets Vite resolve the video imports without local `.mp4` files.
+The frontend imports videos and WebVTT subtitles from `src/assets/`. Supply the `.mp4` files locally or set `VITE_VIDEO_BASE_URL` to a media server that exposes the videos and subtitle tracks at the same paths relative to `src/assets/`.
 
 ```sh
 npm ci
@@ -41,7 +41,7 @@ Vite reads these settings when it builds the app. Values are public in the brows
 | `VITE_API_ENDPOINT` | Backend base URL, including any reverse proxy path prefix. |
 | `VITE_GAME_URL` | Link to the standalone minigame. Defaults to the public Nestor+ game. |
 | `VITE_FORUM_URL` | Link to the forum. Defaults to the public Nestor+ forum. |
-| `VITE_VIDEO_BASE_URL` | Base URL for externally hosted videos. |
+| `VITE_VIDEO_BASE_URL` | Base URL for externally hosted videos and subtitles. |
 | `VITE_EXPERT_QUESTION_RECAPTCHA_SITE_KEY` | Public reCAPTCHA Enterprise site key for the expert question form. |
 
 Serve `dist/` from a static host that falls back to `index.html` for client-side routes. See [the Firebase Hosting configuration](firebase.json) and [the Google Cloud runbook](../docs/deployment/google-cloud.md).

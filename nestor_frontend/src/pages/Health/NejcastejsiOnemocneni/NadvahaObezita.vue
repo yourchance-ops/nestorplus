@@ -1,6 +1,9 @@
 <script setup lang="ts">
+import subtitlesSrc from '@/assets/health/obezita/obezita.cs.vtt?url'
+import videoSrc from '@/assets/health/obezita/obezita.mp4'
 import Breadcrumbs from '@/components/Breadcrumbs.vue'
 import TextDragActivity from '@/components/TextDragActivity.vue'
+import VideoWithTelemetry from '@/components/VideoWithTelemetry.vue'
 import { TextDragSpan, TextDragSpanType } from '@/models/models'
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome'
 import {
@@ -95,6 +98,13 @@ const factors = [
           výrazného nárůstu této choroby i mezi velmi malými dětmi.
         </p>
       </div>
+
+      <h2>Videoprezentace</h2>
+      <VideoWithTelemetry
+        :src="videoSrc"
+        :subtitles="{ src: subtitlesSrc, language: 'cs', label: 'Čeština' }"
+        video-id="health-obezita"
+      />
 
       <h2 class="flex items-baseline gap-3">
         <FontAwesomeIcon :icon="faPuzzlePiece" class="text-health-600" aria-hidden="true" />

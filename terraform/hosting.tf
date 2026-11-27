@@ -5,15 +5,11 @@ resource "google_storage_bucket" "videos" {
   uniform_bucket_level_access = true
   public_access_prevention    = var.public_videos ? "inherited" : "enforced"
 
-  dynamic "cors" {
-    for_each = length(var.video_origins) > 0 ? [var.video_origins] : []
-
-    content {
-      origin          = cors.value
-      method          = ["GET", "HEAD"]
-      response_header = ["Accept-Ranges", "Content-Range", "Content-Type"]
-      max_age_seconds = 3600
-    }
+  cors {
+    origin          = length(var.video_origins) > 0 ? var.video_origins : local.frontend_origins
+    method          = ["GET", "HEAD"]
+    response_header = ["Accept-Ranges", "Content-Range", "Content-Type"]
+    max_age_seconds = 3600
   }
 
   depends_on = [google_project_service.required["storage.googleapis.com"]]
