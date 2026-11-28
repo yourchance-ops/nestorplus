@@ -172,7 +172,7 @@ import Breadcrumbs from '@/components/Breadcrumbs.vue'
               srozumitelného jazyka a praktických situací každodenního života.
             </p>
           </AboutPersonCard>
-          <AboutPersonCard name="Jiří Sissak" email="sissak@yourchance.cz" :photo="jiriPhoto">
+          <AboutPersonCard name="Jiří Sissak" email="sissak@yourchance.group" :photo="jiriPhoto">
             <p>
               Ekonom, historik, pedagog a andragog se zaměřením na výpočetní techniku; vede katedru
               informačních věd a metodologie pro psychology. Propojuje svět technologií s ekonomií,
