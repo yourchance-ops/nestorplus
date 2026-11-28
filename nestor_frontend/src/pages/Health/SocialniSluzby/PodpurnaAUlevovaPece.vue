@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import DecisionActivity from '@/components/DecisionActivity.vue'
+import CareScenario from './CareScenario.vue'
 import type { DecisionQuestion } from '@/models/decisionActivity'
 import Highlight from '@/components/Highlight.vue'
 import Breadcrumbs from '@/components/Breadcrumbs.vue'
@@ -7,7 +7,6 @@ import TextDragActivity from '@/components/TextDragActivity.vue'
 import SequentialQuiz from '@/components/SequentialQuiz.vue'
 import PointQuiz from '@/components/PointQuiz.vue'
 import Crossword from '@/components/Crossword.vue'
-import ImgLightbox from '@/components/ImgLightbox.vue'
 import {
   TextDragSpan,
   TextDragSpanType,
@@ -369,42 +368,33 @@ const checklistItems = [
           Cílem není testovat správnost odpovědí, ale pomoci zorientovat se v možnostech podpory. Ke
           každé odpovědi se zobrazí vysvětlení.
         </p>
-        <ol class="term-grid health ml-4">
-          <li>
-            <div class="font-bold">SITUACE 1 – „Je čas mluvit o podpůrné (paliativní) péči?“</div>
-            <div class="grid grid-cols-3 space-x-3">
-              <p class="my-auto col-span-2">
-                Paní Alena (69 let) se léčila s pokročilým onemocněním. Poslední týdny ji trápila
-                bolest, únava a obavy z budoucnosti. Nechtěla „překážet“ rodině, ale potřebovala,
-                aby někdo pomohl řešit symptomy a plán další péče.
-              </p>
-              <img-lightbox class="grow object-contain col-span-1" :src="imgSit1" />
-            </div>
-            <DecisionActivity :activity="decision1" hide-correctness />
-          </li>
-          <li>
-            <div class="font-bold">SITUACE 2 – „Kde čerpat hospicovou péči?“</div>
-            <div class="grid grid-cols-3 space-x-3">
-              <p class="my-auto col-span-2">
-                Pan Karel (74 let) chtěl být co nejdéle doma, ale jeho stav se zhoršoval. Rodina
-                měla strach, že péči nezvládne. Přáli si, aby byl v bezpečí, bez bolesti a s
-                podporou i pro blízké.
-              </p>
-              <img-lightbox class="grow object-contain col-span-1" :src="imgSit2" />
-            </div>
-            <DecisionActivity :activity="decision2" hide-correctness />
-          </li>
-          <li>
-            <div class="font-bold">SITUACE 3 – „Duševní zdraví a podpora pečujících“</div>
-            <div class="grid grid-cols-3 space-x-3">
-              <p class="my-auto col-span-2">
-                Paní Jana (58 let) pečovala o maminku s vážným onemocněním. Měla pocit viny, byla
-                vyčerpaná, špatně spala a často plakala. Zároveň se bála, že „to nezvládá“.
-              </p>
-              <img-lightbox class="grow object-contain col-span-1" :src="imgSit3" />
-            </div>
-            <DecisionActivity :activity="decision3" hide-correctness />
-          </li>
+        <ol class="mb-8 grid gap-6" role="list">
+          <CareScenario
+            title="SITUACE 1 – „Je čas mluvit o podpůrné (paliativní) péči?“"
+            :image="imgSit1"
+            :activity="decision1"
+          >
+            Paní Alena (69 let) se léčila s pokročilým onemocněním. Poslední týdny ji trápila bolest,
+            únava a obavy z budoucnosti. Nechtěla „překážet“ rodině, ale potřebovala, aby někdo pomohl
+            řešit symptomy a plán další péče.
+          </CareScenario>
+          <CareScenario
+            title="SITUACE 2 – „Kde čerpat hospicovou péči?“"
+            :image="imgSit2"
+            :activity="decision2"
+          >
+            Pan Karel (74 let) chtěl být co nejdéle doma, ale jeho stav se zhoršoval. Rodina měla
+            strach, že péči nezvládne. Přáli si, aby byl v bezpečí, bez bolesti a s podporou i pro
+            blízké.
+          </CareScenario>
+          <CareScenario
+            title="SITUACE 3 – „Duševní zdraví a podpora pečujících“"
+            :image="imgSit3"
+            :activity="decision3"
+          >
+            Paní Jana (58 let) pečovala o maminku s vážným onemocněním. Měla pocit viny, byla
+            vyčerpaná, špatně spala a často plakala. Zároveň se bála, že „to nezvládá“.
+          </CareScenario>
         </ol>
 
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
@@ -524,17 +514,6 @@ const checklistItems = [
 </template>
 
 <style scoped>
-.term-grid {
-  & > li {
-    @apply h-full flex flex-col;
-
-    & lightbox {
-      @apply border-none;
-      max-height: 50vh;
-    }
-  }
-}
-
 .checklist {
   @apply ml-4 flex flex-col gap-4;
 

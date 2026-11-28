@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import DecisionActivity from '@/components/DecisionActivity.vue'
+import CareScenario from './CareScenario.vue'
 import type { DecisionQuestion } from '@/models/decisionActivity'
 import Highlight from '@/components/Highlight.vue'
 import Breadcrumbs from '@/components/Breadcrumbs.vue'
@@ -7,7 +7,6 @@ import TextDragActivity from '@/components/TextDragActivity.vue'
 import SequentialQuiz from '@/components/SequentialQuiz.vue'
 import PointQuiz from '@/components/PointQuiz.vue'
 import Crossword from '@/components/Crossword.vue'
-import ImgLightbox from '@/components/ImgLightbox.vue'
 import {
   TextDragSpan,
   TextDragSpanType,
@@ -362,44 +361,34 @@ const checklistItems = [
           Cílem není testovat správnost odpovědí, ale pomoci zorientovat se v možnostech podpory. Ke
           každé odpovědi se zobrazí vysvětlení.
         </p>
-        <ol class="term-grid health ml-4">
-          <li>
-            <div class="font-bold">SITUACE 1 – „Kam se obrátit, když potřebuji lékaře?“</div>
-            <div class="grid grid-cols-3 space-x-3">
-              <p class="my-auto col-span-2">
-                Paní Alena (70 let) se přestěhovala blíž k rodině. Nemá ještě svého praktického
-                lékaře v novém místě a potřebuje pravidelné kontroly i recepty. Neví, jak
-                postupovat, aby měla péči dostupnou a nemusela zbytečně čekat na akutní ošetření.
-              </p>
-              <img-lightbox class="grow object-contain col-span-1" :src="imgSit1" />
-            </div>
-            <DecisionActivity :activity="decision1" hide-correctness />
-          </li>
-          <li>
-            <div class="font-bold">SITUACE 2 – „Potřebuji pomoc doma a nevím, na co mám nárok“</div>
-            <div class="grid grid-cols-3 space-x-3">
-              <p class="my-auto col-span-2">
-                Paní Jaroslava (79 let) má omezenou pohyblivost a nezvládá některé běžné činnosti
-                (například hygienu a přípravu jídla). Dcera jí pomáhá, ale začíná být vyčerpaná.
-                Rodina slyšela o příspěvku na péči a službách, ale neví, kde začít.
-              </p>
-              <img-lightbox class="grow object-contain col-span-1" :src="imgSit2" />
-            </div>
-            <DecisionActivity :activity="decision2" hide-correctness />
-          </li>
-          <li>
-            <div class="font-bold">SITUACE 3 – „Důchod nestačí a náklady rostou“</div>
-            <div class="grid grid-cols-3 space-x-3">
-              <p class="my-auto col-span-2">
-                Pan Karel (76 let) žije sám a většinu příjmů tvoří starobní důchod. V posledních
-                měsících mu výrazně vzrostly výdaje (bydlení, energie, doplatky na léky). Začíná
-                omezovat důležité věci, protože se bojí, že nezaplatí nájem. Neví, jaké dávky nebo
-                poradenství může využít.
-              </p>
-              <img-lightbox class="grow object-contain col-span-1" :src="imgSit3" />
-            </div>
-            <DecisionActivity :activity="decision3" hide-correctness />
-          </li>
+        <ol class="mb-8 grid gap-6" role="list">
+          <CareScenario
+            title="SITUACE 1 – „Kam se obrátit, když potřebuji lékaře?“"
+            :image="imgSit1"
+            :activity="decision1"
+          >
+            Paní Alena (70 let) se přestěhovala blíž k rodině. Nemá ještě svého praktického lékaře v
+            novém místě a potřebuje pravidelné kontroly i recepty. Neví, jak postupovat, aby měla péči
+            dostupnou a nemusela zbytečně čekat na akutní ošetření.
+          </CareScenario>
+          <CareScenario
+            title="SITUACE 2 – „Potřebuji pomoc doma a nevím, na co mám nárok“"
+            :image="imgSit2"
+            :activity="decision2"
+          >
+            Paní Jaroslava (79 let) má omezenou pohyblivost a nezvládá některé běžné činnosti
+            (například hygienu a přípravu jídla). Dcera jí pomáhá, ale začíná být vyčerpaná. Rodina
+            slyšela o příspěvku na péči a službách, ale neví, kde začít.
+          </CareScenario>
+          <CareScenario
+            title="SITUACE 3 – „Důchod nestačí a náklady rostou“"
+            :image="imgSit3"
+            :activity="decision3"
+          >
+            Pan Karel (76 let) žije sám a většinu příjmů tvoří starobní důchod. V posledních měsících
+            mu výrazně vzrostly výdaje (bydlení, energie, doplatky na léky). Začíná omezovat důležité
+            věci, protože se bojí, že nezaplatí nájem. Neví, jaké dávky nebo poradenství může využít.
+          </CareScenario>
         </ol>
 
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
@@ -513,17 +502,6 @@ const checklistItems = [
 </template>
 
 <style scoped>
-.term-grid {
-  & > li {
-    @apply h-full flex flex-col;
-
-    & lightbox {
-      @apply border-none;
-      max-height: 50vh;
-    }
-  }
-}
-
 .checklist {
   @apply ml-4 flex flex-col gap-4;
 

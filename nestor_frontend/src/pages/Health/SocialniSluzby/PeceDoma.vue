@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import DecisionActivity from '@/components/DecisionActivity.vue'
+import CareScenario from './CareScenario.vue'
 import type { DecisionQuestion } from '@/models/decisionActivity'
 import Highlight from '@/components/Highlight.vue'
 import Breadcrumbs from '@/components/Breadcrumbs.vue'
@@ -16,7 +16,6 @@ import {
 } from '@/models/models'
 import { ref } from 'vue'
 import Crossword from '@/components/Crossword.vue'
-import ImgLightbox from '@/components/ImgLightbox.vue'
 import imgO1 from '@/assets/health/socialni-sluzby/o1.png'
 import imgO2 from '@/assets/health/socialni-sluzby/o2.png'
 import imgO3 from '@/assets/health/socialni-sluzby/o3.png'
@@ -347,37 +346,28 @@ const checklistItems = [
           Cílem není testovat správnost odpovědí, ale pomoci zorientovat se v možnostech podpory. Ke
           každé odpovědi se zobrazí vysvětlení.
         </p>
-        <ol class="term-grid health ml-4">
-          <li>
-            <div class="font-bold">SITUACE 1 - „Začíná to doma být náročné?“</div>
-            <div class="grid grid-cols-3 space-x-3">
-              <p class="my-auto col-span-2">
-                Paní Marie (72 let) žije sama ve svém bytě. Poslední dobou je pro ni obtížnější
-                uklízet, nakupovat a někdy potřebuje pomoc i s osobní hygienou. Nechce se stěhovat a
-                přeje si zůstat doma co nejdéle.
-              </p>
-              <img-lightbox class="grow object-contain col-span-1" :src="imgO1" />
-            </div>
-            <DecisionActivity :activity="decision1" hide-correctness />
-          </li>
-          <li>
-            <div class="font-bold">SITUACE 2 - „Pečující potřebuje pauzu“</div>
-            <p>
-              Pan Novák (78 let) je po mozkové příhodě a žije doma. O každodenní péči se stará jeho
-              dcera, která je dlouhodobě vyčerpaná a potřebuje si občas odpočinout.
-            </p>
-            <img-lightbox class="grow object-contain" :src="imgO2" />
-            <DecisionActivity :activity="decision2" hide-correctness />
-          </li>
-          <li>
-            <div class="font-bold">SITUACE 3 - „Zdravotní péče doma“</div>
-            <p>
-              Paní Eva (75 let) byla propuštěna z nemocnice. Potřebuje pravidelné převazy a kontrolu
-              zdravotního stavu, ale docházení do ambulance je pro ni fyzicky náročné.
-            </p>
-            <img-lightbox class="grow object-contain" :src="imgO3" />
-            <DecisionActivity :activity="decision3" hide-correctness />
-          </li>
+        <ol class="mb-8 grid gap-6" role="list">
+          <CareScenario
+            title="SITUACE 1 - „Začíná to doma být náročné?“"
+            :image="imgO1"
+            :activity="decision1"
+          >
+            Paní Marie (72 let) žije sama ve svém bytě. Poslední dobou je pro ni obtížnější uklízet,
+            nakupovat a někdy potřebuje pomoc i s osobní hygienou. Nechce se stěhovat a přeje si zůstat
+            doma co nejdéle.
+          </CareScenario>
+          <CareScenario
+            title="SITUACE 2 - „Pečující potřebuje pauzu“"
+            :image="imgO2"
+            :activity="decision2"
+          >
+            Pan Novák (78 let) je po mozkové příhodě a žije doma. O každodenní péči se stará jeho
+            dcera, která je dlouhodobě vyčerpaná a potřebuje si občas odpočinout.
+          </CareScenario>
+          <CareScenario title="SITUACE 3 - „Zdravotní péče doma“" :image="imgO3" :activity="decision3">
+            Paní Eva (75 let) byla propuštěna z nemocnice. Potřebuje pravidelné převazy a kontrolu
+            zdravotního stavu, ale docházení do ambulance je pro ni fyzicky náročné.
+          </CareScenario>
         </ol>
 
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
@@ -482,14 +472,6 @@ const checklistItems = [
 </template>
 
 <style scoped>
-.box {
-  @apply font-semibold border rounded-lg border-health-500 my-auto p-4;
-}
-
-lightbox {
-  @apply border border-health-500 rounded-lg mx-auto mt-2;
-}
-
 #phishing-list,
 #tip-list {
   @apply grid md:grid-cols-2 gap-2;
@@ -507,17 +489,6 @@ lightbox {
 
     &::marker {
       @apply text-xl text-health-800;
-    }
-  }
-}
-
-.term-grid {
-  & > li {
-    @apply h-full flex flex-col;
-
-    & lightbox {
-      @apply border-none;
-      max-height: 50vh;
     }
   }
 }
