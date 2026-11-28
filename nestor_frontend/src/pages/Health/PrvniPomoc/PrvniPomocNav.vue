@@ -3,13 +3,15 @@ import TopicCard from '@/components/TopicCard.vue'
 import Breadcrumbs from '@/components/Breadcrumbs.vue'
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome'
 import {
-  faBurn,
+  faBolt,
+  faBone,
+  faFireFlameSimple,
   faHeartPulse,
   faKitMedical,
   faSkullCrossbones,
 } from '@fortawesome/free-solid-svg-icons'
 
-const topics1 = [
+const topics = [
   {
     title: 'Základní informace o první pomoci',
     description: 'Co je první pomoc, proč je důležitá a jak se zachovat v krizové situaci',
@@ -17,10 +19,10 @@ const topics1 = [
     icon: faKitMedical,
   },
   {
-    title: 'Úrazy a popáleniny',
-    description: 'Jak poskytnout první pomoc při úrazech, oděrkách a popáleninách',
-    link: '/zdravotni/prvni-pomoc/urazy-popaleniny',
-    icon: faBurn,
+    title: 'Kardiopulmonální resuscitace',
+    description: 'Jak správně provádět kardiopulmonální resuscitaci (KPR) a zachránit život',
+    link: '/zdravotni/prvni-pomoc/kpr',
+    icon: faHeartPulse,
   },
   {
     title: 'Otravy',
@@ -28,14 +30,23 @@ const topics1 = [
     link: '/zdravotni/prvni-pomoc/otravy',
     icon: faSkullCrossbones,
   },
-]
-
-const topics2 = [
   {
-    title: 'Kardiopulmonální resuscitace',
-    description: 'Jak správně provádět kardiopulmonální resuscitaci (KPR) a zachránit život',
-    link: '/zdravotni/prvni-pomoc/kpr',
-    icon: faHeartPulse,
+    title: 'Úraz elektrickým proudem',
+    description: 'Jak poznat následky zásahu proudem a bezpečně poskytnout první pomoc',
+    link: '/zdravotni/prvni-pomoc/uraz-elektrickym-proudem',
+    icon: faBolt,
+  },
+  {
+    title: 'Popáleniny a omrzliny',
+    description: 'Jak poznat poranění teplem či chladem a poskytnout první pomoc',
+    link: '/zdravotni/prvni-pomoc/popaleniny-a-omrzliny',
+    icon: faFireFlameSimple,
+  },
+  {
+    title: 'Zlomeniny',
+    description: 'Jak poznat zlomeninu a co dělat při podezření na ni',
+    link: '/zdravotni/prvni-pomoc/zlomeniny',
+    icon: faBone,
   },
 ]
 </script>
@@ -70,29 +81,15 @@ const topics2 = [
       </div>
     </div>
     <div class="w-full lg:w-4/5 xl:3/5 max-w-6xl mx-auto px-4">
-      <div class="flex flex-col gap-2">
-        <div
-          class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2 w-full px-2 mt-4 lg:-mt-20"
-        >
-          <TopicCard
-            v-for="value in topics1"
-            :key="value.title"
-            :description="value.description"
-            :icon="value.icon"
-            :title="value.title"
-            :link="value.link"
-          />
-        </div>
-        <div class="w-full px-2">
-          <TopicCard
-            v-for="value in topics2"
-            :key="value.title"
-            :description="value.description"
-            :icon="value.icon"
-            :title="value.title"
-            :link="value.link"
-          />
-        </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2 w-full px-2 mt-4 lg:-mt-20">
+        <TopicCard
+          v-for="topic in topics"
+          :key="topic.link"
+          :description="topic.description"
+          :icon="topic.icon"
+          :title="topic.title"
+          :link="topic.link"
+        />
       </div>
     </div>
   </div>
