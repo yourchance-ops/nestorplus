@@ -264,17 +264,18 @@ public class UserController(IConfiguration configuration, IClock clock, UserMana
 
     private async Task<string> GetAccessTokenAsync(User user)
     {
-        var userRoles = await userManager.GetRolesAsync(user) ?? [];
+        var userRoles = await userManager.GetRolesAsync(user);
+        var claims = new List<Claim>
+        {
+            new(ClaimTypes.NameIdentifier, user.Id.ToString()),
+            new("security_stamp", await userManager.GetSecurityStampAsync(user))
+        };
+        claims.AddRange(userRoles.Select(role => new Claim(ClaimTypes.Role, role)));
 
         SymmetricSecurityKey signInKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(configuration["JWT:Secret"]!));
         SecurityTokenDescriptor tokenDescriptor = new SecurityTokenDescriptor
         {
-            Subject = new ClaimsIdentity(
-            [
-                    new Claim(ClaimTypes.NameIdentifier, user.Id.ToString()),
-                    new Claim("security_stamp", await userManager.GetSecurityStampAsync(user)),
-                    new Claim(ClaimTypes.Role, userRoles.FirstOrDefault(string.Empty))
-            ]),
+            Subject = new ClaimsIdentity(claims),
             Expires = DateTime.UtcNow.AddMinutes(configuration.GetValue<int>("JWT:AccessTokenExpirationMinutes")),
             SigningCredentials = new SigningCredentials(signInKey, SecurityAlgorithms.HmacSha256Signature)
         };

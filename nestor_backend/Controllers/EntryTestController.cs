@@ -5,6 +5,7 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using Nestor.Data;
 using Nestor.Models.Pgn;
+using Nestor.Models.Users;
 using Nestor.Services;
 using Nestor.ViewModels.EntryTest;
 using NodaTime;
@@ -56,7 +57,10 @@ public class EntryTestController(IClock clock, NestorDbContext context, IPGNServ
     {
         var userId = Guid.Parse(User.FindFirst(ClaimTypes.NameIdentifier)!.Value);
 
-        var completed = await context.EntryTests.AnyAsync(e => e.UserId == userId);
+        var completed = User.IsInRole(Roles.Admin)
+            || User.IsInRole(Roles.ResearchData)
+            || User.IsInRole(Roles.Export)
+            || await context.EntryTests.AnyAsync(e => e.UserId == userId);
 
         return Ok(new { completed });
     }
