@@ -96,6 +96,8 @@ async function submit() {
           </div>
 
           <form
+            id="login-form"
+            method="post"
             class="w-full bg-white border border-gray-200 rounded-3xl shadow-md p-6 md:p-8 flex flex-col gap-2"
             v-on:submit.prevent="submit"
           >
@@ -105,6 +107,7 @@ async function submit() {
             <div class="flex flex-col gap-1">
               <label class="text-gray-700" for="username">Uživatelské jméno nebo e-mail</label>
               <input
+                id="username"
                 v-model="username"
                 required="true"
                 autocomplete="username"
@@ -117,8 +120,9 @@ async function submit() {
             </div>
 
             <div class="flex flex-col gap-1">
-              <label class="text-gray-700" for="password">Heslo</label>
+              <label class="text-gray-700" for="current-password">Heslo</label>
               <input
+                id="current-password"
                 v-model="password"
                 required="true"
                 autocomplete="current-password"

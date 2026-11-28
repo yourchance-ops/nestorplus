@@ -158,12 +158,15 @@ async function submit() {
 
           <form
             v-if="!isInput && !accountCreated"
+            id="register-form"
+            method="post"
             v-on:submit.prevent="submit"
             class="w-full bg-white border border-gray-200 rounded-3xl shadow-md p-6 md:p-8 flex flex-col gap-2"
           >
             <div class="flex flex-col gap-1">
-              <label class="text-gray-700" for="username">Uživatelské jméno</label>
+              <label class="text-gray-700" for="register-username">Uživatelské jméno</label>
               <input
+                id="register-username"
                 v-model="username"
                 required="true"
                 autocomplete="username"
@@ -171,7 +174,7 @@ async function submit() {
                 spellcheck="false"
                 class="border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-primary-300 focus:border-primary-500"
                 type="text"
-                name="username"
+                name="register-username"
               />
               <p
                 v-if="normalizedUsername && normalizedUsername !== username.trim()"
@@ -183,15 +186,16 @@ async function submit() {
             </div>
 
             <div class="flex flex-col gap-1">
-              <label class="text-gray-700" for="password">Heslo</label>
+              <label class="text-gray-700" for="new-password">Heslo</label>
               <div class="relative">
                 <input
+                  id="new-password"
                   v-model="password"
                   required="true"
                   autocomplete="new-password"
                   class="border border-gray-300 rounded-lg p-3 pr-12 w-full focus:outline-none focus:ring-2 focus:ring-primary-300 focus:border-primary-500"
                   :type="showPassword ? 'text' : 'password'"
-                  name="password"
+                  name="new-password"
                 />
                 <button
                   type="button"
@@ -205,8 +209,9 @@ async function submit() {
             </div>
 
             <div class="flex flex-col gap-1">
-              <label class="text-gray-700" for="email">Email</label>
+              <label class="text-gray-700" for="register-email">Email</label>
               <input
+                id="register-email"
                 v-model="email"
                 placeholder="(nepovinné)"
                 autocomplete="email"
