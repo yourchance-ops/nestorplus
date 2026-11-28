@@ -18,6 +18,7 @@ import {
   faPuzzlePiece,
   faScaleBalanced,
   faUtensils,
+  faVideo,
 } from '@fortawesome/free-solid-svg-icons'
 
 const bmiText = [
@@ -69,14 +70,7 @@ const factors = [
         ]"
         class="mb-4"
       />
-      <h1 class="flex items-center gap-3">
-        <FontAwesomeIcon
-          :icon="faScaleBalanced"
-          class="box-content size-5 shrink-0 rounded-2xl bg-health-50 p-3 text-health-700"
-          aria-hidden="true"
-        />
-        Nadváha a obezita
-      </h1>
+      <h1>Nadváha a obezita</h1>
       <div class="box health !bg-health-50 !p-5 !font-normal md:!p-7">
         <p>
           Věděli jste, že obezita patří k nejzávažnějším civilizačním onemocněním? Její vznik je do
@@ -99,7 +93,10 @@ const factors = [
         </p>
       </div>
 
-      <h2>Videoprezentace</h2>
+      <h2 class="flex items-baseline gap-3">
+        <FontAwesomeIcon :icon="faVideo" class="text-health-600" aria-hidden="true" />
+        <span>Videoprezentace</span>
+      </h2>
       <VideoWithTelemetry
         :src="videoSrc"
         :subtitles="{ src: subtitlesSrc, language: 'cs', label: 'Čeština' }"
@@ -138,7 +135,7 @@ const factors = [
       </h2>
       <p>Začít se dá v každém věku:</p>
       <h3>Co se svou hmotností mohu udělat?</h3>
-      <ol class="weight-tips grid list-decimal gap-3 md:grid-cols-2">
+      <ol class="weight-tips grid list-inside list-decimal gap-3 md:grid-cols-2">
         <li class="box health md:col-span-2">
           Krokem je snažit se udržet vhodnou hmotnost – to je takovou, která bude přiměřená k věku,
           pohlaví, výšce, k vašemu konstitučnímu typu (ne každému sluší určitá tabulková hmotnost).
@@ -175,6 +172,6 @@ const factors = [
 }
 
 .weight-tips > li {
-  @apply h-full py-5 pl-10 pr-5 font-normal marker:font-bold marker:text-health-700;
+  @apply h-full p-5 font-normal marker:font-bold marker:text-health-700;
 }
 </style>

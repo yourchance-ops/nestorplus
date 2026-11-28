@@ -10,6 +10,13 @@ The main frontend is a Vue 3, Vite, and TypeScript SPA. See the [frontend README
 - Use local npm checks and `npm run preview` for frontend-only verification. Do not run a full Docker build for this.
 - Do not create or add tests.
 
+If local `.mp4` or `.vtt` files are missing, set `VITE_VIDEO_BASE_URL` so Vite resolves video and subtitle imports to hosted URLs. For local playback, set it in the ignored `.env.local` to a media server that serves files at the same paths relative to `src/assets/`. For a build check that does not need playback, use a placeholder URL for the current PowerShell session.
+
+```powershell
+$env:VITE_VIDEO_BASE_URL = 'https://media.example.invalid/'
+npm run build
+```
+
 ## Architecture
 
 `src/main.ts` mounts the Vue app with Pinia and Vue Router. The `@` alias resolves to `src/` in `vite.config.ts` and `tsconfig.app.json`. The router uses HTML5 history, so the static host must fall back to `index.html` for client-side routes.
@@ -29,7 +36,7 @@ The `NestorCategories` enum in `src/models/models.ts` maps slugs to colors; `get
 
 ## Backend / API
 
-- Axios uses `VITE_API_ENDPOINT` as its base URL. Set it in the ignored `.env.local` for local development. `VITE_VIDEO_BASE_URL` controls whether Vite resolves `.mp4` and `.vtt?url` imports to hosted URLs.
+- Axios uses `VITE_API_ENDPOINT` as its base URL. Set it in the ignored `.env.local` for local development.
 - `src/services/auth.ts` owns sign-in, account registration, sign-out, and guest mode. Use `src/services/storage.ts` for browser storage. The shared Axios instance in `src/services/api.ts` attaches the access token and coordinates token refresh across requests that return `401`.
 - The telemetry service posts to `event` for signed-in users. The router excludes password recovery pages from navigation telemetry because reset links contain credentials. `src/App.vue` records external-link clicks.
 

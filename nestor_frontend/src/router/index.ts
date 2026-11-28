@@ -239,10 +239,22 @@ const routes: RouteRecordRaw[] = [
         meta: { title: 'Základní informace o první pomoci', requiresAuth: true },
       },
       {
-        path: '/zdravotni/prvni-pomoc/urazy-popaleniny',
-        name: 'PrvniPomocUrazyPopaleniny',
-        component: () => import('../pages/Health/PrvniPomoc/UrazyPopaleniny.vue'),
-        meta: { title: 'Úrazy a popáleniny', requiresAuth: true },
+        path: '/zdravotni/prvni-pomoc/uraz-elektrickym-proudem',
+        name: 'PrvniPomocUrazElektrickymProudem',
+        component: () => import('../pages/Health/PrvniPomoc/UrazElektrickymProudem.vue'),
+        meta: { title: 'Úraz elektrickým proudem', requiresAuth: true },
+      },
+      {
+        path: '/zdravotni/prvni-pomoc/popaleniny-a-omrzliny',
+        name: 'PrvniPomocPopaleninyOmrzliny',
+        component: () => import('../pages/Health/PrvniPomoc/PopaleninyOmrzliny.vue'),
+        meta: { title: 'Popáleniny a omrzliny', requiresAuth: true },
+      },
+      {
+        path: '/zdravotni/prvni-pomoc/zlomeniny',
+        name: 'PrvniPomocZlomeniny',
+        component: () => import('../pages/Health/PrvniPomoc/Zlomeniny.vue'),
+        meta: { title: 'Zlomeniny', requiresAuth: true },
       },
       {
         path: '/zdravotni/prvni-pomoc/otravy',

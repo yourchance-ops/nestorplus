@@ -11,7 +11,7 @@ import {
   WordMatchPair,
 } from '@/models/models'
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome'
-import { faOilCan, faLightbulb, faLink } from '@fortawesome/free-solid-svg-icons'
+import { faLightbulb, faLink, faSeedling } from '@fortawesome/free-solid-svg-icons'
 
 const missingWords = [
   'nervů',
@@ -104,7 +104,7 @@ const quizResults: QuizResult[] = [
       ></breadcrumbs>
       <div class="w-full">
         <h1 class="font-semibold">
-          <font-awesome-icon class="text-health-500 mr-2" :icon="faOilCan" />
+          <font-awesome-icon class="text-health-500 mr-2" :icon="faSeedling" />
           Tuky, ořechy a semínka - „tuky nejsou vždy nepřítelem“
         </h1>
         <p>

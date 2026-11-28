@@ -2,20 +2,28 @@
 import TopicCard from '@/components/TopicCard.vue'
 import Breadcrumbs from '@/components/Breadcrumbs.vue'
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome'
-import { faCarrot, faSun, faAppleWhole, faCubesStacked } from '@fortawesome/free-solid-svg-icons'
+import {
+  faBacon,
+  faBreadSlice,
+  faCarrot,
+  faDrumstickBite,
+  faGlassWater,
+  faPills,
+  faSeedling,
+} from '@fortawesome/free-solid-svg-icons'
 
 const topics1 = [
   {
     title: 'Pečivo a vláknina',
     description: 'Energie bez výkyvů',
     link: '/zdravotni/vyziva/pecivo-vlaknina',
-    icon: faSun,
+    icon: faBreadSlice,
   },
   {
     title: 'Tuky, ořechy a semínka',
     description: 'Tuky nejsou vždy nepřítelem',
     link: '/zdravotni/vyziva/tuky-orechy-seminka',
-    icon: faAppleWhole,
+    icon: faSeedling,
   },
 ]
 
@@ -24,19 +32,19 @@ const topics2 = [
     title: 'Pitný režim',
     description: 'Jasná hlava, jisté nohy',
     link: '/zdravotni/vyziva/pitny-rezim',
-    icon: faAppleWhole,
+    icon: faGlassWater,
   },
   {
     title: 'Bílkoviny',
     description: 'Svaly, imunita i síla',
     link: '/zdravotni/vyziva/bilkoviny',
-    icon: faCubesStacked,
+    icon: faDrumstickBite,
   },
   {
     title: 'Masné výrobky',
     description: 'Jak je jíst chytře a s klidem',
     link: '/zdravotni/vyziva/masne-vyrobky',
-    icon: faCubesStacked,
+    icon: faBacon,
   },
 ]
 
@@ -45,14 +53,14 @@ const topics3 = [
     title: 'Zelenina a ovoce',
     description: 'Energie, imunita, trávení',
     link: '/zdravotni/vyziva/zelenina-ovoce',
-    icon: faSun,
+    icon: faCarrot,
   },
 
   {
     title: 'Vitamíny a mikroživiny',
     description: '3 pilíře zdravé výživy',
     link: '/zdravotni/vyziva/vitaminy-mikroziviny',
-    icon: faCubesStacked,
+    icon: faPills,
   },
 ]
 </script>
