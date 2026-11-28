@@ -188,36 +188,43 @@
     {
      "oblast": "Úřady a životní situace",
      "nazev": "Portál veřejné správy",
+     "popis": "Informace o službách státu a návody, jak vyřídit běžné záležitosti na úřadech.",
      "adresa": "https://portal.gov.cz"
     },
     {
      "oblast": "Zdraví a nemoci",
      "nazev": "Národní zdravotnický informační portál",
+     "popis": "Články o nemocech, prevenci a péči o zdraví.",
      "adresa": "https://www.nzip.cz"
     },
     {
      "oblast": "Důchody",
      "nazev": "Česká správa sociálního zabezpečení",
+     "popis": "Informace o nároku na důchod a o tom, jak o něj požádat.",
      "adresa": "https://www.cssz.cz"
     },
     {
      "oblast": "Počasí a výstrahy",
      "nazev": "Český hydrometeorologický ústav",
+     "popis": "Předpověď počasí, radarové snímky a výstrahy před nebezpečnými jevy.",
      "adresa": "https://www.chmi.cz"
     },
     {
      "oblast": "Vlaky a autobusy",
      "nazev": "Jízdní řády IDOS",
+     "popis": "Vyhledávání spojů podle místa odjezdu, cíle a času cesty.",
      "adresa": "https://idos.cz"
     },
     {
      "oblast": "Ověření zprávy",
      "nazev": "Manipulátoři.cz",
+     "popis": "Články, které prověřují tvrzení a zprávy šířené na internetu.",
      "adresa": "https://manipulatori.cz"
     },
     {
      "oblast": "Ověření výroků",
      "nazev": "Demagog.cz",
+     "popis": "Ověřování výroků politiků a tvrzení šířených na sociálních sítích.",
      "adresa": "https://demagog.cz"
     }
    ],

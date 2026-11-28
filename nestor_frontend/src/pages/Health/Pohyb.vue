@@ -2,14 +2,9 @@
 import Highlight from '@/components/Highlight.vue'
 import Breadcrumbs from '@/components/Breadcrumbs.vue'
 import PointQuiz from '@/components/PointQuiz.vue'
+import SupplementaryLinkCard from '@/components/SupplementaryLinkCard.vue'
 import TextDragActivity from '@/components/TextDragActivity.vue'
-import {
-  getColor,
-  QuizPointAnswer,
-  QuizPointQuestion,
-  TextDragSpan,
-  TextDragSpanType,
-} from '@/models/models'
+import { QuizPointAnswer, QuizPointQuestion, TextDragSpan, TextDragSpanType } from '@/models/models'
 import { ref } from 'vue'
 import VideoWithTelemetry from '@/components/VideoWithTelemetry.vue'
 import zakladni from '@/assets/health/pohyb/cviceni-zidle-zakladni.mp4'
@@ -18,7 +13,6 @@ import {
   faClipboardList,
   faLightbulb,
   faPersonWalking,
-  faUpRightFromSquare,
   faVideoCamera,
 } from '@fortawesome/free-solid-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome'
@@ -211,36 +205,7 @@ function quizComplete(points: number[]) {
           <h2 id="pohyb-recommended-links" class="mt-0">Doporučené odkazy</h2>
           <ul class="grid gap-4 md:grid-cols-2">
             <li v-for="link in recommendedLinks" :key="link.href">
-              <a
-                :href="link.href"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="group flex h-full items-start gap-2.5 rounded-xl border bg-white p-3 transition-shadow hover:shadow-md focus-visible:ring-2 focus-visible:ring-offset-2 sm:gap-3 sm:p-4"
-                :class="[getColor('border', '200', 'health'), getColor('ring', '650', 'health')]"
-              >
-                <span
-                  class="grid h-8 w-8 shrink-0 place-items-center rounded-lg sm:h-10 sm:w-10 sm:text-lg"
-                  :class="[getColor('bg', '100', 'health'), getColor('text', '750', 'health')]"
-                >
-                  <FontAwesomeIcon :icon="link.icon" aria-hidden="true" />
-                </span>
-                <span class="flex min-w-0 flex-1 flex-col self-stretch break-words">
-                  <span class="block text-lg font-semibold leading-snug group-hover:underline">
-                    {{ link.title }}
-                  </span>
-                  <span class="mt-1 block text-gray-700">{{ link.description }}</span>
-                  <span class="mt-auto pt-2 text-sm font-medium text-gray-700">{{
-                    link.source
-                  }}</span>
-                </span>
-                <FontAwesomeIcon
-                  :icon="faUpRightFromSquare"
-                  class="mt-1 shrink-0 text-sm"
-                  :class="getColor('text', '750', 'health')"
-                  aria-hidden="true"
-                />
-                <span class="sr-only">(otevře se na nové kartě)</span>
-              </a>
+              <SupplementaryLinkCard v-bind="link" class="h-full" new-tab />
             </li>
           </ul>
         </section>

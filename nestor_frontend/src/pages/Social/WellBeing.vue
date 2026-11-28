@@ -2,6 +2,7 @@
 import Breadcrumbs from '@/components/Breadcrumbs.vue'
 import Highlight from '@/components/Highlight.vue'
 import ImgLightbox from '@/components/ImgLightbox.vue'
+import SupplementaryLinkCard from '@/components/SupplementaryLinkCard.vue'
 import imgE1 from '@/assets/social/well-being/e1.png'
 import imgE2 from '@/assets/social/well-being/e2.png'
 import imgE3 from '@/assets/social/well-being/e3.png'
@@ -183,11 +184,23 @@ import imgBrain from '@/assets/social/well-being/brain.jpg'
         <li>Hledat u druhých jen potvrzení, místo reálné pomoci.</li>
       </ul>
 
-      <p>
-        1 - Felcmanová, L. (2023). Wellbeing ve škole. Jak na pozitivní přístup k učení a k životu.
-        Partnerství pro vzdělávání 2030+ Praha.
-        <a href="https://www.wellbeingveskole.cz">https://www.wellbeingveskole.cz</a>
-      </p>
+      <section aria-labelledby="well-being-source" class="my-8">
+        <h2 id="well-being-source" class="mt-0">Zdroj</h2>
+        <ul class="grid gap-4 md:grid-cols-2">
+          <li>
+            <SupplementaryLinkCard
+              href="https://www.wellbeingveskole.cz"
+              title="Wellbeing ve škole"
+              description="Články a videa o tom, jak podpořit duševní pohodu dětí a mladých lidí ve škole."
+              source="Partnerství pro vzdělávání 2030+"
+            />
+          </li>
+        </ul>
+        <p class="mt-3 text-sm text-gray-700">
+          1 - Felcmanová, L. (2023). Wellbeing ve škole. Jak na pozitivní přístup k učení a k životu.
+          Partnerství pro vzdělávání 2030+ Praha.
+        </p>
+      </section>
     </div>
   </div>
 </template>

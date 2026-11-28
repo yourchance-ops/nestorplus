@@ -2,6 +2,7 @@
 import Highlight from '@/components/Highlight.vue'
 import Breadcrumbs from '@/components/Breadcrumbs.vue'
 import SequentialQuiz from '@/components/SequentialQuiz.vue'
+import SupplementaryLinkCard from '@/components/SupplementaryLinkCard.vue'
 import type { QuizQuestion, QuizResult } from '@/models/models'
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome'
 import {
@@ -31,6 +32,39 @@ import {
   faEdit,
   faBan,
 } from '@fortawesome/free-solid-svg-icons'
+
+const supplementaryLinks = [
+  {
+    title: 'Nakupování v EU',
+    description: 'Přehled spotřebitelských práv při nakupování v zemích Evropské unie.',
+    source: 'Evropská komise – Vaše Evropa',
+    href: 'https://europa.eu/youreurope/citizens/consumers/shopping/index_cs.htm',
+  },
+  {
+    title: 'Rady pro spotřebitele',
+    description: 'Informace o reklamacích, rizikových e-shopech a řešení sporů s prodejci.',
+    source: 'Česká obchodní inspekce',
+    href: 'https://www.coi.cz/pro-spotrebitele/',
+  },
+  {
+    title: 'Spotřebitelské články',
+    description: 'Články o spotřebitelských právech a recenze finančních služeb.',
+    source: 'Spotrebitele.info',
+    href: 'https://www.spotrebitele.info/',
+  },
+  {
+    title: 'Bezpečnost na internetu',
+    description: 'Rady a vzdělávací materiály k bezpečnému používání internetu.',
+    source: 'Bezpečný internet',
+    href: 'https://www.bezpecnyinternet.cz/',
+  },
+  {
+    title: 'DigComp 3.0 – Evropský rámec digitálních kompetencí',
+    description: 'Publikace o znalostech a dovednostech potřebných pro život v digitálním světě.',
+    source: 'Společné výzkumné středisko Evropské komise (JRC)',
+    href: 'https://publications.jrc.ec.europa.eu/repository/handle/JRC144121',
+  },
+]
 
 const quiz: QuizQuestion[] = [
   {
@@ -147,51 +181,14 @@ const results: QuizResult[] = [
           </li>
         </ul>
 
-        <div class="box digital p-4">
-          <div class="text-lg font-semibold mb-2">📖 Odborné zdroje a užitečné odkazy</div>
-          <p>
-            <strong>Evropská komise – práva spotřebitelů:</strong><br />
-            <a
-              href="https://europa.eu/youreurope/citizens/consumers/shopping/index_cs.htm"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              europa.eu/youreurope – Nakupování v EU
-            </a>
-          </p>
-          <p>
-            <strong>Česká obchodní inspekce:</strong><br />
-            <a
-              href="https://www.coi.cz/pro-spotrebitele/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              coi.cz – Rady pro spotřebitele
-            </a>
-          </p>
-          <p>
-            <strong>Sdružení obrany spotřebitelů (SOS):</strong><br />
-            <a href="https://www.spotrebitele.info/" target="_blank" rel="noopener noreferrer">
-              spotrebitele.info – Poradna a informace
-            </a>
-          </p>
-          <p>
-            <strong>Bezpečný internet:</strong><br />
-            <a href="https://www.bezpecnyinternet.cz/" target="_blank" rel="noopener noreferrer">
-              bezpecnyinternet.cz – Prevence a vzdělávání
-            </a>
-          </p>
-          <p>
-            <strong>DigComp 3.0 – Evropský rámec digitálních kompetencí:</strong><br />
-            <a
-              href="https://publications.jrc.ec.europa.eu/repository/handle/JRC144121"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Publikace JRC (Joint Research Centre)
-            </a>
-          </p>
-        </div>
+        <section aria-labelledby="online-shopping-links" class="my-8">
+          <h2 id="online-shopping-links" class="mt-0">Odborné zdroje a užitečné odkazy</h2>
+          <ul class="grid gap-4 md:grid-cols-2">
+            <li v-for="link in supplementaryLinks" :key="link.href">
+              <SupplementaryLinkCard v-bind="link" class="h-full" new-tab />
+            </li>
+          </ul>
+        </section>
 
         <div>
           <span class="font-semibold">Vaše práva jako spotřebitele</span> jsou chráněna českým

@@ -3,6 +3,7 @@ import DecisionActivity from '@/components/DecisionActivity.vue'
 import type { DecisionQuestion } from '@/models/decisionActivity'
 import Highlight from '@/components/Highlight.vue'
 import Breadcrumbs from '@/components/Breadcrumbs.vue'
+import SupplementaryLinkCard from '@/components/SupplementaryLinkCard.vue'
 import TextDragActivity from '@/components/TextDragActivity.vue'
 import { TextDragSpan, TextDragSpanType } from '@/models/models'
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome'
@@ -23,16 +24,23 @@ import imgInfo from '@/assets/finance/l6/L6_infogr2_kde-hledat-info.png'
 
 const calculators = [
   {
-    title: 'Kalkulačka investic (Finboss.io)',
-    url: 'https://finboss.io/trhy/kalkulacky/slozene-uroceni',
+    title: 'Kalkulačka složeného úročení',
+    description: 'Odhad vývoje jednorázové i pravidelné investice po započtení poplatků a inflace.',
+    source: 'FinBoss.io',
+    href: 'https://finboss.io/trhy/kalkulacky/slozene-uroceni',
   },
   {
-    title: 'Kalkulačka spoření a investic (Peníze.cz)',
-    url: 'https://www.penize.cz/kalkulacky',
+    title: 'Kalkulačky spoření a investic',
+    description:
+      'Přehled nástrojů pro výpočty zhodnocení úspor, investic a dalších osobních financí.',
+    source: 'Peníze.cz',
+    href: 'https://www.penize.cz/kalkulacky',
   },
   {
-    title: 'Kalkulačka složeného úročení (Finance.cz)',
-    url: 'https://www.finance.cz/kalkulacky',
+    title: 'Finanční kalkulačky',
+    description: 'Přehled kalkulaček pro spoření, úvěry, důchody a další finanční výpočty.',
+    source: 'Finance.cz',
+    href: 'https://www.finance.cz/kalkulacky',
   },
 ]
 
@@ -163,25 +171,14 @@ const investmentDecision: DecisionQuestion = {
         </h2>
         <div>
           <div class="mb-3">Najdete na internetu:</div>
-          <ul class="grid gap-4 md:grid-cols-3 md:gap-6">
-            <li
-              v-for="calculator in calculators"
-              :key="calculator.url"
-              class="box calculator-card flex flex-col gap-4"
-            >
-              <div>
-                <div>{{ calculator.title }}</div>
-                <div class="mt-1 text-sm font-normal text-gray-600 [overflow-wrap:anywhere]">
-                  {{ calculator.url }}
-                </div>
-              </div>
-              <a
-                class="button finance mt-auto"
-                target="_blank"
-                rel="noopener noreferrer"
-                :href="calculator.url"
-                >Navštívit</a
-              >
+          <ul class="grid gap-4 md:grid-cols-2">
+            <li v-for="calculator in calculators" :key="calculator.href">
+              <SupplementaryLinkCard
+                v-bind="calculator"
+                :icon="faCalculator"
+                class="h-full"
+                new-tab
+              />
             </li>
           </ul>
           <div class="mt-3 text-center font-semibold">
@@ -270,10 +267,6 @@ const investmentDecision: DecisionQuestion = {
 <style scoped>
 .box {
   @apply font-semibold border rounded-3xl border-finance-300 shadow-sm my-auto p-4 bg-white;
-}
-
-.calculator-card {
-  @apply m-0 h-auto;
 }
 
 lightbox {

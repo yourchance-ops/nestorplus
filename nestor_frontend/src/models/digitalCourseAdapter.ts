@@ -13,7 +13,7 @@ interface CourseSource {
     nazev: string
     text: string[]
     tip: string
-    zdroje?: { nazev: string; adresa: string; oblast: string }[]
+    zdroje?: { nazev: string; adresa: string; oblast: string; popis: string }[]
     cviceni: {
       typ: string
       zadani: string
@@ -90,9 +90,10 @@ export function createDigitalCourse(
 
     if (lesson.zdroje) {
       result.links = lesson.zdroje.map((link) => ({
-        title: link.nazev,
+        title: link.oblast,
         href: link.adresa,
-        description: link.oblast,
+        description: link.popis,
+        source: link.nazev,
       }))
     }
     return result

@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import Highlight from '@/components/Highlight.vue'
 import Breadcrumbs from '@/components/Breadcrumbs.vue'
+import SupplementaryLinkCard from '@/components/SupplementaryLinkCard.vue'
 import TextDragActivity from '@/components/TextDragActivity.vue'
 import { TextDragSpan, TextDragSpanType } from '@/models/models'
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome'
@@ -22,6 +23,39 @@ import ImgLightbox from '@/components/ImgLightbox.vue'
 import imgProblem from '@/assets/finance/l7/L7_infogr1_Kdyz-prijde-fin-problem_v2.png'
 import imgBanka from '@/assets/finance/l7/L7_infogr2_kontakt-banka.png'
 import imgPolicie from '@/assets/finance/l7/L7_infogr3_kontakt-policie.png'
+
+const supplementaryLinks = [
+  {
+    title: 'Varování před finančními podvody',
+    description: 'Upozornění na podezřelé nabídky a na podvodníky, kteří se vydávají za bankéře.',
+    source: 'Česká národní banka',
+    href: 'https://www.cnb.cz',
+  },
+  {
+    title: 'Oznámení trestného činu',
+    description: 'Kontakty na policejní útvary a informace o tom, jak podat trestní oznámení.',
+    source: 'Policie České republiky',
+    href: 'https://www.policie.cz',
+  },
+  {
+    title: 'Řešení sporů s finančními institucemi',
+    description: 'Informace o mimosoudním řešení sporů a formuláře pro podání návrhu.',
+    source: 'Kancelář finančního arbitra',
+    href: 'https://www.finarbitr.cz',
+  },
+  {
+    title: 'Spotřebitelská poradna',
+    description: 'Rady k reklamacím, nákupům a dalším spotřebitelským problémům.',
+    source: 'dTest',
+    href: 'https://www.dtest.cz',
+  },
+  {
+    title: 'Pomoc pro děti a studenty',
+    description: 'Krizová pomoc a poradenství pro děti a studenty v obtížných situacích.',
+    source: 'Linka bezpečí',
+    href: 'https://linkabezpeci.cz',
+  },
+]
 
 const missingWords = ['BANKA', 'POLICIE', 'PODVOD', 'DŮKAZY', 'BLOKACE', 'POMOC']
 const spans = [
@@ -319,44 +353,32 @@ const spans = [
             </li>
           </ul>
         </div>
-        <h3>
-          <font-awesome-icon class="text-finance-500" :icon="faLifeRing"></font-awesome-icon> Zdroje
-          a odkazy
-        </h3>
-        <ul class="list-disc ml-4">
-          <li>
-            Česká národní banka (varování před podvody):
-            <a href="https://www.cnb.cz">https://www.cnb.cz</a>
-          </li>
-          <li>Policie ČR: <a href="https://www.policie.cz">https://www.policie.cz</a></li>
-          <li>Finanční arbitr: <a href="https://www.finarbitr.cz">https://www.finarbitr.cz</a></li>
-          <li>
-            Dtest (spotřebitelská poradna): <a href="https://www.dtest.cz">https://www.dtest.cz</a>
-          </li>
-          <li>
-            Linka bezpečí (senioři): <a href="https://linkabezpeci.cz">https://linkabezpeci.cz</a>
-          </li>
-          <li>
-            <div>
+        <section aria-labelledby="financial-crisis-links" class="my-8">
+          <h3 id="financial-crisis-links" class="mt-0">Zdroje a odkazy</h3>
+          <ul class="grid gap-4 md:grid-cols-2">
+            <li v-for="link in supplementaryLinks" :key="link.href">
+              <SupplementaryLinkCard v-bind="link" class="h-full" />
+            </li>
+          </ul>
+          <div class="mt-4">
+            <font-awesome-icon class="text-finance-500" :icon="faPhone"></font-awesome-icon>
+            Telefony:
+          </div>
+          <ul class="list-[circle] ml-4">
+            <li>
               <font-awesome-icon class="text-finance-500" :icon="faPhone"></font-awesome-icon>
-              Telefony:
-            </div>
-            <ul class="list-[circle] ml-4">
-              <li>
-                <font-awesome-icon class="text-finance-500" :icon="faPhone"></font-awesome-icon>
-                Policie: 158
-              </li>
-              <li>
-                <font-awesome-icon class="text-finance-500" :icon="faPhone"></font-awesome-icon>
-                Tísňová linka: 112
-              </li>
-              <li>
-                <font-awesome-icon class="text-finance-500" :icon="faPhone"></font-awesome-icon>
-                Infolinka banky (viz zadní stranu karty)
-              </li>
-            </ul>
-          </li>
-        </ul>
+              Policie: 158
+            </li>
+            <li>
+              <font-awesome-icon class="text-finance-500" :icon="faPhone"></font-awesome-icon>
+              Tísňová linka: 112
+            </li>
+            <li>
+              <font-awesome-icon class="text-finance-500" :icon="faPhone"></font-awesome-icon>
+              Infolinka banky (viz zadní stranu karty)
+            </li>
+          </ul>
+        </section>
         <Highlight class="mx-auto">
           <h2>
             <font-awesome-icon

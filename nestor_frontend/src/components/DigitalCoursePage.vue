@@ -8,6 +8,7 @@ import SequentialQuiz from '@/components/SequentialQuiz.vue'
 import SelfReflectionAssessment from '@/components/SelfReflectionAssessment.vue'
 import DigitalCourseNavigation from '@/components/DigitalCourseNavigation.vue'
 import DigitalCourseContents from '@/components/DigitalCourseContents.vue'
+import SupplementaryLinkCard from '@/components/SupplementaryLinkCard.vue'
 import { getDigitalCourseSteps, type DigitalCourse } from '@/models/digitalCourse'
 import { useCategoryTheme } from '@/composables/useCategoryTheme'
 import { useSelfReflectionAnswers } from '@/composables/useSelfReflectionAnswers'
@@ -103,24 +104,14 @@ const breadcrumbs = computed(() => [
           </p>
           <h1 class="mt-2">{{ lesson.title }}</h1>
           <p v-for="paragraph in lesson.paragraphs" :key="paragraph">{{ paragraph }}</p>
-          <div v-if="lesson.links" class="my-6">
-            <h2>Užitečné zdroje</h2>
-            <ul class="space-y-3">
-              <li v-for="link in lesson.links" :key="link.href" class="box digital !font-normal">
-                <p class="mb-1">{{ link.description }}</p>
-                <a
-                  :href="link.href"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="block break-words underline"
-                >
-                  <span class="font-semibold">{{ link.title }}</span
-                  ><br />
-                  {{ link.href }}
-                </a>
+          <section v-if="lesson.links?.length" class="my-8" aria-labelledby="course-links-title">
+            <h2 id="course-links-title" class="mt-0">Užitečné zdroje</h2>
+            <ul class="grid gap-4 md:grid-cols-2">
+              <li v-for="link in lesson.links" :key="link.href">
+                <SupplementaryLinkCard v-bind="link" class="h-full" new-tab />
               </li>
             </ul>
-          </div>
+          </section>
           <Highlight :hide-parrot="true"><strong>Tip:</strong> {{ lesson.tip }}</Highlight>
           <section v-if="lesson.cards" aria-labelledby="course-cards-title">
             <h2 id="course-cards-title">Vyzkoušejte si to</h2>

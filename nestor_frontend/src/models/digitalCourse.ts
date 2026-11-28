@@ -6,6 +6,7 @@ export interface CourseLink {
   title: string
   href: string
   description: string
+  source: string
 }
 
 export interface CourseCard {

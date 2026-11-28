@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import Breadcrumbs from '@/components/Breadcrumbs.vue'
+import SupplementaryLinkCard from '@/components/SupplementaryLinkCard.vue'
 import TextDragActivity from '@/components/TextDragActivity.vue'
 import { TextDragSpan, TextDragSpanType } from '@/models/models'
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome'
@@ -109,13 +110,14 @@ const missingWords = [
                 <b>1× za 2 roky</b> (nejdříve po uplynutí 23 měsíců). Nárok mají všechny osoby od 18
                 let.
               </div>
-              <a
-                class="mt-auto link-button bg-white text-rose-500 border-rose-500 hover:bg-rose-500 hover:border-rose-400"
+              <SupplementaryLinkCard
                 href="https://www.vzp.cz/pojistenci/prevence/preventivni-prohlidky/vseobecna-preventivni-prohlidka"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Více informací (vzp.cz)</a
-              >
+                title="Preventivní prohlídka u praktického lékaře"
+                description="Přehled vyšetření, která jsou součástí pravidelné preventivní prohlídky."
+                source="Všeobecná zdravotní pojišťovna"
+                class="mt-auto"
+                new-tab
+              />
             </div>
           </div>
           <div class="flex flex-col h-full border-orange-300 !bg-orange-50">
@@ -136,13 +138,13 @@ const missingWords = [
                 nebo genetická zátěž). Více informací je dostupných na stránkách
                 <b>České gastroenterologické společnosti</b>.
               </div>
-              <a
-                class="link-button bg-white text-orange-500 border-orange-500 hover:bg-orange-500 hover:border-orange-400"
+              <SupplementaryLinkCard
                 href="https://www.cgs-cls.cz/screening/program-vyhledavani-rakoviny-slinivky-brisni/"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Více informací (cgs-cls.cz)</a
-              >
+                title="Vyhledávání rakoviny slinivky břišní"
+                description="Informace o programu pro osoby s vysokým rizikem a o zapojených pracovištích."
+                source="Česká gastroenterologická společnost ČLS JEP"
+                new-tab
+              />
             </div>
           </div>
           <div class="flex flex-col h-full border-fuchsia-300 !bg-fuchsia-50">
@@ -159,13 +161,13 @@ const missingWords = [
                 <b>Ženy od 45 let</b> mají nárok na <b>mamografické vyšetření 1× za 2 roky</b>,
                 které je hrazeno z veřejného zdravotního pojištění.
               </div>
-              <a
-                class="link-button bg-white text-fuchsia-500 border-fuchsia-500 hover:bg-fuchsia-500 hover:border-fuchsia-400"
+              <SupplementaryLinkCard
                 href="https://www.mamo.cz"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Více informací (mamo.cz)
-              </a>
+                title="Screening rakoviny prsu"
+                description="Informace o mamografickém vyšetření, účasti v programu a pracovištích."
+                source="Mamo.cz"
+                new-tab
+              />
             </div>
           </div>
           <div class="flex flex-col h-full border-amber-300 !bg-amber-50">
@@ -185,13 +187,13 @@ const missingWords = [
                 <b>Gynekologická preventivní prohlídka 1× ročně</b> včetně cytologického vyšetření
                 děložního hrdla dle věku a aktuálních doporučení.
               </div>
-              <a
-                class="link-button bg-white text-amber-500 border-amber-500 hover:bg-amber-500 hover:border-amber-400"
+              <SupplementaryLinkCard
                 href="https://www.cervix.cz"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Více informací (cervix.cz)</a
-              >
+                title="Screening rakoviny děložního hrdla"
+                description="Informace o preventivních vyšetřeních a o tom, pro koho je program určen."
+                source="Cervix.cz"
+                new-tab
+              />
             </div>
           </div>
           <div class="flex flex-col h-full border-indigo-300 !bg-indigo-50">
@@ -212,13 +214,13 @@ const missingWords = [
                 vyšetření <b>PSA</b> (prostatického specifického antigenu) <b>z krve</b> v rámci
                 programu časného záchytu rakoviny prostaty.
               </div>
-              <a
-                class="link-button bg-white text-indigo-500 border-indigo-500 hover:bg-indigo-500 hover:border-indigo-400"
+              <SupplementaryLinkCard
                 href="https://www.prostascreening.cz"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Více informací (prostascreening.cz)</a
-              >
+                title="Časný záchyt rakoviny prostaty"
+                description="Informace o účasti v programu a o tom, jak vyšetření probíhá."
+                source="Prostascreening.cz"
+                new-tab
+              />
             </div>
           </div>
           <div class="flex flex-col h-full border-lime-400 !bg-lime-50">
@@ -237,13 +239,13 @@ const missingWords = [
                 dospívání do přibližně 40 let, kdy se toto onemocnění vyskytuje nejčastěji. Je
                 vhodné provádět jej <b>jednou měsíčně</b>.
               </div>
-              <a
-                class="link-button bg-white text-lime-600 border-lime-600 hover:bg-lime-600 hover:border-lime-500"
+              <SupplementaryLinkCard
                 href="https://www.loono.cz/rakovina-varlat"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Více informací (loono.cz)</a
-              >
+                title="Samovyšetření varlat"
+                description="Návod k samovyšetření a přehled změn, které je vhodné probrat s lékařem."
+                source="Loono"
+                new-tab
+              />
             </div>
           </div>
           <div class="flex flex-col h-full border-sky-300 !bg-sky-50">
@@ -262,13 +264,13 @@ const missingWords = [
                 dlouhodobého kouření (alespoň <b>20 balíčkoroků</b>), mohou po doporučení
                 praktického lékaře absolvovat screeningové vyšetření pomocí nízkodávkového CT plic.
               </div>
-              <a
-                class="link-button bg-white text-sky-500 border-sky-500 hover:bg-sky-500 hover:border-sky-400"
+              <SupplementaryLinkCard
                 href="https://www.prevenceproplice.cz"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Více informací (prevenceproplice.cz)</a
-              >
+                title="Časný záchyt rakoviny plic"
+                description="Informace o tom, komu je program určen a jak probíhá vyšetření plic."
+                source="Prevence pro plíce"
+                new-tab
+              />
             </div>
           </div>
           <div class="flex flex-col h-full border-emerald-400 !bg-emerald-50">
@@ -289,13 +291,13 @@ const missingWords = [
                 45-74 let v intervalu 1krát za dva roky (lze realizovat u praktického lékaře nebo gynekologa).
                 Vyšetření možné nahradit doporučením k provedení screeningové kolonoskopie jednou za 10 let.
               </div>
-              <a
-                class="link-button bg-white text-emerald-600 border-emerald-600 hover:bg-emerald-600 hover:border-emerald-500"
+              <SupplementaryLinkCard
                 href="https://www.kolorektum.cz"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Více informací (kolorektum.cz)</a
-              >
+                title="Screening rakoviny tlustého střeva a konečníku"
+                description="Informace o testu na skryté krvácení, kolonoskopii a účasti v programu."
+                source="Kolorektum.cz"
+                new-tab
+              />
             </div>
           </div>
         </div>
@@ -328,9 +330,5 @@ const missingWords = [
   & p {
     @apply font-semibold text-center flex justify-center items-center m-0;
   }
-}
-
-.link-button {
-  @apply flex p-2 gap-2 items-center rounded-lg font-semibold transition-colors hover:text-white text-xl text-center justify-center align-middle shadow-md hover:brightness-95 border-2;
 }
 </style>

@@ -2,6 +2,7 @@
 import Breadcrumbs from '@/components/Breadcrumbs.vue'
 import SequentialQuiz from '@/components/SequentialQuiz.vue'
 import Highlight from '@/components/Highlight.vue'
+import SupplementaryLinkCard from '@/components/SupplementaryLinkCard.vue'
 import BMICalculator from '@/components/BMICalculator.vue'
 import TextDragActivity from '@/components/TextDragActivity.vue'
 import PointQuiz from '@/components/PointQuiz.vue'
@@ -17,6 +18,21 @@ import Crossword from '@/components/Crossword.vue'
 import VideoWithTelemetry from '@/components/VideoWithTelemetry.vue'
 import videoSrc from '@/assets/health/prevence-srdce/prevence-srdce.mp4'
 import subtitlesSrc from '@/assets/health/prevence-srdce/prevence-srdce.cs.vtt?url'
+
+const recommendedLinks = [
+  {
+    title: 'Prevence srdečních a cévních onemocnění (PDF)',
+    description: 'Příručka pro pacienty o rizikových faktorech a možnostech prevence.',
+    source: 'Evropská kardiologická společnost (ESC)',
+    href: 'https://ca-ko.cz/wp-content/uploads/2023/02/doporucene_postupy_ESC_v06.pdf',
+  },
+  {
+    title: 'Vysoký krevní tlak',
+    description: 'Informace pro pacienty o vysokém krevním tlaku a jeho léčbě.',
+    source: 'Česká společnost pro hypertenzi',
+    href: 'https://www.hypertension.cz/pro-pacienty/',
+  },
+]
 
 const quiz1: QuizQuestion[] = [
   {
@@ -435,15 +451,14 @@ function onQuizComplete(points: number[]) {
           :results="hypertensionResults"
           quiz-name="health-prevence-srdce-krevni-tlak"
         />
-        <h2>Doporučené odkazy</h2>
-        <a
-          class="underline"
-          href="https://ca-ko.cz/wp-content/uploads/2023/02/doporucene_postupy_ESC_v06.pdf"
-          >https://ca-ko.cz/wp-content/uploads/2023/02/doporucene_postupy_ESC_v06.pdf</a
-        >
-        <a class="underline" href="https://www.hypertension.cz/pro-pacienty/"
-          >https://www.hypertension.cz/pro-pacienty/</a
-        >
+        <section aria-labelledby="heart-prevention-links" class="my-8">
+          <h2 id="heart-prevention-links" class="mt-0">Doporučené odkazy</h2>
+          <ul class="grid gap-4 md:grid-cols-2">
+            <li v-for="link in recommendedLinks" :key="link.href">
+              <SupplementaryLinkCard v-bind="link" class="h-full" />
+            </li>
+          </ul>
+        </section>
       </div>
     </div>
   </div>

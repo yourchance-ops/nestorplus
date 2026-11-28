@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import Highlight from '@/components/Highlight.vue'
 import Breadcrumbs from '@/components/Breadcrumbs.vue'
+import SupplementaryLinkCard from '@/components/SupplementaryLinkCard.vue'
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome'
 import {
   faDesktop,
@@ -55,13 +56,14 @@ import {
               nechtějte vše, co vám počítač nabízí; nevyužívejte všechny možnosti jen proto, že
               můžete – dělejte jen to, za co nesete odpovědnost.
             </p>
-            <a
-              class="button digital"
-              target="_blank"
-              rel="noopener noreferrer"
+            <SupplementaryLinkCard
               href="https://www.kybertest.cz"
-              >Více informací (kybertest.cz)</a
-            >
+              title="Rozpoznávání podvodů na internetu"
+              description="Interaktivní test s ukázkami podvodných zpráv a telefonátů."
+              source="Kybertest.cz"
+              class="mt-3"
+              new-tab
+            />
           </div>
           <div>
             <h3>
@@ -74,13 +76,14 @@ import {
               když vám někdo dává radu nebo připomínku, přemýšlejte o ní; když vám někdo zadává
               úkol, dodržujte dohodnutá pravidla – i na internetu.
             </p>
-            <a
-              class="button digital"
-              target="_blank"
-              rel="noopener noreferrer"
+            <SupplementaryLinkCard
               href="https://portaldigi.cz"
-              >Více informací (portaldigi.cz)</a
-            >
+              title="Rozvoj digitálních dovedností"
+              description="Kurzy, test digitálních dovedností a další materiály k učení."
+              source="PortálDigi"
+              class="mt-3"
+              new-tab
+            />
           </div>
           <div>
             <h3>
@@ -93,13 +96,14 @@ import {
               nikomu a nepochlebujte jen kvůli pochvalám nebo bodům. Vyhýbejte se neslušnému
               chování, urážkám a zbytečným hádkám.
             </p>
-            <a
-              class="button digital"
-              target="_blank"
-              rel="noopener noreferrer"
+            <SupplementaryLinkCard
               href="https://www.e-bezpeci.cz"
-              >Více informací (e-bezpeci.cz)</a
-            >
+              title="Bezpečné chování na internetu"
+              description="Články a rady k bezpečnosti na internetu, včetně kyberšikany."
+              source="E-Bezpečí"
+              class="mt-3"
+              new-tab
+            />
           </div>
           <div>
             <h3>
@@ -115,13 +119,14 @@ import {
               umělou inteligenci, aby za vás dělala to, co máte umět sami, bez uvedení zdroje.
               Dodržujte autorská práva, uvádějte autory a respektujte pravidla i zákony.
             </p>
-            <a
-              class="button digital"
-              target="_blank"
-              rel="noopener noreferrer"
+            <SupplementaryLinkCard
               href="https://www.creativecommons.cz"
-              >Více informací (creativecommons.cz)</a
-            >
+              title="Licence Creative Commons"
+              description="Vysvětlení licencí a podmínek sdílení a používání cizích děl."
+              source="Creative Commons Česká republika"
+              class="mt-3"
+              new-tab
+            />
           </div>
           <div>
             <h3>
@@ -137,13 +142,14 @@ import {
               aktivně a neschovávejte se za výmluvu „já na počítače nejsem“. Lenost přenechejte těm,
               kdo se chtějí nechat technikou jen bavit, ne vzdělávat.
             </p>
-            <a
-              class="button digital"
-              target="_blank"
-              rel="noopener noreferrer"
+            <SupplementaryLinkCard
               href="https://odysea.nadacevodafone.cz"
-              >Více informací (odysea.nadacevodafone.cz)</a
-            >
+              title="Digitální odysea"
+              description="Kurzy pro seniory zaměřené na používání chytrých telefonů a internetu."
+              source="Nadace Vodafone"
+              class="mt-3"
+              new-tab
+            />
           </div>
           <div>
             <h3>
@@ -159,13 +165,14 @@ import {
               přinášejí zklamání, kritiku nebo chyby. Trpěliví lidé se z toho učí, opravují se a
               rostou; netrpěliví jen nadávají, stěžují si a vzdávají to.
             </p>
-            <a
-              class="button digital"
-              target="_blank"
-              rel="noopener noreferrer"
+            <SupplementaryLinkCard
               href="https://www.moudrasovicka.cz"
-              >Více informací (moudrasovicka.cz)</a
-            >
+              title="Pomoc s počítačem a telefonem"
+              description="Digitální kurzy a individuální pomoc s počítačem, tabletem nebo telefonem."
+              source="Moudrá Sovička"
+              class="mt-3"
+              new-tab
+            />
           </div>
           <div>
             <h3>
@@ -181,13 +188,14 @@ import {
               to, pokud můžete; podělte se o užitečné rady a návody; pomáhejte slabším, aby se stali
               samostatnějšími, ne závislými na vás.
             </p>
-            <a
-              class="button digital"
-              target="_blank"
-              rel="noopener noreferrer"
+            <SupplementaryLinkCard
               href="https://www.jaknainternet.cz"
-              >Více informací (jaknainternet.cz)</a
-            >
+              title="Jak na Internet"
+              description="Krátká videa a doprovodné texty o používání internetu."
+              source="CZ.NIC"
+              class="mt-3"
+              new-tab
+            />
           </div>
           <div>
             <h3>
@@ -200,13 +208,14 @@ import {
               odpustit a nevyhrocovat spor. Když vy někomu ublížíte, přiznejte chybu, omluvte se a
               napravte škodu. Zvládnout vlastní hněv a pýchu je na internetu krásná dovednost.
             </p>
-            <a
-              class="button digital"
-              target="_blank"
-              rel="noopener noreferrer"
+            <SupplementaryLinkCard
               href="https://prevencekriminality.cz"
-              >Více informací (prevencekriminality.cz)</a
-            >
+              title="Prevence kriminality"
+              description="Preventivní projekty a materiály k bezpečnosti na internetu i v běžném životě."
+              source="Ministerstvo vnitra ČR"
+              class="mt-3"
+              new-tab
+            />
           </div>
           <div>
             <h3>
@@ -219,13 +228,14 @@ import {
               Přejte jim úspěch a učte se z toho, co dělají dobře. Oceňujte práci druhých, pochvalte
               je a poděkujte – tak si získáte úctu ostatních, ne jen povrchní pozornost.
             </p>
-            <a
-              class="button digital"
-              target="_blank"
-              rel="noopener noreferrer"
+            <SupplementaryLinkCard
               href="https://www.seniornanetu.cz"
-              >Více informací (seniornanetu.cz)</a
-            >
+              title="Senior na netu"
+              description="Výukové materiály o bezpečném používání internetu určené seniorům."
+              source="Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB)"
+              class="mt-3"
+              new-tab
+            />
           </div>
           <div>
             <h3>
@@ -238,13 +248,14 @@ import {
               klamaly. Když používáte umělou inteligenci, buďte poctiví v tom, co je vaše práce a co
               ne – a neschovávejte se za to, že na internetu vás nikdo nezná.
             </p>
-            <a
-              class="button digital"
-              target="_blank"
-              rel="noopener noreferrer"
+            <SupplementaryLinkCard
               href="https://demagog.cz"
-              >Více informací (demagog.cz)</a
-            >
+              title="Ověřování výroků a zpráv"
+              description="Rozbory výroků politiků a tvrzení, která se šíří na sociálních sítích."
+              source="Demagog.cz"
+              class="mt-3"
+              new-tab
+            />
           </div>
         </div>
       </div>
