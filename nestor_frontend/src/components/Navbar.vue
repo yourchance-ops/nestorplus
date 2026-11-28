@@ -113,7 +113,7 @@ onUnmounted(() => {
         <ul
           class="flex flex-col xl:flex-nowrap font-medium p-4 xl:p-0 justify-center mt-4 border border-gray-100 rounded-lg bg-gray-50 xl:space-x-8 rtl:space-x-reverse xl:flex-row xl:mt-0 xl:border-0 xl:bg-white"
         >
-          <NavbarDropdownLiteracy title="Vzdělávejte se" />
+          <NavbarDropdownLiteracy title="Vyzkoušejte si" />
           <li>
             <RouterLink
               to="/pracovni-listy"

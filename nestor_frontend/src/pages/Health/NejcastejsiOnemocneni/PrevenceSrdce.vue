@@ -328,7 +328,7 @@ function onQuizComplete(points: number[]) {
         <h2>Jak se o své srdce a cévy staráte?</h2>
         <p>Zkuste u každé otázky označit odpověď podle toho, co na vás nejvíc sedí.</p>
         <point-quiz
-          shuffle-answers
+          hide-answer-feedback
           v-if="mostCommon == -1"
           @complete="onQuizComplete"
           :questions="quiz2"
@@ -371,7 +371,6 @@ function onQuizComplete(points: number[]) {
           </div>
         </div>
         <h2>Víte, že…?</h2>
-        <!-- Add images - (pokud by to šlo, bylo by dobré doplnit obrázky u každého bodu, např. mumií, Giovanniho Battisty Morgagniho, Jamese Herrickena a cholesterolu) -->
         <ol class="tip-list health two-cols large-markers p-4">
           <li>
             Nezdravý životní styl má své kořeny již v dávné historii. Známky kornatění tepen lze
@@ -446,7 +445,6 @@ function onQuizComplete(points: number[]) {
         <h2>Krevní tlak - Pravda, nebo lež?</h2>
         <p>Pokuste se rozhodnout, zda se jedná o pravdivé či nepravdivé tvrzení.</p>
         <sequential-quiz
-          shuffle-answers
           :questions="hypertensionQuestions"
           :results="hypertensionResults"
           quiz-name="health-prevence-srdce-krevni-tlak"

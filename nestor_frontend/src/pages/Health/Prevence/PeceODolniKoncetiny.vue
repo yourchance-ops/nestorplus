@@ -97,7 +97,6 @@ const osmismerkaWords = [
               </div>
             </li>
           </ol>
-          <!-- How do I make this bigger? -->
           <div class="flex justify-center items-center">
             <img-lightbox
               class="grow object-contain mx-0"

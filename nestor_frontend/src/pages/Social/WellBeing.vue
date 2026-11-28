@@ -196,10 +196,6 @@ import imgBrain from '@/assets/social/well-being/brain.jpg'
             />
           </li>
         </ul>
-        <p class="mt-3 text-sm text-gray-700">
-          1 - Felcmanová, L. (2023). Wellbeing ve škole. Jak na pozitivní přístup k učení a k životu.
-          Partnerství pro vzdělávání 2030+ Praha.
-        </p>
       </section>
     </div>
   </div>
