@@ -1,0 +1,78 @@
+.tip-list {
+  @apply grid list-inside gap-2;
+
+  & > li {
+    @apply rounded-lg border bg-white p-6 shadow-sm;
+
+    &::marker {
+      @apply text-xl;
+    }
+  }
+
+  &.health > li {
+    @apply border-health-300;
+
+    &::marker {
+      @apply text-health-600;
+    }
+  }
+
+  &.large-markers > li::marker {
+    @apply text-3xl font-bold;
+  }
+
+  & > :first-child {
+    @apply rounded-tl-3xl max-md:rounded-tr-3xl;
+  }
+
+  & > :last-child {
+    @apply rounded-br-3xl max-md:rounded-bl-3xl;
+  }
+
+  &:not(.two-cols, .three-cols) > :first-child {
+    @apply md:rounded-tr-3xl;
+  }
+
+  &:not(.two-cols, .three-cols) > :last-child {
+    @apply md:rounded-bl-3xl;
+  }
+
+  &.two-cols {
+    @apply md:grid-cols-2;
+
+    & > :nth-child(2),
+    & > :only-child {
+      @apply md:rounded-tr-3xl;
+    }
+
+    & > :nth-child(odd):nth-last-child(-n + 2) {
+      @apply md:rounded-bl-3xl;
+    }
+
+    & > :nth-child(even):nth-last-child(-n + 2) {
+      @apply md:rounded-br-3xl;
+    }
+  }
+
+  &.three-cols {
+    @apply md:grid-cols-3;
+
+    & > :nth-child(3),
+    & > :last-child:nth-child(-n + 2) {
+      @apply md:rounded-tr-3xl;
+    }
+
+    /* Select the lowest occupied card in the left and right columns. */
+    & > :nth-child(3n + 1):nth-last-child(-n + 3) {
+      @apply md:rounded-bl-3xl;
+    }
+
+    & > :nth-child(3n):nth-last-child(-n + 3) {
+      @apply md:rounded-br-3xl;
+    }
+  }
+}
+
+ol.tip-list {
+  @apply list-decimal;
+}

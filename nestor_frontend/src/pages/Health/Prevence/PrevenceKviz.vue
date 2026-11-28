@@ -133,13 +133,13 @@ const results: QuizResult[] = [
         :breadcrumbs="[
           { name: 'Domů', to: '/' },
           { to: '/zdravotni' },
-          { name: 'Preventivní vyšetření', to: '/zdravotni/prevence' },
-          { name: 'Kvíz', to: '#' },
+          { name: 'Prevence', to: '/zdravotni/prevence' },
+          { name: 'Kvíz o prevenci', to: '#' },
         ]"
         class="mb-4"
       ></breadcrumbs>
       <div class="w-full">
-        <div class="text-health-700 text-2xl">Kvíz - Jak jsi na tom s prevencí?</div>
+        <h1>Jak jste na tom s prevencí?</h1>
         <SequentialQuiz
           shuffle-answers
           :categorySlugOverride="NestorCategories.HEALTH"

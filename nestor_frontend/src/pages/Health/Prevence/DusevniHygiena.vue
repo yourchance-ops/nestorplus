@@ -5,7 +5,7 @@ import Highlight from '@/components/Highlight.vue'
 import { QuizPointQuestion, type QuizPointAnswer } from '@/models/models'
 import { ref } from 'vue'
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome'
-import { faLightbulb, faVideoCamera } from '@fortawesome/free-solid-svg-icons'
+import { faCircleQuestion, faLightbulb, faVideo } from '@fortawesome/free-solid-svg-icons'
 import VideoWithTelemetry from '@/components/VideoWithTelemetry.vue'
 import videoSrc from '@/assets/health/dusevni-hygiena/dusevni-hygiena.mp4'
 import subtitlesSrc from '@/assets/health/dusevni-hygiena/dusevni-hygiena.cs.vtt?url'
@@ -138,7 +138,7 @@ function completeSymptomQuiz(points: number[]) {
           { name: 'Domů', to: '/' },
           { to: '/zdravotni' },
           { name: 'Prevence', to: '/zdravotni/prevence' },
-          { name: 'Duševní hygiena', to: '#' },
+          { name: 'Duševní hygiena a prevence stresu', to: '#' },
         ]"
         class="mb-4"
       ></breadcrumbs>
@@ -148,10 +148,9 @@ function completeSymptomQuiz(points: number[]) {
           Stres je všudypřítomným společníkem. Nikdo jej neviděl, nelze jej fyzicky uchopit, a nelze
           mu ani utéct, odstranit jej ze života, vyhnout se mu, ani jej dlouhodobě přehlížet.
         </p>
-        <h2>
-          <!-- TODO: Rozhozené audio -->
-          <font-awesome-icon :icon="faVideoCamera" aria-hidden="true"></font-awesome-icon> Video
-          prezentace
+        <h2 class="flex items-baseline gap-3">
+          <FontAwesomeIcon :icon="faVideo" class="shrink-0 text-health-600" aria-hidden="true" />
+          <span>Jak pečovat o duševní pohodu a předcházet stresu</span>
         </h2>
         <VideoWithTelemetry
           :src="videoSrc"
@@ -159,7 +158,7 @@ function completeSymptomQuiz(points: number[]) {
           video-id="health-dusevni-hygiena"
         />
         <h2>A jak se tedy stresu účinně bránit?</h2>
-        <ol class="tip-list">
+        <ol class="tip-list health two-cols ml-4 md:ml-0">
           <li>
             Zkuste myslet také trošku sami na sebe a pracujte se svými emocemi.
             <div class="tip">
@@ -198,7 +197,6 @@ function completeSymptomQuiz(points: number[]) {
             Ponechte si čas na rozmyšlenou, pokud Vás čeká důležité rozhodnutí. Většina věcí se
             nemusí rozhodnout hned.
           </li>
-          <li>Zkuste jíst v klidu, bez zbytečného ruchu.</li>
           <li>
             Pečujte o svůj spánek, jeho kvalitu a pravidelnost.
             <div class="tip">
@@ -240,6 +238,7 @@ function completeSymptomQuiz(points: number[]) {
               >
             </div>
           </li>
+          <li>Zkuste jíst v klidu, bez zbytečného ruchu.</li>
           <li>
             Zkuste se věnovat nějakému koníčku. Pokud jste už na své koníčky zapomněli, nikdy není
             pozdě si vzpomenout nebo začít s něčím novým.
@@ -261,8 +260,6 @@ function completeSymptomQuiz(points: number[]) {
               sebe a své potřeby.
             </div>
           </li>
-          <li>Zkuste své povinnosti neodkládat na další den, ale vykonejte je hned.</li>
-          <li>Využívejte v komunikaci asertivity, nebojte se říct ne. Je to Vaše právo.</li>
           <li>
             Nestyďte se za své city a projevy emocí.
             <div class="tip">
@@ -281,17 +278,26 @@ function completeSymptomQuiz(points: number[]) {
               >
             </div>
           </li>
+          <li>Zkuste své povinnosti neodkládat na další den, ale vykonejte je hned.</li>
+          <li>Využívejte v komunikaci asertivity, nebojte se říct ne. Je to Vaše právo.</li>
           <li>Zkuste pro sebe každý den udělat něco pěkného.</li>
         </ol>
 
-        <h3>Zkuste si otestovat svou trpělivost</h3>
+        <h2 class="flex items-baseline gap-3">
+          <FontAwesomeIcon
+            :icon="faCircleQuestion"
+            class="shrink-0 text-health-600"
+            aria-hidden="true"
+          />
+          <span>Zkuste si otestovat svou trpělivost</span>
+        </h2>
         <p>
           K základním protistresovým vlastnostem patří trpělivost a přizpůsobivost. Proto si je v
           následujících otázkách otestujeme. Pokuste se vždy odpovědět pravdivě dle toho, nakolik s
           daným tvrzením souhlasíte, jak často se tato situace u Vás vyskytuje.
         </p>
         <PointQuiz
-          shuffle-answers
+          hide-answer-feedback
           @complete="completeQuiz"
           v-if="quizPoints == 0"
           :questions="questions"
@@ -307,9 +313,15 @@ function completeSymptomQuiz(points: number[]) {
         </Highlight>
         <div class="italic">Volně dle: Honzák R. Jak přežít léčení. Vašut, 2013, s. 48</div>
 
-        <h3>Pojďte si zjistit, jak na tom se stresem jste</h3>
+        <h2 class="flex items-baseline gap-3">
+          <FontAwesomeIcon
+            :icon="faCircleQuestion"
+            class="shrink-0 text-health-600"
+            aria-hidden="true"
+          />
+          <span>Pojďte si zjistit, jak na tom se stresem jste</span>
+        </h2>
         <PointQuiz
-          shuffle-answers
           @complete="completeSymptomQuiz"
           v-if="symptomPoints === null"
           :questions="symptomQuestions"
@@ -344,26 +356,6 @@ function completeSymptomQuiz(points: number[]) {
 </template>
 
 <style scoped>
-.tip-list {
-  @apply flex flex-col gap-2 list-decimal ml-4 md:ml-0;
-
-  & > li {
-    @apply border rounded-lg border-health-300 p-6 bg-white shadow-sm list-inside;
-
-    &::marker {
-      @apply text-xl text-health-600;
-    }
-  }
-
-  & > :first-child {
-    @apply rounded-t-3xl;
-  }
-
-  & > :last-child {
-    @apply rounded-b-3xl;
-  }
-}
-
 .tip {
   @apply mt-4 border rounded-lg bg-health-50 border-health-400 p-3;
 }

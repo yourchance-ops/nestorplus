@@ -5,6 +5,8 @@ import img01 from '@/assets/health/prohlidka-praktik/01-sharp.png'
 import img02 from '@/assets/health/prohlidka-praktik/02.png'
 import SequentialQuiz from '@/components/SequentialQuiz.vue'
 import type { QuizQuestion, QuizResult } from '@/models/models'
+import { faCircleQuestion } from '@fortawesome/free-solid-svg-icons'
+import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome'
 
 const quiz: QuizQuestion[] = [
   {
@@ -78,7 +80,7 @@ const results: QuizResult[] = [
           { name: 'Domů', to: '/' },
           { to: '/zdravotni' },
           { name: 'Prevence', to: '/zdravotni/prevence' },
-          { name: 'Preventivní prohlídka u praktického lékaře', to: '#' },
+          { name: 'Preventivní prohlídky u praktického lékaře', to: '#' },
         ]"
         class="mb-4"
       ></breadcrumbs>
@@ -92,7 +94,11 @@ const results: QuizResult[] = [
           soběstačnosti, paměťové poruchy, podvýživu a interakce léků.
         </p>
         <div class="grid grid-cols-1 md:grid-cols-2">
-          <img-lightbox class="grow object-contain" :src="img01" />
+          <img-lightbox
+            class="grow object-contain"
+            :src="img01"
+            alt="Průběh preventivní prohlídky od rozhovoru s lékařem po vyšetření a kontrolu očkování"
+          />
           <div class="term-grid health">
             <div>
               <div>Jak často mám chodit na preventivní prohlídku?</div>
@@ -119,7 +125,7 @@ const results: QuizResult[] = [
             </div>
           </div>
         </div>
-        <div class="grid grid-cols-1 md:grid-cols-2">
+        <div class="mt-3 grid grid-cols-1 md:grid-cols-2">
           <div class="term-grid health">
             <div>
               <div>Musím něco doplácet?</div>
@@ -150,9 +156,20 @@ const results: QuizResult[] = [
               </div>
             </div>
           </div>
-          <img-lightbox class="grow object-contain" :src="img02" />
+          <img-lightbox
+            class="grow object-contain"
+            :src="img02"
+            alt="Jak se připravit na preventivní prohlídku a co si vzít s sebou"
+          />
         </div>
-        <h2 class="font-semibold">Jdu, nejdu? - Preventivní prohlídka u lékaře</h2>
+        <h2 class="flex items-baseline gap-3">
+          <FontAwesomeIcon
+            :icon="faCircleQuestion"
+            class="shrink-0 text-health-600"
+            aria-hidden="true"
+          />
+          <span>Jdu, nejdu? - Preventivní prohlídka u lékaře</span>
+        </h2>
         <sequential-quiz shuffle-answers :questions="quiz" :results="results" />
       </div>
     </div>

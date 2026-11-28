@@ -132,7 +132,7 @@ const activePopup = ref<PersonPopup>()
 <template>
   <Highlight :categorySlugOverride="NestorCategories.HEALTH">
     <span v-if="!activePopup"
-      >Klikni na jednotlivé části těla nebo tlačítka a dozvíš se víc o prevenci!</span
+      >Klikněte na jednotlivé části těla nebo tlačítka a dozvíte se více o prevenci</span
     >
     <div v-if="activePopup">
       <div class="font-bold">{{ activePopup.name }}</div>

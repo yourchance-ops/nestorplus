@@ -15,7 +15,7 @@ import {
 const topics1 = [
   {
     title: 'Kvíz',
-    description: 'Vyzkoušejte si své znalosti o prevenci!',
+    description: 'Vyzkoušejte si své znalosti o prevenci',
     link: '/zdravotni/prevence/kviz',
     icon: faQuestion,
   },

@@ -85,7 +85,7 @@ const routes: RouteRecordRaw[] = [
         path: '/zdravotni/prevence/prohlidky-praktik',
         name: 'ProhlidkyPraktik',
         component: () => import('../pages/Health/Prevence/ProhlidkaPraktik.vue'),
-        meta: { title: 'Prohlídky u praktického lékaře', requiresAuth: true },
+        meta: { title: 'Preventivní prohlídky u praktického lékaře', requiresAuth: true },
       },
       {
         path: '/zdravotni/prevence/pece-o-dolni-koncetiny',
@@ -97,19 +97,19 @@ const routes: RouteRecordRaw[] = [
         path: '/zdravotni/prevence/aktivni-stari',
         name: 'AktivniStari',
         component: () => import('../pages/Health/Prevence/AktivniStari.vue'),
-        meta: { title: 'Aktivní stáří', requiresAuth: true },
+        meta: { title: 'Aktivní stáří a stárnutí', requiresAuth: true },
       },
       {
         path: '/zdravotni/prevence/dusevni-hygiena',
         name: 'DusevniHygiena',
         component: () => import('../pages/Health/Prevence/DusevniHygiena.vue'),
-        meta: { title: 'Duševní hygiena', requiresAuth: true },
+        meta: { title: 'Duševní hygiena a prevence stresu', requiresAuth: true },
       },
       {
         path: '/zdravotni/prevence/kviz',
         name: 'PrevenceKviz',
         component: () => import('../pages/Health/Prevence/PrevenceKviz.vue'),
-        meta: { requiresAuth: true },
+        meta: { title: 'Jak jste na tom s prevencí?', requiresAuth: true },
       },
       {
         path: '/zdravotni/nejcastejsi-onemocneni',

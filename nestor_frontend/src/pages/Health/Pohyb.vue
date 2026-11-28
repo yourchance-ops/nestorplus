@@ -3,12 +3,24 @@ import Highlight from '@/components/Highlight.vue'
 import Breadcrumbs from '@/components/Breadcrumbs.vue'
 import PointQuiz from '@/components/PointQuiz.vue'
 import TextDragActivity from '@/components/TextDragActivity.vue'
-import { QuizPointAnswer, QuizPointQuestion, TextDragSpan, TextDragSpanType } from '@/models/models'
+import {
+  getColor,
+  QuizPointAnswer,
+  QuizPointQuestion,
+  TextDragSpan,
+  TextDragSpanType,
+} from '@/models/models'
 import { ref } from 'vue'
 import VideoWithTelemetry from '@/components/VideoWithTelemetry.vue'
 import zakladni from '@/assets/health/pohyb/cviceni-zidle-zakladni.mp4'
 import pokrocila from '@/assets/health/pohyb/cviceni-zidle-pokrocila.mp4'
-import { faLightbulb, faVideoCamera } from '@fortawesome/free-solid-svg-icons'
+import {
+  faClipboardList,
+  faLightbulb,
+  faPersonWalking,
+  faUpRightFromSquare,
+  faVideoCamera,
+} from '@fortawesome/free-solid-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome'
 
 const missingWords = [
@@ -84,6 +96,23 @@ const questions = questionText.map((s) => new QuizPointQuestion(s, answers))
 
 const quizPoints = ref(-1)
 
+const recommendedLinks = [
+  {
+    title: 'Cvičení a pohybové aktivity',
+    description: 'Nabídka cvičení po celé ČR a videonávody pro domácí pohyb.',
+    source: 'Senior fitnes',
+    href: 'https://www.seniorfitnes.cz',
+    icon: faPersonWalking,
+  },
+  {
+    title: 'Doporučení pro pohyb seniorů',
+    description: 'Jak často a jak intenzivně se hýbat, s tipy pro každý den.',
+    source: 'Národní zdravotnický informační portál',
+    href: 'https://www.nzip.cz/clanek/1575-doporuceni-pro-pohybovou-aktivitu-senioru',
+    icon: faClipboardList,
+  },
+]
+
 function quizComplete(points: number[]) {
   quizPoints.value = points.reduce((s, p) => s + p)
 }
@@ -149,7 +178,7 @@ function quizComplete(points: number[]) {
           abyste se cítili silnější, zdravější a spokojenější.
         </p>
         <PointQuiz
-          shuffle-answers
+          hide-answer-feedback
           v-if="quizPoints == -1"
           @complete="quizComplete"
           :questions="questions"
@@ -178,23 +207,43 @@ function quizComplete(points: number[]) {
             </div>
           </Highlight>
         </div>
-        <h3>Doporučené odkazy:</h3>
-        <div class="flex flex-col items-start gap-3">
-          <a
-            class="button health underline w-fit max-w-full break-all"
-            target="_blank"
-            rel="noopener noreferrer"
-            href="https://www.seniorfitnes.cz"
-            >https://www.seniorfitnes.cz</a
-          >
-          <a
-            class="button health underline w-fit max-w-full break-all"
-            target="_blank"
-            rel="noopener noreferrer"
-            href="https://www.nzip.cz/clanek/1575-doporuceni-pro-pohybovou-aktivitu-senioru"
-            >https://www.nzip.cz/clanek/1575-doporuceni-pro-pohybovou-aktivitu-senioru
-          </a>
-        </div>
+        <section aria-labelledby="pohyb-recommended-links" class="my-8">
+          <h2 id="pohyb-recommended-links" class="mt-0">Doporučené odkazy</h2>
+          <ul class="grid gap-4 md:grid-cols-2">
+            <li v-for="link in recommendedLinks" :key="link.href">
+              <a
+                :href="link.href"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="group flex h-full items-start gap-2.5 rounded-xl border bg-white p-3 transition-shadow hover:shadow-md focus-visible:ring-2 focus-visible:ring-offset-2 sm:gap-3 sm:p-4"
+                :class="[getColor('border', '200', 'health'), getColor('ring', '650', 'health')]"
+              >
+                <span
+                  class="grid h-8 w-8 shrink-0 place-items-center rounded-lg sm:h-10 sm:w-10 sm:text-lg"
+                  :class="[getColor('bg', '100', 'health'), getColor('text', '750', 'health')]"
+                >
+                  <FontAwesomeIcon :icon="link.icon" aria-hidden="true" />
+                </span>
+                <span class="flex min-w-0 flex-1 flex-col self-stretch break-words">
+                  <span class="block text-lg font-semibold leading-snug group-hover:underline">
+                    {{ link.title }}
+                  </span>
+                  <span class="mt-1 block text-gray-700">{{ link.description }}</span>
+                  <span class="mt-auto pt-2 text-sm font-medium text-gray-700">{{
+                    link.source
+                  }}</span>
+                </span>
+                <FontAwesomeIcon
+                  :icon="faUpRightFromSquare"
+                  class="mt-1 shrink-0 text-sm"
+                  :class="getColor('text', '750', 'health')"
+                  aria-hidden="true"
+                />
+                <span class="sr-only">(otevře se na nové kartě)</span>
+              </a>
+            </li>
+          </ul>
+        </section>
       </div>
     </div>
   </div>

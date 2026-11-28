@@ -2,7 +2,7 @@
 import Breadcrumbs from '@/components/Breadcrumbs.vue'
 import ImgLightbox from '@/components/ImgLightbox.vue'
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome'
-import { faLightbulb, faVideoCamera } from '@fortawesome/free-solid-svg-icons'
+import { faLightbulb, faVideo } from '@fortawesome/free-solid-svg-icons'
 import VideoWithTelemetry from '@/components/VideoWithTelemetry.vue'
 import WordSearch from '@/components/WordSearch.vue'
 import imgNoha from '@/assets/health/pece-o-dolni-koncetiny/01.png'
@@ -43,12 +43,16 @@ const osmismerkaWords = [
             musí být stabilní, silné a zdravé.“
           </i>
         </p>
-        <h2>
-          <font-awesome-icon class="text-health-400 me-1" :icon="faLightbulb"></font-awesome-icon>
-          Víte, že:
+        <h2 class="flex items-baseline gap-3">
+          <FontAwesomeIcon
+            :icon="faLightbulb"
+            class="shrink-0 text-health-600"
+            aria-hidden="true"
+          />
+          <span>Víte, že:</span>
         </h2>
         <div class="grid grid-cols-1 md:grid-cols-2">
-          <ol class="tip-list list-decimal">
+          <ol class="tip-list health large-markers p-4">
             <li>
               <div class="font-bold text-lg">Chodidlo je naše „podešev světa“</div>
               <div>
@@ -82,7 +86,7 @@ const osmismerkaWords = [
                 Dolní končetina funguje jako dobře sehraný orchestr
               </div>
               <div>
-                <ol>
+                <ol class="mt-2 list-decimal space-y-2 pl-5">
                   <li>Chodidlo se dotkne země a tlumí náraz.</li>
                   <li>Kotník se přizpůsobí povrchu.</li>
                   <li>Koleno pruží a chrání kostru.</li>
@@ -95,12 +99,16 @@ const osmismerkaWords = [
           </ol>
           <!-- How do I make this bigger? -->
           <div class="flex justify-center items-center">
-            <img-lightbox class="grow object-contain mx-0" :src="imgNoha" />
+            <img-lightbox
+              class="grow object-contain mx-0"
+              :src="imgNoha"
+              alt="Boční pohled na kosti, klouby a svaly dolní končetiny od kyčle po chodidlo"
+            />
           </div>
         </div>
-        <h2>
-          <font-awesome-icon class="text-health-400 me-1" :icon="faVideoCamera"></font-awesome-icon>
-          VIDEO: Péče o dolní končetiny
+        <h2 class="flex items-baseline gap-3">
+          <FontAwesomeIcon :icon="faVideo" class="shrink-0 text-health-600" aria-hidden="true" />
+          <span>VIDEO: Péče o dolní končetiny</span>
         </h2>
         <VideoWithTelemetry
           :src="videoSrc"
@@ -108,38 +116,38 @@ const osmismerkaWords = [
           video-id="health-pece-o-dolni-koncetiny"
         />
         <h2>Desatero péče o nohy - jak o nohy správně pečovat?</h2>
-        <div class="term-grid health">
-          <div>
+        <ul class="term-grid health" role="list">
+          <li>
             <div>Nezapomínejte na správnou pedikúru</div>
-          </div>
-          <div>
+          </li>
+          <li>
             <div>Noste vhodnou obuv správné velikosti</div>
-          </div>
-          <div>
+          </li>
+          <li>
             <div>Vnímejte pohybový aparát jako celek – všechno souvisí se vším</div>
-          </div>
-          <div>
+          </li>
+          <li>
             <div>Nepodceňujte bolest</div>
-          </div>
-          <div>
+          </li>
+          <li>
             <div>Vložky do bot řešte individuálně – každý máme trochu jinou nohu</div>
-          </div>
-          <div>
+          </li>
+          <li>
             <div>Pečujte o své nohy na konci dne</div>
-          </div>
-          <div>
+          </li>
+          <li>
             <div>Volte vhodnou pohybovou aktivitu s ohledem na své možnosti</div>
-          </div>
-          <div>
+          </li>
+          <li>
             <div>Dávejte pozor na nadměrnou váhu</div>
-          </div>
-          <div>
+          </li>
+          <li>
             <div>Myslete na to, že péče o nohy nekončí u chodidel</div>
-          </div>
-          <div>
+          </li>
+          <li>
             <div>Nikdy není pozdě a v každém věku jde nohám ulevit</div>
-          </div>
-        </div>
+          </li>
+        </ul>
         <h2>Anatomická osmisměrka</h2>
         <p class="text-sm text-gray-500 md:hidden">
           Osmisměrka je určena pro počítač s myší — na mobilu ji lze těžko ovládat.
@@ -154,25 +162,3 @@ const osmismerkaWords = [
     </div>
   </div>
 </template>
-
-<style scoped>
-.tip-list {
-  @apply grid gap-2 p-4;
-
-  & > li {
-    @apply border rounded-lg border-health-300 p-6 bg-white shadow-sm list-inside;
-
-    &::marker {
-      @apply text-3xl font-bold text-health-600;
-    }
-  }
-
-  & > :nth-child(1) {
-    @apply rounded-t-3xl;
-  }
-
-  & > :nth-child(5) {
-    @apply rounded-b-3xl;
-  }
-}
-</style>

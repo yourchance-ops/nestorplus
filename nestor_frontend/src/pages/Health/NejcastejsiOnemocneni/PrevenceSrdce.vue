@@ -356,7 +356,7 @@ function onQuizComplete(points: number[]) {
         </div>
         <h2>Víte, že…?</h2>
         <!-- Add images - (pokud by to šlo, bylo by dobré doplnit obrázky u každého bodu, např. mumií, Giovanniho Battisty Morgagniho, Jamese Herrickena a cholesterolu) -->
-        <ol class="tip-list list-decimal">
+        <ol class="tip-list health two-cols large-markers p-4">
           <li>
             Nezdravý životní styl má své kořeny již v dávné historii. Známky kornatění tepen lze
             pozorovat i na mumiích staroegyptských faraonů.
@@ -448,33 +448,3 @@ function onQuizComplete(points: number[]) {
     </div>
   </div>
 </template>
-
-<style scoped>
-.tip-list {
-  @apply grid sm:grid-cols-2 gap-2 p-4;
-
-  & > li {
-    @apply border rounded-lg border-health-300 p-6 bg-white shadow-sm list-inside;
-
-    &::marker {
-      @apply text-3xl font-bold text-health-600;
-    }
-  }
-
-  & > :nth-child(1) {
-    @apply max-md:rounded-t-3xl md:rounded-tl-3xl;
-  }
-
-  & > :nth-child(2) {
-    @apply md:rounded-tr-3xl;
-  }
-
-  & > :nth-child(3) {
-    @apply md:rounded-bl-3xl;
-  }
-
-  & > :nth-child(4) {
-    @apply max-md:rounded-b-3xl md:rounded-br-3xl;
-  }
-}
-</style>

@@ -12,7 +12,7 @@ import {
   faPersonDress,
   faUserDoctor,
   faVenus,
-  faVideoCamera,
+  faVideo,
 } from '@fortawesome/free-solid-svg-icons'
 import VideoWithTelemetry from '@/components/VideoWithTelemetry.vue'
 import videoSrc from '@/assets/health/prohlidky-vyznam/prohlidky-vyznam.mp4'
@@ -82,9 +82,9 @@ const missingWords = [
           i účast na pravidelných preventivních prohlídkách. Obsah a rozsah preventivních prohlídek
           je upraven vyhláškou č. 70/2012 Sb., o preventivních prohlídkách.
         </p>
-        <h2>
-          <font-awesome-icon class="mr-2" :icon="faVideoCamera" aria-hidden="true" />
-          Video prezentace
+        <h2 class="flex items-baseline gap-3">
+          <FontAwesomeIcon :icon="faVideo" class="shrink-0 text-health-600" aria-hidden="true" />
+          <span>Proč chodit na preventivní prohlídky?</span>
         </h2>
         <VideoWithTelemetry
           :src="videoSrc"
