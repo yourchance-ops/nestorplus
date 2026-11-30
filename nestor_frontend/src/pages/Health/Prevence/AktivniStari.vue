@@ -70,6 +70,10 @@ import subtitlesSrc from '@/assets/health/aktivni-stari/aktivni-stari.cs.vtt?url
           </li>
           <li>
             Není na škodu se občas odměnit nebo něčím potěšit.
+          </li>
+          <li>
+            V souvislosti s udržením sociálních kontaktů je důležité udržovat a pěstovat mezilidské
+            vztahy.
             <div class="mt-2">
               Zkuste si vyplnit „pracovní list sebepoznání“. Možná zjistíte, že na radosti i
               starosti nejste sami.
@@ -81,24 +85,6 @@ import subtitlesSrc from '@/assets/health/aktivni-stari/aktivni-stari.cs.vtt?url
                 >Otevřít pracovní list</a
               >
             </div>
-          </li>
-          <li>
-            Je vhodné najít smysl života i v jiných oblastech než jen materiálních, a pečovat o své
-            zájmy, potřeby a koníčky.
-          </li>
-          <li>
-            Není na škodu se občas odměnit nebo něčím potěšit.
-            <div class="mt-2">
-              Zkuste si vyplnit „pracovní list sebepoznání“. Možná zjistíte, že na radosti i
-              starosti nejste sami.
-              <a target="_blank" href="/health/sebepoznani.pdf" class="button health mt-2"
-                >Otevřít pracovní list</a
-              >
-            </div>
-          </li>
-          <li>
-            V souvislosti s udržením sociálních kontaktů je důležité udržovat a pěstovat mezilidské
-            vztahy.
           </li>
           <li>
             Pro udržení určité pružnosti je důležité občas změnit zaběhnuté a téměř ritualizované
